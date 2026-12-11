@@ -50,7 +50,7 @@ function ChapterPage({ id }: { id: string }) {
         <div className="mt-2 flex flex-wrap items-center justify-between gap-4">
           <h1 className="text-5xl font-semibold">{chapter.name}</h1>
           <div className="text-right text-lg">
-            <p className="text-ink">{website}</p>
+            <p className="text-muted">{website}</p>
             <p className="text-muted">{chapter.email}</p>
           </div>
         </div>
@@ -377,7 +377,7 @@ function Notes({ id }: { id: string }) {
 
   return (
     <div className="space-y-6">
-      <Card title="Add a Note">
+      <FoldCard title="Add a Note">
         <form
           className="space-y-3"
           onSubmit={(e) => {
@@ -397,8 +397,8 @@ function Notes({ id }: { id: string }) {
             Save note
           </button>
         </form>
-      </Card>
-      <Card title="Staff Notes">
+      </FoldCard>
+      <FoldCard title={`Staff Notes (${notes.length})`}>
         {notes.length === 0 ? (
           <Empty>No notes yet. Jot down anything future-you will thank you for.</Empty>
         ) : (
@@ -449,7 +449,22 @@ function Notes({ id }: { id: string }) {
             ))}
           </ul>
         )}
-      </Card>
+      </FoldCard>
     </div>
+  );
+}
+
+/** A card that starts closed and opens when its title is selected. */
+function FoldCard({ title, children }: { title: string; children: React.ReactNode }) {
+  return (
+    <details className="group rounded-2xl border border-line bg-white shadow-sm">
+      <summary className="flex cursor-pointer list-none items-center justify-between gap-3 p-6 [&::-webkit-details-marker]:hidden">
+        <h2 className="text-2xl font-semibold">{title}</h2>
+        <span aria-hidden className="text-2xl text-plum transition-transform group-open:rotate-180">
+          ⌄
+        </span>
+      </summary>
+      <div className="px-6 pb-6">{children}</div>
+    </details>
   );
 }
