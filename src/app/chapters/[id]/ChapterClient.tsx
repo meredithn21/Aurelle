@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { briefings, chapterById, events, fmtDate, label, latestFlags, TODAY, type Evidence, type Mention } from "@/lib/data";
+import { briefings, chapterById, events, flagById, fmtDate, label, latestFlags, TODAY, type Evidence, type Mention } from "@/lib/data";
 import { useStore } from "@/lib/store";
 import { LogContactDialog, SourceViewer } from "@/components/dialogs";
 import { Card, Empty, Field, PRIVACY_HELP, Tabs, Tag, btn, inputCls } from "@/components/ui";
@@ -42,7 +42,10 @@ export default function ChapterClient({ id }: { id: string }) {
         <p className="text-lg text-muted">{chapter.email}</p>
       </div>
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(320px,1fr)_2fr]">
-        <OpenItems id={id} />
+        <div className="space-y-6">
+          <OpenItems id={id} />
+          <SnoozedItems id={id} />
+        </div>
         <div>
           <Tabs tabs={TABS} active={tab} onChange={setTab} label="Chapter sections" />
           <div role="tabpanel" id={`panel-${tab}`} aria-labelledby={`tab-${tab}`}>
@@ -58,11 +61,10 @@ export default function ChapterClient({ id }: { id: string }) {
 }
 
 function OpenItems({ id }: { id: string }) {
-  const { openItems, snoozedItems } = useStore();
+  const { openItems } = useStore();
   const open = openItems.filter((f) => f.chapterId === id);
-  const snoozed = snoozedItems.filter((f) => f.chapterId === id);
   return (
-    <Card title="Open Items" className="lg:sticky lg:top-6">
+    <Card title="Open Items">
       {open.length === 0 ? (
         <Empty>No open items. All caught up here!</Empty>
       ) : (
@@ -72,24 +74,38 @@ function OpenItems({ id }: { id: string }) {
           ))}
         </ul>
       )}
-      {snoozed.length > 0 && (
-        <details className="mt-4 rounded-xl bg-paper px-4 py-3">
-          <summary className="cursor-pointer font-semibold text-plum">Snoozed ({snoozed.length})</summary>
-          <ul className="divide-y divide-line">
-            {snoozed.map((f) => (
-              <ItemRow key={f.id} f={f} showChapter={false} />
-            ))}
-          </ul>
-        </details>
+    </Card>
+  );
+}
+
+function SnoozedItems({ id }: { id: string }) {
+  const { snoozedItems } = useStore();
+  const snoozed = snoozedItems.filter((f) => f.chapterId === id);
+  return (
+    <Card title="Snoozed">
+      {snoozed.length === 0 ? (
+        <p className="text-muted">Nothing snoozed right now.</p>
+      ) : (
+        <ul className="divide-y divide-line">
+          {snoozed.map((f) => (
+            <ItemRow key={f.id} f={f} showChapter={false} />
+          ))}
+        </ul>
       )}
     </Card>
   );
 }
 
 function History({ id }: { id: string }) {
-  const { contacts, item } = useStore();
+  const { contacts, item, reopen } = useStore();
   const [logOpen, setLogOpen] = useState(false);
-  type Entry = { key: string; date: string; title: string; tag: string; tone: "teal" | "plain" | "orchid"; detail?: string };
+  type Entry = { key: string; date: string; title: string; tag: string; tone: "teal" | "plain" | "orchid"; detail?: string; reopenId?: string };
+  // A dismissed item can be reopened when the same issue is in this week's briefing and isn't already open.
+  const current = new Map(latestFlags.filter((f) => f.chapterId === id).map((f) => [`${f.type}|${f.eventTitle ?? ""}`, f.id]));
+  const reopenTarget = (itemId: string, type: string) => {
+    const target = current.get(`${type}|${flagById[itemId]?.eventTitle ?? ""}`);
+    return target && item(target).status !== "open" ? target : undefined;
+  };
   const mine = contacts.filter((c) => c.chapterId === id);
   const byItem = new Map(mine.filter((c) => c.itemId).map((c) => [c.itemId!, c]));
   const entries: Entry[] = [];
@@ -102,25 +118,42 @@ function History({ id }: { id: string }) {
       if (b.live) {
         const s = item(it.id);
         const tag = s.status === "open" ? "Open in this week's briefing" : s.status === "sent" ? "Check-in sent" : s.status === "snoozed" ? `Snoozed until ${fmtDate(s.snoozeUntil)}` : "Dismissed";
-        entries.push({ key: it.id, date: s.date ?? b.date, title: label(it.type), tag, tone: s.status === "sent" ? "teal" : s.status === "open" ? "orchid" : "plain", detail: contactDetail(c) });
+        entries.push({
+          key: it.id,
+          date: s.date ?? b.date,
+          title: label(it.type),
+          tag,
+          tone: s.status === "sent" ? "teal" : s.status === "open" ? "orchid" : "plain",
+          detail: contactDetail(c),
+          reopenId: s.status === "dismissed" ? it.id : undefined,
+        });
       } else {
         const o = it.outcome ?? "open";
         entries.push({
           key: it.id,
-          date: it.outcomeDate ?? b.date,
+          // A snooze is dated by the day it was set; its outcome date is when it came back.
+          date: o === "snoozed" ? b.date : (it.outcomeDate ?? b.date),
           title: label(it.type),
-          tag: o === "contact_logged" ? "Logged by staff" : OUTCOME_WORDS[o],
+          tag: o === "contact_logged" ? "Logged by staff" : o === "snoozed" && it.outcomeDate ? `Snoozed until ${fmtDate(it.outcomeDate)}` : OUTCOME_WORDS[o],
           tone: o === "sent" || o === "contact_logged" ? "teal" : "plain",
           detail: contactDetail(c),
+          reopenId: o === "dismissed" ? reopenTarget(it.id, it.type) : undefined,
         });
       }
     }
   }
   // Contacts staff logged on their own, outside a briefing item.
   for (const c of mine.filter((c) => !c.itemId)) {
-    entries.push({ key: c.id, date: c.date, title: "Contact logged", tag: "Logged by staff", tone: "teal", detail: contactDetail(c) });
+    entries.push({ key: c.id, date: c.date, title: "Contact Logged", tag: "Logged by staff", tone: "teal", detail: contactDetail(c) });
   }
   entries.sort((a, b) => b.date.localeCompare(a.date) || a.key.localeCompare(b.key));
+  // Show Reopen once per issue, on its newest dismissed entry.
+  const shown = new Set<string>();
+  for (const e of entries) {
+    if (!e.reopenId) continue;
+    if (shown.has(e.reopenId)) e.reopenId = undefined;
+    else shown.add(e.reopenId);
+  }
 
   return (
     <Card
@@ -137,13 +170,20 @@ function History({ id }: { id: string }) {
       ) : (
         <ol className="max-h-[720px] space-y-4 overflow-y-auto pr-2">
           {entries.map((e) => (
-            <li key={e.key} className="border-l-4 border-yellow pl-4">
-              <p className="text-muted">{fmtDate(e.date, { year: true })}</p>
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="font-semibold">{e.title}</span>
-                <Tag tone={e.tone}>{e.tag}</Tag>
+            <li key={e.key} className="flex items-start gap-4 border-l-4 border-yellow pl-4">
+              <div className="min-w-0 flex-1">
+                <p className="text-muted">{fmtDate(e.date, { year: true })}</p>
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="font-semibold">{e.title}</span>
+                  <Tag tone={e.tone}>{e.tag}</Tag>
+                </div>
+                {e.detail && <p className="mt-1 text-ink">{e.detail}</p>}
               </div>
-              {e.detail && <p className="mt-1 text-ink">{e.detail}</p>}
+              {e.reopenId && (
+                <button type="button" className={`${btn.secondary} self-center`} onClick={() => reopen(e.reopenId!)}>
+                  Reopen
+                </button>
+              )}
             </li>
           ))}
         </ol>

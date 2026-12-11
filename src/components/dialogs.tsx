@@ -31,11 +31,13 @@ export function SourceViewer({ evidence, onClose }: { evidence: Evidence | null;
 }
 
 export const CHANNELS = ["Phone", "Email sent outside Aurelle", "In person or video", "Other"];
+export const TOPICS = ["Upcoming events", "Leadership and volunteer roles", "Newsletter or page updates", "Celebrating good news", "Offered help or resources"];
 
 /** Shared Log a contact dialog. */
 export function LogContactDialog({ open, onClose, chapterId }: { open: boolean; onClose: () => void; chapterId?: string }) {
   const { logContact } = useStore();
   const [form, setForm] = useState({ chapterId: chapterId ?? chapters[0].id, date: TODAY, channel: CHANNELS[0], staff: "", note: "" });
+  const [topics, setTopics] = useState<string[]>([]);
   const [error, setError] = useState("");
   const set = (k: keyof typeof form, v: string) => setForm((f) => ({ ...f, [k]: v }));
 
@@ -45,12 +47,15 @@ export function LogContactDialog({ open, onClose, chapterId }: { open: boolean; 
         className="space-y-4"
         onSubmit={(e) => {
           e.preventDefault();
-          if (!form.staff.trim() || !form.note.trim()) {
-            setError("Please add who reached out and a short note.");
+          if (!form.staff.trim()) {
+            setError("Please add who reached out.");
             return;
           }
-          logContact({ chapterId: form.chapterId, date: form.date, channel: form.channel, staff: form.staff.trim(), note: form.note.trim() });
+          const talked = topics.length ? `Talked about: ${topics.join(", ").toLowerCase()}.` : "";
+          const note = [talked, form.note.trim()].filter(Boolean).join(" ") || "Checked in with the chapter.";
+          logContact({ chapterId: form.chapterId, date: form.date, channel: form.channel, staff: form.staff.trim(), note });
           setForm((f) => ({ ...f, staff: "", note: "" }));
+          setTopics([]);
           setError("");
           onClose();
         }}
@@ -79,7 +84,23 @@ export function LogContactDialog({ open, onClose, chapterId }: { open: boolean; 
         <Field label="Staff first name or role">
           <input className={inputCls} value={form.staff} onChange={(e) => set("staff", e.target.value)} placeholder="Jordan" />
         </Field>
-        <Field label="Short note" help={PRIVACY_HELP}>
+        <fieldset>
+          <legend className="mb-2 font-semibold text-ink">What did you talk about?</legend>
+          <div className="grid gap-2 sm:grid-cols-2">
+            {TOPICS.map((t) => (
+              <label key={t} className="flex items-center gap-3">
+                <input
+                  type="checkbox"
+                  className="h-5 w-5 accent-plum"
+                  checked={topics.includes(t)}
+                  onChange={(e) => setTopics((ts) => (e.target.checked ? [...ts, t] : ts.filter((x) => x !== t)))}
+                />
+                {t}
+              </label>
+            ))}
+          </div>
+        </fieldset>
+        <Field label="Short note (optional)" help={PRIVACY_HELP}>
           <textarea className={inputCls} rows={3} value={form.note} onChange={(e) => set("note", e.target.value)} placeholder="Quick call about the January social." />
         </Field>
         {error && <p className="text-coral-dark">{error}</p>}
