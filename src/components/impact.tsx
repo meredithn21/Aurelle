@@ -52,9 +52,9 @@ export function Tiles({ data }: { data: ReturnType<typeof useImpact> }) {
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
       {tiles.map((t) => (
         <div key={t.label} className="rounded-2xl border border-line bg-white p-5 shadow-sm print:shadow-none">
-          <div className="mb-2 h-2 w-12 rounded-full bg-yellow" aria-hidden />
           <p className="font-display text-4xl font-semibold text-plum">{t.n}</p>
-          <p className="mt-1 text-ink">{t.label}</p>
+          <div className="mt-2 mb-3 h-2 w-12 rounded-full bg-yellow" aria-hidden />
+          <p className="text-ink">{t.label}</p>
           {t.sub && <p className="text-muted">{t.sub}</p>}
         </div>
       ))}
