@@ -488,7 +488,7 @@ function ContactCard({ website, email, social }: { website: string; email: strin
         <MailIcon /> {email}
       </p>
       {social.length > 0 && (
-        <div className="mt-2 flex gap-3 text-coral-dark">
+        <div className="mt-2 flex gap-3 text-coral">
           {social.map((k) => (
             <SocialIcon key={k} kind={k} />
           ))}
@@ -502,7 +502,7 @@ const iconProps = { width: 20, height: 20, viewBox: "0 0 24 24", fill: "none", s
 
 function GlobeIcon() {
   return (
-    <svg {...iconProps} className="shrink-0 text-coral-dark" aria-hidden>
+    <svg {...iconProps} className="shrink-0 text-coral" aria-hidden>
       <circle cx="12" cy="12" r="9" />
       <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
     </svg>
@@ -511,7 +511,7 @@ function GlobeIcon() {
 
 function MailIcon() {
   return (
-    <svg {...iconProps} className="shrink-0 text-coral-dark" aria-hidden>
+    <svg {...iconProps} className="shrink-0 text-coral" aria-hidden>
       <rect x="3" y="5" width="18" height="14" rx="2" />
       <path d="m3 7 9 6 9-6" />
     </svg>
