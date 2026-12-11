@@ -209,7 +209,8 @@ for (const ev of events) {
       sourceType: kind,
       quote: kind === "Newsletter" ? `Save the date: ${ev.title.split(": ")[1]}.` : `Join us for ${ev.title.split(": ")[1]}. Bring a friend!`,
       date: addDays(ev.date, -lead) > TODAY ? addDays(TODAY, -2) : addDays(ev.date, -lead),
-      url: kind === "Chapter page" ? pageUrl(ev.chapterId) : null,
+      // Simulated mentions are not on the ICAA test site, so they carry no link.
+      url: null,
     });
   }
   ev.mentions.sort((a, b) => b.date.localeCompare(a.date));
@@ -399,7 +400,7 @@ flags.push(
     label: LABELS.ACHIEVEMENT,
     summary: "A recent chapter message celebrates a big turnout at last week's event.",
     eventTitle: null,
-    evidence: [{ sourceType: "Chapter message", quote: "Thanks to everyone who came out last week. What a turnout!", date: "2026-11-24", url: pageUrl("newark") }],
+    evidence: [{ sourceType: "Chapter message", quote: "Thanks to everyone who came out last week. What a turnout!", date: "2026-11-24", url: null }], // demo-only, not on the test site
   },
 );
 
