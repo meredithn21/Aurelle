@@ -128,7 +128,7 @@ export function CheckinsChart({ monthly, width }: { monthly: Month[]; width?: nu
     <BarChart
       id="checkins"
       title="Check-in messages sent by month, 2026"
-      desc="Check-ins dip from May through July and rise in August and September. The table has the same numbers."
+      desc="Check-ins dip from May through July and rise in August and September."
       monthly={monthly}
       series={[{ key: "checkins", label: "Check-ins sent", color: "#561840" }]}
       width={width}
@@ -141,7 +141,7 @@ export function ChaptersChart({ monthly, width }: { monthly: Month[]; width?: nu
     <BarChart
       id="chapters"
       title="Chapters checked in with, and chapters re-engaged, by month, 2026"
-      desc="Out of 10 chapters. Re-engaged chapters are counted in the month of their check-in. The table has the same numbers."
+      desc="Out of 10 chapters. Re-engaged chapters are counted in the month of their check-in."
       monthly={monthly}
       series={[
         { key: "checkedIn", label: "Chapters checked in with", color: "#561840" },
