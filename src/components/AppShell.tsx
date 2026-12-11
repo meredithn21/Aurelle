@@ -98,7 +98,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
       <footer className="no-print bg-plum text-cream">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-8 px-6 py-5">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/aurelle-logo-cream.svg" alt="Aurelle" className="h-8 w-auto" />
+          <img src="/brand/aurelle-logo-cream-footer.svg" alt="Aurelle" className="h-8 w-auto" />
           <nav aria-label="Footer" className="flex flex-1 gap-6">
             <Link href="/about" className="text-cream underline-offset-4 hover:underline">
               About
