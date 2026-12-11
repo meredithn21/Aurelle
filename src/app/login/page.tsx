@@ -17,7 +17,7 @@ export default function LoginPage() {
       <main className="mx-auto grid w-full max-w-6xl flex-1 items-center gap-12 px-6 py-16 md:grid-cols-[1.2fr_1fr]">
         <div>
           <Logo className="mb-10 h-24 md:h-28" />
-          <h1 className="text-5xl font-semibold leading-tight md:text-6xl">Know which chapters need a “Hello” this week.</h1>
+          <h1 className="text-5xl font-semibold leading-tight md:text-6xl">Know which chapters need a “hello” this week.</h1>
           <p className="mt-6 max-w-xl text-xl text-muted">
             Every Monday, Aurelle takes a look at your chapters to draft a quick message where it&apos;s needed, so you can invest your time in the meaningful
             conversations.
