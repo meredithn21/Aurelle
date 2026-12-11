@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useStore } from "@/lib/store";
-import { Card, Tag, btn } from "@/components/ui";
+import { Card, btn } from "@/components/ui";
 
 const RULES: { name: string; rule: string }[] = [
   { name: "Upcoming events", rule: "Flag when no upcoming event is listed. Events 0 to 3 days out are not flagged for promotion, since it's a bit late to help by then." },
@@ -61,7 +61,7 @@ export default function SettingsPage() {
                 )}
               </form>
               <span>
-                <Tag tone="teal">In use</Tag>
+                <InUseToggle />
               </span>
             </li>
             {RULES.map((r) => (
@@ -69,7 +69,7 @@ export default function SettingsPage() {
                 <span className="font-semibold">{r.name}</span>
                 <span>{r.rule}</span>
                 <span>
-                  <Tag tone="teal">In use</Tag>
+                  <InUseToggle />
                 </span>
               </li>
             ))}
@@ -83,7 +83,7 @@ export default function SettingsPage() {
           rules before the next Monday.
         </p>
         <div
-          className="relative h-8 w-full rounded-full border-2 border-plum bg-yellow"
+          className="relative h-8 w-full rounded-full bg-yellow"
           role="meter"
           aria-valuemin={0}
           aria-valuemax={100}
@@ -103,10 +103,22 @@ export default function SettingsPage() {
             <span className="inline-block h-4 w-6 rounded bg-plum" aria-hidden /> Not flagged
           </span>
           <span className="flex items-center gap-2">
-            <span className="inline-block h-4 w-6 rounded border-2 border-plum bg-yellow" aria-hidden /> Flagged as inaccurate
+            <span className="inline-block h-4 w-6 rounded bg-yellow" aria-hidden /> Flagged as inaccurate
           </span>
         </p>
       </Card>
     </div>
+  );
+}
+
+/** A switch drawn in the "on" position. For the demo it is a picture only and cannot be turned off. */
+function InUseToggle() {
+  return (
+    <span className="inline-flex items-center gap-2 whitespace-nowrap">
+      <span className="relative inline-block h-7 w-12 rounded-full bg-teal" aria-hidden>
+        <span className="absolute right-1 top-1 h-5 w-5 rounded-full bg-white shadow" />
+      </span>
+      <span className="font-semibold text-teal">In use</span>
+    </span>
   );
 }

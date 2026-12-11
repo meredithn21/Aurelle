@@ -3,25 +3,33 @@
 import { briefings, chapterById, fmtDate, impact, MONTHS, TODAY } from "@/lib/data";
 import { useStore } from "@/lib/store";
 
+export type Month = { month: number; checkins: number; checkedIn: number; reengaged: number };
+
 export function useImpact() {
   const { state } = useStore();
   const live = briefings.find((b) => b.live);
-  const liveSent = live ? live.items.filter((i) => state.items[i.id]?.status === "sent").length : 0;
+  const liveSentItems = live ? live.items.filter((i) => state.items[i.id]?.status === "sent") : [];
   const liveResolved = live ? live.items.filter((i) => ["sent", "dismissed"].includes(state.items[i.id]?.status ?? "")).length : 0;
-  const monthly = impact.monthly.map((m) => ({ ...m, checkins: m.checkins + (m.month === Number(TODAY.slice(5, 7)) ? liveSent : 0) }));
+  const thisMonth = Number(TODAY.slice(5, 7));
+  const monthly: Month[] = impact.monthly.map((m) => {
+    const isNow = m.month === thisMonth;
+    const checkedIn = new Set([...m.chaptersCheckedIn, ...(isNow ? liveSentItems.map((i) => i.chapterId) : [])]);
+    return { month: m.month, checkins: m.checkins + (isNow ? liveSentItems.length : 0), checkedIn: checkedIn.size, reengaged: m.chaptersReengaged.length };
+  });
   const checkins = monthly.reduce((s, m) => s + m.checkins, 0);
+  const workedPct = checkins ? Math.round((impact.checkinsWorked / checkins) * 100) : 0;
   const resolved =
     briefings.filter((b) => !b.live).reduce((s, b) => s + b.items.filter((i) => ["sent", "contact_logged", "dismissed"].includes(i.outcome ?? "")).length, 0) + liveResolved;
   const chaptersReviewed = briefings.length * 10;
   const hoursLow = Math.round((chaptersReviewed * 7.5) / 60);
   const hoursHigh = Math.round((chaptersReviewed * 10) / 60);
-  return { monthly, checkins, resolved, reengaged: impact.reengaged, reengagedChapters: new Set(impact.reengaged.map((r) => r.chapterId)).size, chaptersReviewed, hoursLow, hoursHigh };
+  return { monthly, checkins, workedPct, resolved, reengaged: impact.reengaged, chaptersReviewed, hoursLow, hoursHigh };
 }
 
 export function Tiles({ data }: { data: ReturnType<typeof useImpact> }) {
   const tiles = [
     { n: data.checkins, label: "Check-ins sent this year", sub: "" },
-    { n: data.reengaged.length, label: "Chapters re-engaged within 30 days after a check-in", sub: "" },
+    { n: `${data.workedPct}%`, label: "Check-ins followed by new chapter activity", sub: "(within 30 days)" },
     { n: data.resolved, label: "Flags resolved", sub: "(sent, logged or dismissed)" },
     { n: `${data.hoursLow} to ${data.hoursHigh} hours`, label: "Estimated staff time saved", sub: `(${data.chaptersReviewed} chapter reviews)` },
   ];
@@ -39,23 +47,28 @@ export function Tiles({ data }: { data: ReturnType<typeof useImpact> }) {
   );
 }
 
-/** Check-ins per month (solid bars) with re-engaged chapters per month (striped bars). Values are printed on the bars. */
-export function MonthlyChart({ monthly, width = 960 }: { monthly: { month: number; checkins: number; reengaged: number }[]; width?: number }) {
-  // Keep width at or below the rendered pixel width so 16px labels never shrink.
+type Series = { key: "checkins" | "checkedIn" | "reengaged"; label: string; color: string };
+
+/**
+ * Monthly bar chart. Values show when a bar is hovered or focused (and always in print).
+ * Keep width at or below the rendered pixel width so 16px labels never shrink.
+ */
+function BarChart({ id, title, desc, monthly, series, max: fixedMax, width = 960 }: { id: string; title: string; desc: string; monthly: Month[]; series: Series[]; max?: number; width?: number }) {
   const W = width;
-  const H = 340;
+  const H = 320;
   const pad = { l: 48, r: 16, t: 28, b: 44 };
-  const max = Math.max(5, ...monthly.map((m) => m.checkins));
+  const max = fixedMax ?? Math.max(5, ...monthly.flatMap((m) => series.map((s) => m[s.key])));
   const ch = H - pad.t - pad.b;
   const slot = (W - pad.l - pad.r) / 12;
-  const bw = slot * 0.36;
+  const gap = 4;
+  const bw = (slot * 0.76 - gap * (series.length - 1)) / series.length;
   const y = (v: number) => pad.t + ch - (v / max) * ch;
   const ticks = [0, Math.round(max / 2), max];
   return (
     <figure>
-      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby="chart-title chart-desc" className="w-full">
-        <title id="chart-title">Check-in messages sent and chapters re-engaged, by month, 2026</title>
-        <desc id="chart-desc">Plum bars show check-ins sent and coral bars show chapters re-engaged, each month. Check-ins dip from May through July and rise in August and September. The table has the same numbers.</desc>
+      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby={`${id}-title ${id}-desc`} className="w-full">
+        <title id={`${id}-title`}>{title}</title>
+        <desc id={`${id}-desc`}>{desc}</desc>
         {ticks.map((t) => (
           <g key={t}>
             <line x1={pad.l} x2={W - pad.r} y1={y(t)} y2={y(t)} stroke="#e8dfe3" />
@@ -68,14 +81,28 @@ export function MonthlyChart({ monthly, width = 960 }: { monthly: { month: numbe
           const x0 = pad.l + i * slot + slot * 0.12;
           return (
             <g key={m.month}>
-              <rect x={x0} y={y(m.checkins)} width={bw} height={Math.max(0, pad.t + ch - y(m.checkins))} fill="#561840" rx="3" />
-              <text x={x0 + bw / 2} y={y(m.checkins) - 6} textAnchor="middle" fontSize="16" fill="#2a1626">
-                {m.checkins}
-              </text>
-              <rect x={x0 + bw + 4} y={y(m.reengaged)} width={bw} height={Math.max(0, pad.t + ch - y(m.reengaged))} fill="#ff8470" stroke="#561840" strokeWidth="1" rx="3" />
-              <text x={x0 + bw * 1.5 + 4} y={y(m.reengaged) - 6} textAnchor="middle" fontSize="16" fill="#2a1626">
-                {m.reengaged}
-              </text>
+              {series.map((s, j) => {
+                const v = m[s.key];
+                const x = x0 + j * (bw + gap);
+                return (
+                  <g key={s.key} className="group outline-none" tabIndex={0} aria-label={`${MONTHS[i]}, ${s.label}: ${v}`}>
+                    {/* A taller invisible target makes short bars easy to hover. */}
+                    <rect x={x} y={pad.t} width={bw} height={ch} fill="transparent" />
+                    <rect x={x} y={y(v)} width={bw} height={Math.max(0, pad.t + ch - y(v))} fill={s.color} rx="3" className="group-hover:opacity-85 group-focus:opacity-85" />
+                    <text
+                      x={x + bw / 2}
+                      y={y(v) - 6}
+                      textAnchor="middle"
+                      fontSize="16"
+                      fontWeight="600"
+                      fill="#2a1626"
+                      className="pointer-events-none opacity-0 group-hover:opacity-100 group-focus:opacity-100 print:opacity-100"
+                    >
+                      {v}
+                    </text>
+                  </g>
+                );
+              })}
               <text x={pad.l + i * slot + slot / 2} y={H - 14} textAnchor="middle" fontSize="16" fill="#2a1626">
                 {MONTHS[i]}
               </text>
@@ -83,22 +110,50 @@ export function MonthlyChart({ monthly, width = 960 }: { monthly: { month: numbe
           );
         })}
       </svg>
-      <figcaption className="mt-2 flex flex-wrap gap-6">
-        <span className="flex items-center gap-2">
-          <span className="inline-block h-4 w-6 rounded bg-plum" aria-hidden /> Check-ins sent (plum)
-        </span>
-        <span className="flex items-center gap-2">
-          <svg width="24" height="16" aria-hidden>
-            <rect x="0.5" y="0.5" width="23" height="15" rx="3" fill="#ff8470" stroke="#561840" />
-          </svg>
-          Chapters re-engaged after a check-in (coral)
-        </span>
-      </figcaption>
+      {series.length > 1 && (
+        <figcaption className="mt-2 flex flex-wrap gap-6">
+          {series.map((s) => (
+            <span key={s.key} className="flex items-center gap-2">
+              <span className="inline-block h-4 w-6 rounded" style={{ background: s.color }} aria-hidden /> {s.label}
+            </span>
+          ))}
+        </figcaption>
+      )}
     </figure>
   );
 }
 
-export function MonthlyTable({ monthly }: { monthly: { month: number; checkins: number; reengaged: number }[] }) {
+export function CheckinsChart({ monthly, width }: { monthly: Month[]; width?: number }) {
+  return (
+    <BarChart
+      id="checkins"
+      title="Check-in messages sent by month, 2026"
+      desc="Check-ins dip from May through July and rise in August and September. The table has the same numbers."
+      monthly={monthly}
+      series={[{ key: "checkins", label: "Check-ins sent", color: "#561840" }]}
+      width={width}
+    />
+  );
+}
+
+export function ChaptersChart({ monthly, width }: { monthly: Month[]; width?: number }) {
+  return (
+    <BarChart
+      id="chapters"
+      title="Chapters checked in with, and chapters re-engaged, by month, 2026"
+      desc="Out of 10 chapters. Re-engaged chapters are counted in the month of their check-in. The table has the same numbers."
+      monthly={monthly}
+      series={[
+        { key: "checkedIn", label: "Chapters checked in with", color: "#561840" },
+        { key: "reengaged", label: "Chapters re-engaged", color: "#ff8470" },
+      ]}
+      max={10}
+      width={width}
+    />
+  );
+}
+
+export function MonthlyTable({ monthly }: { monthly: Month[] }) {
   return (
     <table className="w-full text-left">
       <caption className="mb-2 text-left font-semibold text-plum">Same numbers as a table</caption>
@@ -106,6 +161,7 @@ export function MonthlyTable({ monthly }: { monthly: { month: number; checkins: 
         <tr>
           <th className="py-2 pr-4">Month</th>
           <th className="py-2 pr-4">Check-ins sent</th>
+          <th className="py-2 pr-4">Chapters checked in with</th>
           <th className="py-2">Chapters re-engaged</th>
         </tr>
       </thead>
@@ -114,6 +170,7 @@ export function MonthlyTable({ monthly }: { monthly: { month: number; checkins: 
           <tr key={m.month}>
             <td className="py-1 pr-4">{MONTHS[m.month - 1]}</td>
             <td className="py-1 pr-4">{m.checkins}</td>
+            <td className="py-1 pr-4">{m.checkedIn}</td>
             <td className="py-1">{m.reengaged}</td>
           </tr>
         ))}

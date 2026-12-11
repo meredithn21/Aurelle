@@ -357,7 +357,7 @@ for (const f of replayFiles) {
   const week = data.as_of_date;
   for (const c of data.chapters) {
     c.flags.forEach((fl, i) => {
-      // The membership rules are still proposed, so they are left out of the app (see Future features on About).
+      // The membership rules are still proposed, so they are left out of the app (see Opportunities for Future Enhancements on About).
       // Ids keep the original position, so they match the replay files.
       if (PROPOSED_TYPES.has(fl.flag_type)) return;
       if (fl.flag_type === "ONLINE_PRESENCE" && /No contact email/.test(fl.summary)) latestOnlinePresence.add(`${week}|${c.chapter_id}`);
@@ -623,11 +623,20 @@ for (const ci of [...checkins].sort((a, b) => a.date.localeCompare(b.date))) {
   if (reengaged.some((r) => r.chapterId === ci.chapterId && r.activityDate === next)) continue;
   reengaged.push({ chapterId: ci.chapterId, checkinDate: ci.date, activityDate: next });
 }
-const monthly = Array.from({ length: 12 }, (_, i) => ({
-  month: i + 1,
-  checkins: checkins.filter((c) => monthOf(c.date) === i + 1 && c.date <= TODAY).length,
-  reengaged: reengaged.filter((r) => monthOf(r.activityDate) === i + 1).length,
-}));
+// A check-in "worked" when the chapter had new activity within 30 days after it.
+const worked = (ci) => ACT[ci.chapterId].some((x) => x > ci.date && diffDays(x, ci.date) <= 30 && x <= TODAY);
+const uniq = (xs) => [...new Set(xs)].sort();
+const monthly = Array.from({ length: 12 }, (_, i) => {
+  const inMonth = checkins.filter((c) => monthOf(c.date) === i + 1 && c.date <= TODAY);
+  return {
+    month: i + 1,
+    checkins: inMonth.length,
+    // Distinct chapters, so these never go above 10. Re-engaged chapters are counted in the month of the check-in.
+    chaptersCheckedIn: uniq(inMonth.map((c) => c.chapterId)),
+    chaptersReengaged: uniq(inMonth.filter(worked).map((c) => c.chapterId)),
+  };
+});
+const checkinsWorked = checkins.filter(worked).length;
 
 // ---------- chapters out ----------
 const chaptersOut = CHAPTERS.map((c) => ({
@@ -648,7 +657,7 @@ write("events.json", events);
 write("comms.json", comms);
 write("briefings.json", briefings);
 write("contacts.json", contacts);
-write("impact.json", { monthly, reengaged, labels: LABELS });
+write("impact.json", { monthly, reengaged, checkinsWorked, labels: Object.fromEntries(Object.entries(LABELS).filter(([k]) => !PROPOSED_TYPES.has(k))) });
 
 console.log({ flags: flags.length, drafts: drafts.length, real: drafts.filter((x) => x.source !== "template").length, events: events.length, comms: comms.length, briefings: briefings.length, contacts: contacts.length, checkins: checkins.length, reengaged: reengaged.length });
-console.log(monthly.map((m) => `${m.month}:${m.checkins}/${m.reengaged}`).join(" "));
+console.log(monthly.map((m) => `${m.month}:${m.checkins}/${m.chaptersCheckedIn.length}/${m.chaptersReengaged.length}`).join(" "), { checkinsWorked });

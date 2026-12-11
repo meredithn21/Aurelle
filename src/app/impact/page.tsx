@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { Card, btn } from "@/components/ui";
-import { MonthlyChart, MonthlyTable, ReengagedList, Tiles, useImpact } from "@/components/impact";
+import { ChaptersChart, CheckinsChart, MonthlyTable, ReengagedList, Tiles, useImpact } from "@/components/impact";
 
 export default function ImpactPage() {
   const data = useImpact();
@@ -17,11 +17,15 @@ export default function ImpactPage() {
         </Link>
       </div>
       <Tiles data={data} />
-      <Card title="Check-ins and re-engagement by month">
-        <MonthlyChart monthly={data.monthly} />
+      <Card title="Check-ins sent by month">
+        <CheckinsChart monthly={data.monthly} />
+      </Card>
+      <Card title="Chapters checked in with and re-engaged, by month">
+        <p className="-mt-2 mb-3 text-muted">Out of 10 chapters. A chapter counts once a month, however many check-ins it got.</p>
+        <ChaptersChart monthly={data.monthly} />
         <details className="mt-4">
-          <summary className="cursor-pointer text-plum underline underline-offset-4">Show as a table</summary>
-          <div className="mt-3 max-w-lg">
+          <summary className="cursor-pointer text-plum underline underline-offset-4">Show both charts as a table</summary>
+          <div className="mt-3 max-w-2xl">
             <MonthlyTable monthly={data.monthly} />
           </div>
         </details>

@@ -3,62 +3,241 @@
   {
    "month": 1,
    "checkins": 15,
-   "reengaged": 7
+   "chaptersCheckedIn": [
+    "colorado-springs",
+    "greater-rochester",
+    "madison",
+    "newark",
+    "northern-vermont",
+    "virginia-commonwealth",
+    "wichita"
+   ],
+   "chaptersReengaged": [
+    "greater-rochester",
+    "madison",
+    "newark",
+    "northern-vermont",
+    "virginia-commonwealth",
+    "wichita"
+   ]
   },
   {
    "month": 2,
    "checkins": 14,
-   "reengaged": 6
+   "chaptersCheckedIn": [
+    "buffalo",
+    "colorado-springs",
+    "duluth",
+    "madison",
+    "northern-vermont"
+   ],
+   "chaptersReengaged": [
+    "buffalo",
+    "colorado-springs",
+    "duluth",
+    "madison",
+    "northern-vermont"
+   ]
   },
   {
    "month": 3,
    "checkins": 13,
-   "reengaged": 10
+   "chaptersCheckedIn": [
+    "buffalo",
+    "colorado-springs",
+    "duluth",
+    "madison",
+    "newark",
+    "north-dakota",
+    "virginia-commonwealth"
+   ],
+   "chaptersReengaged": [
+    "buffalo",
+    "colorado-springs",
+    "duluth",
+    "madison",
+    "newark",
+    "north-dakota",
+    "virginia-commonwealth"
+   ]
   },
   {
    "month": 4,
    "checkins": 10,
-   "reengaged": 6
+   "chaptersCheckedIn": [
+    "buffalo",
+    "colorado-springs",
+    "duluth",
+    "madison",
+    "newark",
+    "northern-vermont",
+    "virginia-commonwealth",
+    "wichita"
+   ],
+   "chaptersReengaged": [
+    "buffalo",
+    "colorado-springs",
+    "duluth",
+    "newark",
+    "northern-vermont",
+    "virginia-commonwealth",
+    "wichita"
+   ]
   },
   {
    "month": 5,
    "checkins": 7,
-   "reengaged": 7
+   "chaptersCheckedIn": [
+    "buffalo",
+    "greater-rochester",
+    "madison",
+    "virginia-commonwealth",
+    "wichita"
+   ],
+   "chaptersReengaged": [
+    "buffalo",
+    "greater-rochester",
+    "madison",
+    "virginia-commonwealth",
+    "wichita"
+   ]
   },
   {
    "month": 6,
    "checkins": 4,
-   "reengaged": 3
+   "chaptersCheckedIn": [
+    "colorado-springs",
+    "duluth",
+    "newark"
+   ],
+   "chaptersReengaged": [
+    "colorado-springs",
+    "newark"
+   ]
   },
   {
    "month": 7,
    "checkins": 5,
-   "reengaged": 1
+   "chaptersCheckedIn": [
+    "buffalo",
+    "colorado-springs",
+    "greater-rochester",
+    "newark",
+    "virginia-commonwealth"
+   ],
+   "chaptersReengaged": [
+    "buffalo",
+    "newark"
+   ]
   },
   {
    "month": 8,
    "checkins": 27,
-   "reengaged": 14
+   "chaptersCheckedIn": [
+    "buffalo",
+    "colorado-springs",
+    "duluth",
+    "greater-rochester",
+    "madison",
+    "newark",
+    "north-dakota",
+    "northern-vermont",
+    "virginia-commonwealth",
+    "wichita"
+   ],
+   "chaptersReengaged": [
+    "buffalo",
+    "duluth",
+    "greater-rochester",
+    "newark",
+    "north-dakota",
+    "northern-vermont",
+    "virginia-commonwealth",
+    "wichita"
+   ]
   },
   {
    "month": 9,
    "checkins": 31,
-   "reengaged": 12
+   "chaptersCheckedIn": [
+    "buffalo",
+    "colorado-springs",
+    "duluth",
+    "greater-rochester",
+    "madison",
+    "newark",
+    "north-dakota",
+    "northern-vermont",
+    "virginia-commonwealth",
+    "wichita"
+   ],
+   "chaptersReengaged": [
+    "buffalo",
+    "duluth",
+    "greater-rochester",
+    "newark",
+    "northern-vermont",
+    "virginia-commonwealth",
+    "wichita"
+   ]
   },
   {
    "month": 10,
    "checkins": 20,
-   "reengaged": 10
+   "chaptersCheckedIn": [
+    "buffalo",
+    "colorado-springs",
+    "duluth",
+    "greater-rochester",
+    "madison",
+    "newark",
+    "north-dakota",
+    "northern-vermont",
+    "virginia-commonwealth",
+    "wichita"
+   ],
+   "chaptersReengaged": [
+    "buffalo",
+    "duluth",
+    "greater-rochester",
+    "newark",
+    "northern-vermont",
+    "virginia-commonwealth",
+    "wichita"
+   ]
   },
   {
    "month": 11,
    "checkins": 25,
-   "reengaged": 10
+   "chaptersCheckedIn": [
+    "buffalo",
+    "colorado-springs",
+    "duluth",
+    "greater-rochester",
+    "madison",
+    "newark",
+    "north-dakota",
+    "northern-vermont",
+    "virginia-commonwealth",
+    "wichita"
+   ],
+   "chaptersReengaged": [
+    "buffalo",
+    "duluth",
+    "greater-rochester",
+    "newark",
+    "northern-vermont",
+    "virginia-commonwealth",
+    "wichita"
+   ]
   },
   {
    "month": 12,
    "checkins": 1,
-   "reengaged": 0
+   "chaptersCheckedIn": [
+    "northern-vermont"
+   ],
+   "chaptersReengaged": []
   }
  ],
  "reengaged": [
@@ -493,6 +672,7 @@
    "activityDate": "2026-11-26"
   }
  ],
+ "checkinsWorked": 121,
  "labels": {
   "NO_RECENT_COMMS": "No recent messages",
   "NO_UPCOMING_EVENT": "No upcoming events",
@@ -502,8 +682,6 @@
   "ONLINE_PRESENCE": "Contact details",
   "ACHIEVEMENT": "Something to celebrate",
   "ASSISTANCE_REQUEST": "Asked for help",
-  "MEMBERSHIP_RECOGNITION": "New members (proposed rule)",
-  "MEMBERSHIP_SUPPORT": "Membership check-in (proposed rule)",
   "DATE_FORMAT": "Newsletter dates"
  }
 }
