@@ -136,6 +136,78 @@
     "outcome": "sent",
     "outcomeDate": "2026-01-13",
     "inaccurate": false
+   },
+   {
+    "id": "2026-01-12-sim-x9",
+    "chapterId": "duluth",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-14",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-12-sim-x10",
+    "chapterId": "northern-vermont",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-14",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-12-sim-x11",
+    "chapterId": "north-dakota",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-15",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-12-sim-x12",
+    "chapterId": "wichita",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-01-19",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-12-sim-x13",
+    "chapterId": "duluth",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-13",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-12-sim-x14",
+    "chapterId": "colorado-springs",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-01-19",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-12-sim-x15",
+    "chapterId": "colorado-springs",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-13",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-12-sim-x16",
+    "chapterId": "north-dakota",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-14",
+    "inaccurate": true
    }
   ]
  },
@@ -206,6 +278,87 @@
     "outcome": "dismissed",
     "outcomeDate": "2026-01-20",
     "inaccurate": false
+   },
+   {
+    "id": "2026-01-19-sim-x8",
+    "chapterId": "greater-rochester",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-19-sim-x9",
+    "chapterId": "newark",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-19-sim-x10",
+    "chapterId": "newark",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-22",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-19-sim-x11",
+    "chapterId": "northern-vermont",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-21",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-19-sim-x12",
+    "chapterId": "newark",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-21",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-19-sim-x13",
+    "chapterId": "north-dakota",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-22",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-19-sim-x14",
+    "chapterId": "northern-vermont",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-22",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-19-sim-x15",
+    "chapterId": "wichita",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-20",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-01-19-sim-x16",
+    "chapterId": "north-dakota",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-01-26",
+    "inaccurate": false
    }
   ]
  },
@@ -258,6 +411,87 @@
     "outcome": "sent",
     "outcomeDate": "2026-01-28",
     "inaccurate": false
+   },
+   {
+    "id": "2026-01-26-sim-x6",
+    "chapterId": "buffalo",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-02-02",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-26-sim-x7",
+    "chapterId": "newark",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-27",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-26-sim-x8",
+    "chapterId": "madison",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-29",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-26-sim-x9",
+    "chapterId": "north-dakota",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-02-02",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-26-sim-x10",
+    "chapterId": "wichita",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-28",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-26-sim-x11",
+    "chapterId": "virginia-commonwealth",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-29",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-26-sim-x12",
+    "chapterId": "colorado-springs",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-27",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-26-sim-x13",
+    "chapterId": "greater-rochester",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-28",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-01-26-sim-x14",
+    "chapterId": "greater-rochester",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-01-28",
+    "inaccurate": true
    }
   ]
  },
@@ -319,6 +553,96 @@
     "outcome": "dismissed",
     "outcomeDate": "2026-02-02",
     "inaccurate": false
+   },
+   {
+    "id": "2026-02-02-sim-x7",
+    "chapterId": "madison",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-02-04",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-02-02-sim-x8",
+    "chapterId": "newark",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-02-03",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-02-02-sim-x9",
+    "chapterId": "north-dakota",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-02-09",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-02-02-sim-x10",
+    "chapterId": "duluth",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-02-03",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-02-02-sim-x11",
+    "chapterId": "madison",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-02-09",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-02-02-sim-x12",
+    "chapterId": "newark",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-02-03",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-02-02-sim-x13",
+    "chapterId": "madison",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-02-03",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-02-02-sim-x14",
+    "chapterId": "greater-rochester",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-02-04",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-02-02-sim-x15",
+    "chapterId": "colorado-springs",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-02-09",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-02-02-sim-x16",
+    "chapterId": "greater-rochester",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-02-03",
+    "inaccurate": true
    }
   ]
  },
@@ -380,6 +704,87 @@
     "outcome": "contact_logged",
     "outcomeDate": "2026-02-11",
     "inaccurate": false
+   },
+   {
+    "id": "2026-02-09-sim-x7",
+    "chapterId": "north-dakota",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-02-16",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-02-09-sim-x8",
+    "chapterId": "wichita",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-02-12",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-02-09-sim-x9",
+    "chapterId": "greater-rochester",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-02-16",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-02-09-sim-x10",
+    "chapterId": "greater-rochester",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-02-12",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-02-09-sim-x11",
+    "chapterId": "greater-rochester",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-02-16",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-02-09-sim-x12",
+    "chapterId": "north-dakota",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-02-11",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-02-09-sim-x13",
+    "chapterId": "madison",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-02-16",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-02-09-sim-x14",
+    "chapterId": "northern-vermont",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-02-10",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-02-09-sim-x15",
+    "chapterId": "northern-vermont",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-02-12",
+    "inaccurate": true
    }
   ]
  },
@@ -608,6 +1013,87 @@
     "outcome": "sent",
     "outcomeDate": "2026-03-02",
     "inaccurate": false
+   },
+   {
+    "id": "2026-03-02-sim-x10",
+    "chapterId": "wichita",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-09",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-02-sim-x11",
+    "chapterId": "duluth",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-09",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-02-sim-x12",
+    "chapterId": "madison",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-04",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-02-sim-x13",
+    "chapterId": "colorado-springs",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-09",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-02-sim-x14",
+    "chapterId": "colorado-springs",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-09",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-02-sim-x15",
+    "chapterId": "newark",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-02-sim-x16",
+    "chapterId": "newark",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-02-sim-x17",
+    "chapterId": "madison",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-05",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-03-02-sim-x18",
+    "chapterId": "northern-vermont",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-09",
+    "inaccurate": false
    }
   ]
  },
@@ -678,6 +1164,105 @@
     "outcome": "dismissed",
     "outcomeDate": "2026-03-10",
     "inaccurate": false
+   },
+   {
+    "id": "2026-03-09-sim-x8",
+    "chapterId": "duluth",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-11",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-09-sim-x9",
+    "chapterId": "colorado-springs",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-16",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-09-sim-x10",
+    "chapterId": "northern-vermont",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-10",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-09-sim-x11",
+    "chapterId": "north-dakota",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-11",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-09-sim-x12",
+    "chapterId": "colorado-springs",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-16",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-09-sim-x13",
+    "chapterId": "wichita",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-16",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-09-sim-x14",
+    "chapterId": "wichita",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-11",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-09-sim-x15",
+    "chapterId": "greater-rochester",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-10",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-09-sim-x16",
+    "chapterId": "northern-vermont",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-10",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-09-sim-x17",
+    "chapterId": "newark",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-11",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-09-sim-x18",
+    "chapterId": "greater-rochester",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-11",
+    "inaccurate": true
    }
   ]
  },
@@ -720,6 +1305,123 @@
     "summary": "A recent chapter message mentions an award or milestone.",
     "outcome": "dismissed",
     "outcomeDate": "2026-03-16",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-16-sim-x5",
+    "chapterId": "wichita",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-23",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-16-sim-x6",
+    "chapterId": "buffalo",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-19",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-16-sim-x7",
+    "chapterId": "newark",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-17",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-16-sim-x8",
+    "chapterId": "buffalo",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-23",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-16-sim-x9",
+    "chapterId": "wichita",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-23",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-16-sim-x10",
+    "chapterId": "northern-vermont",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-19",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-16-sim-x11",
+    "chapterId": "duluth",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-16-sim-x12",
+    "chapterId": "madison",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-23",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-16-sim-x13",
+    "chapterId": "duluth",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-17",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-16-sim-x14",
+    "chapterId": "virginia-commonwealth",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-23",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-16-sim-x15",
+    "chapterId": "colorado-springs",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-23",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-16-sim-x16",
+    "chapterId": "madison",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-17",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-03-16-sim-x17",
+    "chapterId": "colorado-springs",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-23",
     "inaccurate": false
    }
   ]
@@ -791,6 +1493,78 @@
     "outcome": "dismissed",
     "outcomeDate": "2026-03-23",
     "inaccurate": false
+   },
+   {
+    "id": "2026-03-23-sim-x8",
+    "chapterId": "north-dakota",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-30",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-23-sim-x9",
+    "chapterId": "colorado-springs",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-24",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-23-sim-x10",
+    "chapterId": "wichita",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-30",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-23-sim-x11",
+    "chapterId": "madison",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-03-30",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-23-sim-x12",
+    "chapterId": "newark",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-26",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-23-sim-x13",
+    "chapterId": "virginia-commonwealth",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-25",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-23-sim-x14",
+    "chapterId": "madison",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-24",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-23-sim-x15",
+    "chapterId": "north-dakota",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-26",
+    "inaccurate": true
    }
   ]
  },
@@ -834,6 +1608,195 @@
     "outcome": "sent",
     "outcomeDate": "2026-03-30",
     "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x5",
+    "chapterId": "colorado-springs",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-06",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x6",
+    "chapterId": "greater-rochester",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-31",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x7",
+    "chapterId": "north-dakota",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-02",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x8",
+    "chapterId": "madison",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-06",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x9",
+    "chapterId": "buffalo",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-06",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x10",
+    "chapterId": "virginia-commonwealth",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-06",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x11",
+    "chapterId": "newark",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-06",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x12",
+    "chapterId": "colorado-springs",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-01",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x13",
+    "chapterId": "wichita",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-02",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x14",
+    "chapterId": "northern-vermont",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-01",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x15",
+    "chapterId": "wichita",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-31",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x16",
+    "chapterId": "buffalo",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-01",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x17",
+    "chapterId": "greater-rochester",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-06",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x18",
+    "chapterId": "duluth",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-06",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x19",
+    "chapterId": "virginia-commonwealth",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-02",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x20",
+    "chapterId": "wichita",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-06",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x21",
+    "chapterId": "north-dakota",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-01",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x22",
+    "chapterId": "newark",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-03-31",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x23",
+    "chapterId": "virginia-commonwealth",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-02",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-03-30-sim-x24",
+    "chapterId": "greater-rochester",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-06",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-03-30-sim-x25",
+    "chapterId": "virginia-commonwealth",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-01",
+    "inaccurate": true
    }
   ]
  },
@@ -867,6 +1830,204 @@
     "summary": "An event is labelled cancelled or postponed on the chapter page.",
     "outcome": "dismissed",
     "outcomeDate": "2026-04-06",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x4",
+    "chapterId": "greater-rochester",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-13",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x5",
+    "chapterId": "madison",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-13",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x6",
+    "chapterId": "wichita",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-13",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x7",
+    "chapterId": "duluth",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-13",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x8",
+    "chapterId": "madison",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-09",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x9",
+    "chapterId": "greater-rochester",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-09",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x10",
+    "chapterId": "greater-rochester",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-08",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x11",
+    "chapterId": "wichita",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-09",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x12",
+    "chapterId": "north-dakota",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-09",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x13",
+    "chapterId": "buffalo",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-09",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x14",
+    "chapterId": "north-dakota",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-08",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x15",
+    "chapterId": "madison",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-07",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x16",
+    "chapterId": "colorado-springs",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-07",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x17",
+    "chapterId": "duluth",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-09",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x18",
+    "chapterId": "duluth",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-09",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x19",
+    "chapterId": "north-dakota",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-13",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x20",
+    "chapterId": "north-dakota",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-07",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x21",
+    "chapterId": "newark",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-13",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x22",
+    "chapterId": "wichita",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-08",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-06-sim-x23",
+    "chapterId": "virginia-commonwealth",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-08",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-04-06-sim-x24",
+    "chapterId": "buffalo",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-07",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-04-06-sim-x25",
+    "chapterId": "northern-vermont",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-13",
     "inaccurate": false
    }
   ]
@@ -911,6 +2072,141 @@
     "outcome": "snoozed",
     "outcomeDate": "2026-04-20",
     "inaccurate": false
+   },
+   {
+    "id": "2026-04-13-sim-x5",
+    "chapterId": "north-dakota",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-15",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-13-sim-x6",
+    "chapterId": "buffalo",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-14",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-13-sim-x7",
+    "chapterId": "madison",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-13-sim-x8",
+    "chapterId": "northern-vermont",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-16",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-13-sim-x9",
+    "chapterId": "duluth",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-15",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-13-sim-x10",
+    "chapterId": "greater-rochester",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-13-sim-x11",
+    "chapterId": "madison",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-15",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-13-sim-x12",
+    "chapterId": "madison",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-16",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-13-sim-x13",
+    "chapterId": "buffalo",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-13-sim-x14",
+    "chapterId": "north-dakota",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-13-sim-x15",
+    "chapterId": "buffalo",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-13-sim-x16",
+    "chapterId": "wichita",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-15",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-13-sim-x17",
+    "chapterId": "north-dakota",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-14",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-13-sim-x18",
+    "chapterId": "duluth",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-15",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-13-sim-x19",
+    "chapterId": "northern-vermont",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-16",
+    "inaccurate": true
    }
   ]
  },
@@ -981,6 +2277,87 @@
     "outcome": "contact_logged",
     "outcomeDate": "2026-04-22",
     "inaccurate": false
+   },
+   {
+    "id": "2026-04-20-sim-x8",
+    "chapterId": "northern-vermont",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-27",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-20-sim-x9",
+    "chapterId": "northern-vermont",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-21",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-20-sim-x10",
+    "chapterId": "north-dakota",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-22",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-20-sim-x11",
+    "chapterId": "madison",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-21",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-20-sim-x12",
+    "chapterId": "wichita",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-23",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-20-sim-x13",
+    "chapterId": "north-dakota",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-27",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-20-sim-x14",
+    "chapterId": "greater-rochester",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-27",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-20-sim-x15",
+    "chapterId": "wichita",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-04-27",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-04-20-sim-x16",
+    "chapterId": "newark",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-04-21",
+    "inaccurate": true
    }
   ]
  },
@@ -1103,6 +2480,213 @@
     "outcome": "sent",
     "outcomeDate": "2026-05-06",
     "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x5",
+    "chapterId": "northern-vermont",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x6",
+    "chapterId": "newark",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-07",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x7",
+    "chapterId": "buffalo",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-07",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x8",
+    "chapterId": "northern-vermont",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x9",
+    "chapterId": "duluth",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x10",
+    "chapterId": "north-dakota",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x11",
+    "chapterId": "virginia-commonwealth",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-05-11",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x12",
+    "chapterId": "northern-vermont",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x13",
+    "chapterId": "duluth",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-07",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x14",
+    "chapterId": "virginia-commonwealth",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-05-11",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x15",
+    "chapterId": "newark",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-07",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x16",
+    "chapterId": "wichita",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-06",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x17",
+    "chapterId": "newark",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-05-11",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x18",
+    "chapterId": "newark",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-07",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x19",
+    "chapterId": "newark",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x20",
+    "chapterId": "greater-rochester",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-06",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x21",
+    "chapterId": "north-dakota",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-07",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x22",
+    "chapterId": "buffalo",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x23",
+    "chapterId": "greater-rochester",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x24",
+    "chapterId": "wichita",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-05-11",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x25",
+    "chapterId": "buffalo",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-06",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-04-sim-x26",
+    "chapterId": "north-dakota",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-06",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-05-04-sim-x27",
+    "chapterId": "colorado-springs",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-06",
+    "inaccurate": true
    }
   ]
  },
@@ -1155,6 +2739,186 @@
     "outcome": "dismissed",
     "outcomeDate": "2026-05-11",
     "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x6",
+    "chapterId": "northern-vermont",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-12",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x7",
+    "chapterId": "virginia-commonwealth",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-05-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x8",
+    "chapterId": "newark",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-05-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x9",
+    "chapterId": "greater-rochester",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-13",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x10",
+    "chapterId": "virginia-commonwealth",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-12",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x11",
+    "chapterId": "buffalo",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-13",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x12",
+    "chapterId": "madison",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-05-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x13",
+    "chapterId": "wichita",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-05-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x14",
+    "chapterId": "wichita",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-14",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x15",
+    "chapterId": "greater-rochester",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-13",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x16",
+    "chapterId": "newark",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-12",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x17",
+    "chapterId": "north-dakota",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-05-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x18",
+    "chapterId": "newark",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-05-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x19",
+    "chapterId": "duluth",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-13",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x20",
+    "chapterId": "north-dakota",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-05-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x21",
+    "chapterId": "colorado-springs",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-05-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x22",
+    "chapterId": "northern-vermont",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-05-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x23",
+    "chapterId": "colorado-springs",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-14",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-05-11-sim-x24",
+    "chapterId": "colorado-springs",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-05-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-11-sim-x25",
+    "chapterId": "northern-vermont",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-14",
+    "inaccurate": true
    }
   ]
  },
@@ -1197,6 +2961,132 @@
     "summary": "No upcoming event is listed on the chapter page.",
     "outcome": "dismissed",
     "outcomeDate": "2026-05-19",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-18-sim-x5",
+    "chapterId": "madison",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-19",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-18-sim-x6",
+    "chapterId": "northern-vermont",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-21",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-18-sim-x7",
+    "chapterId": "newark",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-18-sim-x8",
+    "chapterId": "northern-vermont",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-19",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-18-sim-x9",
+    "chapterId": "north-dakota",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-19",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-18-sim-x10",
+    "chapterId": "buffalo",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-05-25",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-18-sim-x11",
+    "chapterId": "wichita",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-18-sim-x12",
+    "chapterId": "wichita",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-18-sim-x13",
+    "chapterId": "newark",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-18-sim-x14",
+    "chapterId": "buffalo",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-05-25",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-18-sim-x15",
+    "chapterId": "madison",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-21",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-18-sim-x16",
+    "chapterId": "buffalo",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-19",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-18-sim-x17",
+    "chapterId": "wichita",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-21",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-05-18-sim-x18",
+    "chapterId": "virginia-commonwealth",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-05-25",
     "inaccurate": false
    }
   ]
@@ -1241,6 +3131,87 @@
     "outcome": "sent",
     "outcomeDate": "2026-05-25",
     "inaccurate": false
+   },
+   {
+    "id": "2026-05-25-sim-x5",
+    "chapterId": "duluth",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-27",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-25-sim-x6",
+    "chapterId": "newark",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-01",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-25-sim-x7",
+    "chapterId": "colorado-springs",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-28",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-25-sim-x8",
+    "chapterId": "madison",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-27",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-25-sim-x9",
+    "chapterId": "wichita",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-26",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-25-sim-x10",
+    "chapterId": "northern-vermont",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-05-26",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-05-25-sim-x11",
+    "chapterId": "duluth",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-01",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-25-sim-x12",
+    "chapterId": "newark",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-01",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-05-25-sim-x13",
+    "chapterId": "madison",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-01",
+    "inaccurate": false
    }
   ]
  },
@@ -1275,6 +3246,249 @@
     "outcome": "dismissed",
     "outcomeDate": "2026-06-01",
     "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x4",
+    "chapterId": "north-dakota",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-04",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x5",
+    "chapterId": "wichita",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-03",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x6",
+    "chapterId": "greater-rochester",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-04",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x7",
+    "chapterId": "colorado-springs",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-03",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x8",
+    "chapterId": "madison",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-08",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x9",
+    "chapterId": "wichita",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-02",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x10",
+    "chapterId": "newark",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-03",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x11",
+    "chapterId": "buffalo",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-02",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x12",
+    "chapterId": "wichita",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-08",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x13",
+    "chapterId": "wichita",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-02",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x14",
+    "chapterId": "duluth",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-03",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x15",
+    "chapterId": "madison",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-02",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x16",
+    "chapterId": "newark",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-08",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x17",
+    "chapterId": "northern-vermont",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-04",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x18",
+    "chapterId": "buffalo",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-08",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x19",
+    "chapterId": "north-dakota",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-08",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x20",
+    "chapterId": "virginia-commonwealth",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-08",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x21",
+    "chapterId": "greater-rochester",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-02",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x22",
+    "chapterId": "duluth",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-08",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x23",
+    "chapterId": "duluth",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-08",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x24",
+    "chapterId": "madison",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-08",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x25",
+    "chapterId": "buffalo",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-04",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x26",
+    "chapterId": "greater-rochester",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-02",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x27",
+    "chapterId": "northern-vermont",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-04",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x28",
+    "chapterId": "buffalo",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-02",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-01-sim-x29",
+    "chapterId": "colorado-springs",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-04",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-06-01-sim-x30",
+    "chapterId": "north-dakota",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-03",
+    "inaccurate": true
    }
   ]
  },
@@ -1343,6 +3557,123 @@
     "outcome": "dismissed",
     "outcomeDate": "2026-06-17",
     "inaccurate": false
+   },
+   {
+    "id": "2026-06-15-sim-x4",
+    "chapterId": "newark",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-22",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-15-sim-x5",
+    "chapterId": "madison",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-15-sim-x6",
+    "chapterId": "colorado-springs",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-17",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-15-sim-x7",
+    "chapterId": "greater-rochester",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-17",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-15-sim-x8",
+    "chapterId": "duluth",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-22",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-15-sim-x9",
+    "chapterId": "buffalo",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-15-sim-x10",
+    "chapterId": "newark",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-15-sim-x11",
+    "chapterId": "wichita",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-22",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-15-sim-x12",
+    "chapterId": "virginia-commonwealth",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-22",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-15-sim-x13",
+    "chapterId": "madison",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-22",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-15-sim-x14",
+    "chapterId": "wichita",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-15-sim-x15",
+    "chapterId": "buffalo",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-15-sim-x16",
+    "chapterId": "duluth",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-18",
+    "inaccurate": true
    }
   ]
  },
@@ -1377,6 +3708,123 @@
     "outcome": "contact_logged",
     "outcomeDate": "2026-06-22",
     "inaccurate": false
+   },
+   {
+    "id": "2026-06-22-sim-x4",
+    "chapterId": "wichita",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-29",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-22-sim-x5",
+    "chapterId": "virginia-commonwealth",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-23",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-22-sim-x6",
+    "chapterId": "buffalo",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-29",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-22-sim-x7",
+    "chapterId": "north-dakota",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-29",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-22-sim-x8",
+    "chapterId": "newark",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-25",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-22-sim-x9",
+    "chapterId": "wichita",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-29",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-22-sim-x10",
+    "chapterId": "newark",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-29",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-22-sim-x11",
+    "chapterId": "wichita",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-29",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-22-sim-x12",
+    "chapterId": "virginia-commonwealth",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-29",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-22-sim-x13",
+    "chapterId": "north-dakota",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-06-29",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-22-sim-x14",
+    "chapterId": "madison",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-24",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-22-sim-x15",
+    "chapterId": "duluth",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-24",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-06-22-sim-x16",
+    "chapterId": "northern-vermont",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-06-24",
+    "inaccurate": true
    }
   ]
  },
@@ -1470,6 +3918,105 @@
     "outcome": "sent",
     "outcomeDate": "2026-07-13",
     "inaccurate": false
+   },
+   {
+    "id": "2026-07-13-sim-x3",
+    "chapterId": "wichita",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-07-14",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-13-sim-x4",
+    "chapterId": "duluth",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-07-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-13-sim-x5",
+    "chapterId": "north-dakota",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-07-14",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-13-sim-x6",
+    "chapterId": "northern-vermont",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-07-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-13-sim-x7",
+    "chapterId": "buffalo",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-07-15",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-13-sim-x8",
+    "chapterId": "northern-vermont",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-07-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-13-sim-x9",
+    "chapterId": "duluth",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-07-15",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-13-sim-x10",
+    "chapterId": "greater-rochester",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-07-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-13-sim-x11",
+    "chapterId": "wichita",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-07-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-13-sim-x12",
+    "chapterId": "north-dakota",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-07-15",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-13-sim-x13",
+    "chapterId": "greater-rochester",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-07-16",
+    "inaccurate": true
    }
   ]
  },
@@ -1538,6 +4085,105 @@
     "outcome": "dismissed",
     "outcomeDate": "2026-07-27",
     "inaccurate": false
+   },
+   {
+    "id": "2026-07-27-sim-x4",
+    "chapterId": "duluth",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-07-28",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-27-sim-x5",
+    "chapterId": "buffalo",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-07-28",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-27-sim-x6",
+    "chapterId": "north-dakota",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-07-30",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-27-sim-x7",
+    "chapterId": "greater-rochester",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-07-30",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-27-sim-x8",
+    "chapterId": "madison",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-07-29",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-27-sim-x9",
+    "chapterId": "buffalo",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-07-28",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-27-sim-x10",
+    "chapterId": "duluth",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-07-30",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-27-sim-x11",
+    "chapterId": "madison",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-08-03",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-27-sim-x12",
+    "chapterId": "newark",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-07-29",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-27-sim-x13",
+    "chapterId": "madison",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-07-28",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-07-27-sim-x14",
+    "chapterId": "wichita",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-07-28",
+    "inaccurate": true
    }
   ]
  },
@@ -1617,6 +4263,87 @@
     "outcome": "sent",
     "outcomeDate": "2026-08-05",
     "inaccurate": false
+   },
+   {
+    "id": "2026-08-03-sim-x9",
+    "chapterId": "buffalo",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-06",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-03-sim-x10",
+    "chapterId": "madison",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-08-10",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-03-sim-x11",
+    "chapterId": "virginia-commonwealth",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-04",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-03-sim-x12",
+    "chapterId": "colorado-springs",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-06",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-03-sim-x13",
+    "chapterId": "northern-vermont",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-03-sim-x14",
+    "chapterId": "greater-rochester",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-04",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-03-sim-x15",
+    "chapterId": "buffalo",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-04",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-03-sim-x16",
+    "chapterId": "northern-vermont",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-03-sim-x17",
+    "chapterId": "northern-vermont",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-04",
+    "inaccurate": true
    }
   ]
  },
@@ -1704,6 +4431,87 @@
     "summary": "The chapter page does not show a working way to reach the chapter online.",
     "outcome": "sent",
     "outcomeDate": "2026-08-10",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-10-sim-x10",
+    "chapterId": "duluth",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-11",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-10-sim-x11",
+    "chapterId": "colorado-springs",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-12",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-10-sim-x12",
+    "chapterId": "north-dakota",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-12",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-10-sim-x13",
+    "chapterId": "duluth",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-08-17",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-10-sim-x14",
+    "chapterId": "greater-rochester",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-13",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-10-sim-x15",
+    "chapterId": "north-dakota",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-12",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-08-10-sim-x16",
+    "chapterId": "madison",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-08-17",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-10-sim-x17",
+    "chapterId": "northern-vermont",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-08-17",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-10-sim-x18",
+    "chapterId": "colorado-springs",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-08-17",
     "inaccurate": false
    }
   ]
@@ -1811,6 +4619,168 @@
     "outcome": "snoozed",
     "outcomeDate": "2026-08-24",
     "inaccurate": false
+   },
+   {
+    "id": "2026-08-17-sim-x12",
+    "chapterId": "newark",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-08-24",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-17-sim-x13",
+    "chapterId": "newark",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-17-sim-x14",
+    "chapterId": "virginia-commonwealth",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-17-sim-x15",
+    "chapterId": "north-dakota",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-17-sim-x16",
+    "chapterId": "northern-vermont",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-08-24",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-17-sim-x17",
+    "chapterId": "madison",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-19",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-17-sim-x18",
+    "chapterId": "colorado-springs",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-08-24",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-17-sim-x19",
+    "chapterId": "madison",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-17-sim-x20",
+    "chapterId": "colorado-springs",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-08-24",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-17-sim-x21",
+    "chapterId": "newark",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-17-sim-x22",
+    "chapterId": "northern-vermont",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-17-sim-x23",
+    "chapterId": "virginia-commonwealth",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-08-24",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-17-sim-x24",
+    "chapterId": "northern-vermont",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-18",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-17-sim-x25",
+    "chapterId": "north-dakota",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-19",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-17-sim-x26",
+    "chapterId": "wichita",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-17-sim-x27",
+    "chapterId": "virginia-commonwealth",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-19",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-17-sim-x28",
+    "chapterId": "north-dakota",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-18",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-08-17-sim-x29",
+    "chapterId": "buffalo",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-08-20",
+    "inaccurate": true
    }
   ]
  },
@@ -2041,6 +5011,42 @@
     "outcome": "dismissed",
     "outcomeDate": "2026-08-31",
     "inaccurate": false
+   },
+   {
+    "id": "2026-08-31-sim-x14",
+    "chapterId": "northern-vermont",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-02",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-31-sim-x15",
+    "chapterId": "newark",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-01",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-08-31-sim-x16",
+    "chapterId": "northern-vermont",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-01",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-08-31-sim-x17",
+    "chapterId": "newark",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-09-07",
+    "inaccurate": false
    }
   ]
  },
@@ -2235,6 +5241,186 @@
     "outcome": "sent",
     "outcomeDate": "2026-09-14",
     "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x10",
+    "chapterId": "greater-rochester",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-09-21",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x11",
+    "chapterId": "north-dakota",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-09-21",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x12",
+    "chapterId": "colorado-springs",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-15",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x13",
+    "chapterId": "buffalo",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-09-21",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x14",
+    "chapterId": "colorado-springs",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-09-21",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x15",
+    "chapterId": "wichita",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-15",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x16",
+    "chapterId": "buffalo",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-15",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x17",
+    "chapterId": "northern-vermont",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-15",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x18",
+    "chapterId": "northern-vermont",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-09-21",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x19",
+    "chapterId": "north-dakota",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-09-21",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x20",
+    "chapterId": "newark",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-17",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x21",
+    "chapterId": "north-dakota",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-09-21",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x22",
+    "chapterId": "duluth",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-17",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x23",
+    "chapterId": "newark",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-17",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x24",
+    "chapterId": "madison",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-16",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x25",
+    "chapterId": "greater-rochester",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-17",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x26",
+    "chapterId": "virginia-commonwealth",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-16",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-14-sim-x27",
+    "chapterId": "virginia-commonwealth",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-16",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-09-14-sim-x28",
+    "chapterId": "wichita",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-15",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-09-14-sim-x29",
+    "chapterId": "duluth",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-09-21",
+    "inaccurate": false
    }
   ]
  },
@@ -2411,6 +5597,168 @@
     "outcome": "sent",
     "outcomeDate": "2026-09-29",
     "inaccurate": false
+   },
+   {
+    "id": "2026-09-28-sim-x10",
+    "chapterId": "virginia-commonwealth",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-10-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-28-sim-x11",
+    "chapterId": "virginia-commonwealth",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-10-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-28-sim-x12",
+    "chapterId": "duluth",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-30",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-28-sim-x13",
+    "chapterId": "north-dakota",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-10-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-28-sim-x14",
+    "chapterId": "madison",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-10-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-28-sim-x15",
+    "chapterId": "northern-vermont",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-01",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-28-sim-x16",
+    "chapterId": "virginia-commonwealth",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-10-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-28-sim-x17",
+    "chapterId": "colorado-springs",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-29",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-28-sim-x18",
+    "chapterId": "colorado-springs",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-01",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-28-sim-x19",
+    "chapterId": "duluth",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-01",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-28-sim-x20",
+    "chapterId": "colorado-springs",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-30",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-28-sim-x21",
+    "chapterId": "madison",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-10-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-28-sim-x22",
+    "chapterId": "virginia-commonwealth",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-29",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-28-sim-x23",
+    "chapterId": "newark",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-10-05",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-28-sim-x24",
+    "chapterId": "duluth",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-30",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-09-28-sim-x25",
+    "chapterId": "northern-vermont",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-30",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-09-28-sim-x26",
+    "chapterId": "northern-vermont",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-09-30",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-09-28-sim-x27",
+    "chapterId": "madison",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-10-05",
+    "inaccurate": false
    }
   ]
  },
@@ -2569,6 +5917,78 @@
     "outcome": "sent",
     "outcomeDate": "2026-10-14",
     "inaccurate": false
+   },
+   {
+    "id": "2026-10-12-sim-x8",
+    "chapterId": "northern-vermont",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-13",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-12-sim-x9",
+    "chapterId": "north-dakota",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-15",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-12-sim-x10",
+    "chapterId": "northern-vermont",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-14",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-12-sim-x11",
+    "chapterId": "madison",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-15",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-12-sim-x12",
+    "chapterId": "newark",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-13",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-12-sim-x13",
+    "chapterId": "wichita",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-15",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-12-sim-x14",
+    "chapterId": "virginia-commonwealth",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-15",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-12-sim-x15",
+    "chapterId": "colorado-springs",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-15",
+    "inaccurate": true
    }
   ]
  },
@@ -2657,6 +6077,195 @@
     "outcome": "sent",
     "outcomeDate": "2026-10-21",
     "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x10",
+    "chapterId": "duluth",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-10-26",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x11",
+    "chapterId": "wichita",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-22",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x12",
+    "chapterId": "madison",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-22",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x13",
+    "chapterId": "greater-rochester",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-10-26",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x14",
+    "chapterId": "duluth",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-22",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x15",
+    "chapterId": "wichita",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x16",
+    "chapterId": "buffalo",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x17",
+    "chapterId": "madison",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-21",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x18",
+    "chapterId": "northern-vermont",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x19",
+    "chapterId": "wichita",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-22",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x20",
+    "chapterId": "northern-vermont",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-22",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x21",
+    "chapterId": "madison",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-10-26",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x22",
+    "chapterId": "duluth",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-10-26",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x23",
+    "chapterId": "north-dakota",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-20",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x24",
+    "chapterId": "newark",
+    "type": "LEADERSHIP",
+    "summary": "The leadership listing needs a look.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-21",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x25",
+    "chapterId": "duluth",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-22",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-10-19-sim-x26",
+    "chapterId": "northern-vermont",
+    "type": "EVENT_LOW_PROMOTION",
+    "summary": "An upcoming event shows little or no related communication.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-10-26",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x27",
+    "chapterId": "newark",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-10-26",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x28",
+    "chapterId": "buffalo",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-10-26",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x29",
+    "chapterId": "north-dakota",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-10-26",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-19-sim-x30",
+    "chapterId": "greater-rochester",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-21",
+    "inaccurate": true
    }
   ]
  },
@@ -2726,6 +6335,123 @@
     "summary": "No upcoming event is listed on the chapter page.",
     "outcome": "sent",
     "outcomeDate": "2026-10-28",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-26-sim-x8",
+    "chapterId": "northern-vermont",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-11-02",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-26-sim-x9",
+    "chapterId": "newark",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-27",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-26-sim-x10",
+    "chapterId": "wichita",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-29",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-26-sim-x11",
+    "chapterId": "north-dakota",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-11-02",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-26-sim-x12",
+    "chapterId": "madison",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-27",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-26-sim-x13",
+    "chapterId": "duluth",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-28",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-26-sim-x14",
+    "chapterId": "madison",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-28",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-26-sim-x15",
+    "chapterId": "north-dakota",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-11-02",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-26-sim-x16",
+    "chapterId": "buffalo",
+    "type": "ASSISTANCE_REQUEST",
+    "summary": "A recent chapter message asks readers for help.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-27",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-26-sim-x17",
+    "chapterId": "newark",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-28",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-26-sim-x18",
+    "chapterId": "colorado-springs",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-29",
+    "inaccurate": false
+   },
+   {
+    "id": "2026-10-26-sim-x19",
+    "chapterId": "duluth",
+    "type": "ONLINE_PRESENCE",
+    "summary": "The chapter page does not show a working way to reach the chapter online.",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-10-29",
+    "inaccurate": true
+   },
+   {
+    "id": "2026-10-26-sim-x20",
+    "chapterId": "greater-rochester",
+    "type": "EVENT_CANCELLED_POSTPONED",
+    "summary": "An event is labelled cancelled or postponed on the chapter page.",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-11-02",
     "inaccurate": false
    }
   ]

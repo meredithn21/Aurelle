@@ -570,6 +570,33 @@ for (const week of mondays) {
   console.log({ closedOut: n, complete, snoozed: snoozedN, dismissed: dismissedN });
 }
 
+// ---------- a few misses in the simulated weeks ----------
+// Before Nov 2 most weeks had a suggestion or two that staff reported as inaccurate, so weekly accuracy
+// sits between 92% and 100% instead of a flat 100%. A week with a miss gets enough extra suggestions
+// (dismissed or snoozed) that one miss in it stays at or above 92%. Uses its own random stream so
+// nothing else in the data shifts.
+{
+  const r2 = mulberry32(926);
+  const pick2 = (arr) => arr[Math.floor(r2() * arr.length)];
+  for (const b of briefings) {
+    if (b.live || b.source !== "simulated" || b.date >= "2026-11-02") continue;
+    if (r2() < 0.35) continue; // about a third of weeks stay at 100%
+    const misses = r2() < 0.2 ? 2 : 1;
+    const target = misses === 2 ? 25 + Math.floor(r2() * 6) : 13 + Math.floor(r2() * 8); // keeps every week at 92% to 95%
+    let k = 0;
+    while (b.items.length < target && k < 200) {
+      k++;
+      const ch = pick2(CHAPTERS);
+      const type = pick2(SIM_TYPES);
+      if (b.items.some((x) => x.chapterId === ch.id && x.type === type)) continue;
+      const outcome = r2() < 0.7 ? "dismissed" : "snoozed";
+      b.items.push({ id: `${b.date}-sim-x${b.items.length + 1}`, chapterId: ch.id, type, summary: SIM_SUMMARY[type], outcome, outcomeDate: addDays(b.date, outcome === "snoozed" ? 7 : 1 + Math.floor(r2() * 3)), inaccurate: false });
+    }
+    const dismissed = b.items.filter((x) => x.outcome === "dismissed");
+    for (let m = 0; m < misses && m < dismissed.length; m++) dismissed[dismissed.length - 1 - m].inaccurate = true;
+  }
+}
+
 // ---------- this week's carried-over items ----------
 // Items in the Dec 7 briefing that were first flagged in an earlier week start out mostly handled:
 // 90% completed (check-in sent), 10% snoozed or dismissed, with more snoozed than dismissed.
