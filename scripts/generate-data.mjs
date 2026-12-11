@@ -623,20 +623,27 @@ for (const ci of [...checkins].sort((a, b) => a.date.localeCompare(b.date))) {
   if (reengaged.some((r) => r.chapterId === ci.chapterId && r.activityDate === next)) continue;
   reengaged.push({ chapterId: ci.chapterId, checkinDate: ci.date, activityDate: next });
 }
+// Check-ins include messages sent in Aurelle and contacts staff logged themselves (calls, own email, meetings).
+const staffLogged = contacts.filter((c) => c.channel !== "Aurelle email" && c.date <= TODAY);
+const allCheckins = [...checkins, ...staffLogged];
 // A check-in "worked" when the chapter had new activity within 30 days after it.
 const worked = (ci) => ACT[ci.chapterId].some((x) => x > ci.date && diffDays(x, ci.date) <= 30 && x <= TODAY);
 const uniq = (xs) => [...new Set(xs)].sort();
 const monthly = Array.from({ length: 12 }, (_, i) => {
-  const inMonth = checkins.filter((c) => monthOf(c.date) === i + 1 && c.date <= TODAY);
+  const inMonth = allCheckins.filter((c) => monthOf(c.date) === i + 1 && c.date <= TODAY);
   return {
     month: i + 1,
-    checkins: inMonth.length,
+    checkins: inMonth.filter((c) => c.channel === "Aurelle email").length,
+    staffLogged: inMonth.filter((c) => c.channel !== "Aurelle email").length,
     // Distinct chapters, so these never go above 10. Re-engaged chapters are counted in the month of the check-in.
     chaptersCheckedIn: uniq(inMonth.map((c) => c.chapterId)),
     chaptersReengaged: uniq(inMonth.filter(worked).map((c) => c.chapterId)),
   };
 });
-const checkinsWorked = checkins.filter(worked).length;
+const checkinsWorked = allCheckins.filter(worked).length;
+const perChapter = Object.fromEntries(
+  CHAPTERS.map((ch) => [ch.id, { aurelle: checkins.filter((c) => c.chapterId === ch.id).length, staff: staffLogged.filter((c) => c.chapterId === ch.id).length }]),
+);
 
 // ---------- chapters out ----------
 const chaptersOut = CHAPTERS.map((c) => ({
@@ -657,7 +664,7 @@ write("events.json", events);
 write("comms.json", comms);
 write("briefings.json", briefings);
 write("contacts.json", contacts);
-write("impact.json", { monthly, reengaged, checkinsWorked, labels: Object.fromEntries(Object.entries(LABELS).filter(([k]) => !PROPOSED_TYPES.has(k))) });
+write("impact.json", { monthly, reengaged, checkinsWorked, perChapter, labels: Object.fromEntries(Object.entries(LABELS).filter(([k]) => !PROPOSED_TYPES.has(k))) });
 
 console.log({ flags: flags.length, drafts: drafts.length, real: drafts.filter((x) => x.source !== "template").length, events: events.length, comms: comms.length, briefings: briefings.length, contacts: contacts.length, checkins: checkins.length, reengaged: reengaged.length });
-console.log(monthly.map((m) => `${m.month}:${m.checkins}/${m.chaptersCheckedIn.length}/${m.chaptersReengaged.length}`).join(" "), { checkinsWorked });
+console.log(monthly.map((m) => `${m.month}:${m.checkins}+${m.staffLogged}/${m.chaptersCheckedIn.length}/${m.chaptersReengaged.length}`).join(" "), { checkinsWorked, all: allCheckins.length });

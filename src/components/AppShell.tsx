@@ -48,12 +48,34 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-white focus:px-4 focus:py-2">
         Skip to content
       </a>
-      <header className="no-print border-b border-line bg-white">
-        <div className="mx-auto flex max-w-7xl items-center gap-8 px-6 py-4">
-          <Link href="/" aria-label="Aurelle home" className="shrink-0">
-            <Logo className="h-9" />
-          </Link>
-          <nav aria-label="Main" className="flex flex-1 flex-wrap gap-1">
+      <header className="no-print">
+        <div className="border-b border-line bg-white">
+          <div className="mx-auto flex max-w-7xl items-center justify-between gap-8 px-6 py-4">
+            <Link href="/" aria-label="Aurelle home" className="shrink-0">
+              <Logo className="h-9" />
+            </Link>
+            <div className="flex items-center gap-3">
+              <span className="flex items-center gap-2 text-ink">
+                <span aria-hidden className="flex h-9 w-9 items-center justify-center rounded-full bg-yellow font-semibold text-ink">
+                  DS
+                </span>
+                Demo staff
+              </span>
+              <button
+                type="button"
+                className="rounded-lg px-2 py-1 text-muted underline-offset-4 hover:underline"
+                onClick={() => {
+                  signOut();
+                  router.push("/login");
+                }}
+              >
+                Sign out
+              </button>
+            </div>
+          </div>
+        </div>
+        <div className="bg-plum">
+          <nav aria-label="Main" className="mx-auto flex max-w-7xl flex-wrap gap-2 px-6 py-2">
             {NAV.map((n) => {
               const active = n.href === "/" ? pathname === "/" || pathname.startsWith("/review") : pathname.startsWith(n.href);
               return (
@@ -61,31 +83,13 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
                   key={n.href}
                   href={n.href}
                   aria-current={active ? "page" : undefined}
-                  className={`rounded-lg px-3 py-2 text-[19px] font-semibold ${active ? "bg-cream text-plum" : "text-ink hover:bg-paper hover:text-plum"}`}
+                  className={`rounded-lg px-4 py-2 font-display text-xl font-semibold ${active ? "bg-yellow text-plum" : "text-cream hover:bg-white/10"}`}
                 >
                   {n.label}
                 </Link>
               );
             })}
           </nav>
-          <div className="flex items-center gap-3">
-            <span className="flex items-center gap-2 text-ink">
-              <span aria-hidden className="flex h-9 w-9 items-center justify-center rounded-full bg-yellow font-semibold text-ink">
-                DS
-              </span>
-              Demo staff
-            </span>
-            <button
-              type="button"
-              className="rounded-lg px-2 py-1 text-muted underline-offset-4 hover:underline"
-              onClick={() => {
-                signOut();
-                router.push("/login");
-              }}
-            >
-              Sign out
-            </button>
-          </div>
         </div>
       </header>
       <main id="main" className="mx-auto w-full max-w-7xl flex-1 px-6 py-8">

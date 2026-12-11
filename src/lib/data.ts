@@ -67,8 +67,8 @@ export const events = eventsJson as ChapterEvent[];
 export const comms = commsJson as Comm[];
 export const briefings = briefingsJson as Briefing[];
 export const baseContacts = contactsJson as Contact[];
-export type ImpactMonth = { month: number; checkins: number; chaptersCheckedIn: string[]; chaptersReengaged: string[] };
-export const impact = impactJson as { monthly: ImpactMonth[]; reengaged: Reengaged[]; checkinsWorked: number; labels: Record<string, string> };
+export type ImpactMonth = { month: number; checkins: number; staffLogged: number; chaptersCheckedIn: string[]; chaptersReengaged: string[] };
+export const impact = impactJson as { monthly: ImpactMonth[]; reengaged: Reengaged[]; checkinsWorked: number; perChapter: Record<string, { aurelle: number; staff: number }>; labels: Record<string, string> };
 export const exceptions = exceptionsJson as { week: string; chapterId: string; note: string }[];
 
 export const LATEST_WEEK = TODAY;

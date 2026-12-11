@@ -38,13 +38,16 @@ body {
   line-height: 1.55;
 }
 
-h1,
-h2,
-h3,
-.font-display {
-  font-family: var(--font-display);
-  font-variation-settings: "opsz" 144;
-  color: var(--color-plum);
+/* In the base layer so text-* utilities (like the cream nav links) can override the color. */
+@layer base {
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    font-variation-settings: "opsz" 144;
+    color: var(--color-plum);
+  }
 }
 
 :focus-visible {

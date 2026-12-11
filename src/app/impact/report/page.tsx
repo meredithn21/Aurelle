@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useStore } from "@/lib/store";
 import { Logo, btn } from "@/components/ui";
-import { ChaptersChart, CheckinsChart, MonthlyTable, ReengagedList, Tiles, useImpact } from "@/components/impact";
+import { ChapterCheckins, ChaptersChart, CheckinsChart, Tiles, useImpact } from "@/components/impact";
 
 export default function ReportPage() {
   const { ready, state } = useStore();
@@ -29,30 +29,27 @@ export default function ReportPage() {
           </div>
         </header>
         <Tiles data={data} />
-        <section>
+        <section className="break-inside-avoid">
           <h2 className="mb-3 text-2xl font-semibold">Check-ins sent by month</h2>
-          <CheckinsChart monthly={data.monthly} width={760} />
+          <CheckinsChart monthly={data.monthly} width={760} showValues />
         </section>
         <section className="break-inside-avoid">
-          <h2 className="mb-3 text-2xl font-semibold">Chapters checked in with and re-engaged, by month</h2>
-          <p className="mb-2 text-muted">Out of 10 chapters. A chapter counts once a month, however many check-ins it got.</p>
-          <ChaptersChart monthly={data.monthly} width={760} />
-          <div className="mt-6 max-w-2xl">
-            <MonthlyTable monthly={data.monthly} />
-          </div>
+          <h2 className="mb-3 text-2xl font-semibold">Chapters with a check-in</h2>
+          <ChaptersChart monthly={data.monthly} width={760} showValues />
         </section>
-        <section>
-          <h2 className="mb-3 text-2xl font-semibold">Re-engaged chapters</h2>
-          <p className="mb-2 text-muted">After a check-in, these chapters had new activity within the following 30 days.</p>
-          <div className="columns-2 gap-8">
-            <ReengagedList data={data} />
+        <section className="break-inside-avoid">
+          <h2 className="mb-3 text-2xl font-semibold">Check-ins by chapter</h2>
+          <p className="mb-3 text-muted">The number of check-ins is not a direct reflection of a chapter&apos;s health.</p>
+          <div className="max-w-2xl">
+            <ChapterCheckins data={data} />
           </div>
         </section>
         <section className="break-inside-avoid">
           <h2 className="mb-3 text-2xl font-semibold">How we counted</h2>
           <ul className="list-disc space-y-1 pl-6">
             <li>Time saved is estimated at 7.5 to 10 minutes per chapter reviewed.</li>
-            <li>Re-engaged means new activity within 30 days after a check-in. In the chapters chart, a re-engaged chapter is counted in the month of its check-in.</li>
+            <li>Check-ins include messages sent in Aurelle and contacts staff logged themselves, such as calls and meetings.</li>
+            <li>Re-engaged means new activity within 30 days after a check-in. In the chapters chart, a chapter counts once a month, in the month of its check-in.</li>
             <li>We say &quot;after a check-in&quot; on purpose. Chapters do plenty on their own, and we can&apos;t claim the credit.</li>
           </ul>
         </section>

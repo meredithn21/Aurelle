@@ -73,9 +73,10 @@ export default function ReviewClient({ id }: { id: string }) {
             <Field label="To">
               <input className={inputCls} value={to} disabled={sent} onChange={(e) => setTo(e.target.value)} onBlur={() => persist({ to })} />
             </Field>
-            <Field label="From">
-              <input className={`${inputCls} bg-paper`} value="chapters@icaa.org" readOnly aria-readonly />
-            </Field>
+            <div>
+              <p className="mb-1 font-semibold">From</p>
+              <p className="py-1 text-ink">chapters@icaa.org</p>
+            </div>
             <Field label="Subject">
               <input className={inputCls} value={subject} disabled={sent} onChange={(e) => setSubject(e.target.value)} onBlur={() => persist({ subject })} />
             </Field>
@@ -83,7 +84,13 @@ export default function ReviewClient({ id }: { id: string }) {
               <textarea className={`${inputCls} leading-relaxed`} rows={12} value={body} disabled={sent} onChange={(e) => setBody(e.target.value)} onBlur={() => persist({ body })} />
             </Field>
           </div>
-          <div className="mt-6 flex flex-wrap gap-3">
+          <div className="mt-6 flex flex-wrap justify-end gap-3">
+            <button type="button" className={btn.secondary} onClick={() => setDialog("snooze")} disabled={sent}>
+              Snooze
+            </button>
+            <button type="button" className={btn.secondary} onClick={() => setDialog("dismiss")} disabled={sent || st.status === "dismissed"}>
+              Dismiss
+            </button>
             <button
               type="button"
               className={btn.primary}
@@ -95,14 +102,10 @@ export default function ReviewClient({ id }: { id: string }) {
             >
               Send
             </button>
-            <button type="button" className={btn.secondary} onClick={() => { setReported(false); setReportNote(""); setDialog("inaccurate"); }} disabled={st.inaccurate}>
+          </div>
+          <div className="mt-4">
+            <button type="button" className={btn.accent} onClick={() => { setReported(false); setReportNote(""); setDialog("inaccurate"); }} disabled={st.inaccurate}>
               Flag as inaccurate
-            </button>
-            <button type="button" className={btn.secondary} onClick={() => setDialog("dismiss")} disabled={sent || st.status === "dismissed"}>
-              Dismiss
-            </button>
-            <button type="button" className={btn.secondary} onClick={() => setDialog("snooze")} disabled={sent}>
-              Snooze
             </button>
           </div>
           <p className="mt-4 text-muted">Send is a demo. It marks the item as sent and logs the contact. No email goes anywhere.</p>
@@ -156,7 +159,7 @@ export default function ReviewClient({ id }: { id: string }) {
               setReported(true);
             }}
           >
-            <p>Something off? Tell us what, if you like. It helps the next Monday be better.</p>
+            <p>Something off? Tell us more. We&apos;ll review and improve.</p>
             <Field label="Notes (optional)" help="Please leave out personal or private details.">
               <textarea className={inputCls} rows={3} value={reportNote} onChange={(e) => setReportNote(e.target.value)} />
             </Field>

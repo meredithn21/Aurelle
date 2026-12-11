@@ -3,16 +3,22 @@
   {
    "month": 1,
    "checkins": 15,
+   "staffLogged": 7,
    "chaptersCheckedIn": [
+    "buffalo",
     "colorado-springs",
+    "duluth",
     "greater-rochester",
     "madison",
     "newark",
+    "north-dakota",
     "northern-vermont",
     "virginia-commonwealth",
     "wichita"
    ],
    "chaptersReengaged": [
+    "buffalo",
+    "duluth",
     "greater-rochester",
     "madison",
     "newark",
@@ -24,46 +30,59 @@
   {
    "month": 2,
    "checkins": 14,
+   "staffLogged": 5,
    "chaptersCheckedIn": [
     "buffalo",
     "colorado-springs",
     "duluth",
+    "greater-rochester",
     "madison",
-    "northern-vermont"
+    "newark",
+    "northern-vermont",
+    "wichita"
    ],
    "chaptersReengaged": [
     "buffalo",
     "colorado-springs",
     "duluth",
+    "greater-rochester",
     "madison",
-    "northern-vermont"
+    "newark",
+    "northern-vermont",
+    "wichita"
    ]
   },
   {
    "month": 3,
    "checkins": 13,
+   "staffLogged": 6,
    "chaptersCheckedIn": [
     "buffalo",
     "colorado-springs",
     "duluth",
+    "greater-rochester",
     "madison",
     "newark",
     "north-dakota",
+    "northern-vermont",
     "virginia-commonwealth"
    ],
    "chaptersReengaged": [
     "buffalo",
     "colorado-springs",
     "duluth",
+    "greater-rochester",
     "madison",
     "newark",
     "north-dakota",
+    "northern-vermont",
     "virginia-commonwealth"
    ]
   },
   {
    "month": 4,
    "checkins": 10,
+   "staffLogged": 5,
    "chaptersCheckedIn": [
     "buffalo",
     "colorado-springs",
@@ -87,10 +106,12 @@
   {
    "month": 5,
    "checkins": 7,
+   "staffLogged": 1,
    "chaptersCheckedIn": [
     "buffalo",
     "greater-rochester",
     "madison",
+    "north-dakota",
     "virginia-commonwealth",
     "wichita"
    ],
@@ -105,24 +126,33 @@
   {
    "month": 6,
    "checkins": 4,
+   "staffLogged": 4,
    "chaptersCheckedIn": [
+    "buffalo",
     "colorado-springs",
     "duluth",
-    "newark"
+    "greater-rochester",
+    "newark",
+    "north-dakota",
+    "northern-vermont"
    ],
    "chaptersReengaged": [
+    "buffalo",
     "colorado-springs",
+    "greater-rochester",
     "newark"
    ]
   },
   {
    "month": 7,
    "checkins": 5,
+   "staffLogged": 2,
    "chaptersCheckedIn": [
     "buffalo",
     "colorado-springs",
     "greater-rochester",
     "newark",
+    "north-dakota",
     "virginia-commonwealth"
    ],
    "chaptersReengaged": [
@@ -133,6 +163,7 @@
   {
    "month": 8,
    "checkins": 27,
+   "staffLogged": 13,
    "chaptersCheckedIn": [
     "buffalo",
     "colorado-springs",
@@ -159,6 +190,7 @@
   {
    "month": 9,
    "checkins": 31,
+   "staffLogged": 3,
    "chaptersCheckedIn": [
     "buffalo",
     "colorado-springs",
@@ -184,6 +216,7 @@
   {
    "month": 10,
    "checkins": 20,
+   "staffLogged": 5,
    "chaptersCheckedIn": [
     "buffalo",
     "colorado-springs",
@@ -209,6 +242,7 @@
   {
    "month": 11,
    "checkins": 25,
+   "staffLogged": 11,
    "chaptersCheckedIn": [
     "buffalo",
     "colorado-springs",
@@ -234,10 +268,20 @@
   {
    "month": 12,
    "checkins": 1,
+   "staffLogged": 9,
    "chaptersCheckedIn": [
-    "northern-vermont"
+    "buffalo",
+    "colorado-springs",
+    "madison",
+    "north-dakota",
+    "northern-vermont",
+    "virginia-commonwealth",
+    "wichita"
    ],
-   "chaptersReengaged": []
+   "chaptersReengaged": [
+    "virginia-commonwealth",
+    "wichita"
+   ]
   }
  ],
  "reengaged": [
@@ -672,7 +716,49 @@
    "activityDate": "2026-11-26"
   }
  ],
- "checkinsWorked": 121,
+ "checkinsWorked": 162,
+ "perChapter": {
+  "buffalo": {
+   "aurelle": 16,
+   "staff": 6
+  },
+  "colorado-springs": {
+   "aurelle": 28,
+   "staff": 9
+  },
+  "duluth": {
+   "aurelle": 18,
+   "staff": 1
+  },
+  "greater-rochester": {
+   "aurelle": 8,
+   "staff": 8
+  },
+  "madison": {
+   "aurelle": 28,
+   "staff": 13
+  },
+  "newark": {
+   "aurelle": 16,
+   "staff": 6
+  },
+  "north-dakota": {
+   "aurelle": 17,
+   "staff": 12
+  },
+  "northern-vermont": {
+   "aurelle": 14,
+   "staff": 6
+  },
+  "virginia-commonwealth": {
+   "aurelle": 14,
+   "staff": 4
+  },
+  "wichita": {
+   "aurelle": 13,
+   "staff": 6
+  }
+ },
  "labels": {
   "NO_RECENT_COMMS": "No recent messages",
   "NO_UPCOMING_EVENT": "No upcoming events",

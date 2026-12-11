@@ -21,10 +21,9 @@ export function SourceViewer({ evidence, onClose }: { evidence: Evidence | null;
           </dl>
           {link && (
             <a href={link} target="_blank" rel="noopener noreferrer" className={btn.secondary}>
-              View on the ICAA test site ↗
+              View ICAA page ↗
             </a>
           )}
-          <p className="text-muted">Aurelle reads public chapter pages only.</p>
         </div>
       )}
     </Modal>
