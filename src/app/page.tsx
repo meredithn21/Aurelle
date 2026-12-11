@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { addDays, chapterById, events, fmtDate, TODAY } from "@/lib/data";
+import { addDays, chapterById, events, fmtDate, TODAY, weeksFlagged } from "@/lib/data";
 import { useStore } from "@/lib/store";
 import { Card, Empty, Tag, btn } from "@/components/ui";
 
@@ -19,7 +19,7 @@ export default function HomePage() {
         <h1 className="text-5xl font-semibold">Good morning! Here&apos;s your week.</h1>
         <p className="mt-2 max-w-3xl text-lg text-muted">
           {openItems.length
-            ? `${openItems.length} things from this Monday's briefing could use a look. They are in date order, oldest first, so start at the top.`
+            ? `${openItems.length} things from this Monday's briefing could use a look. They're in the order they were first flagged, oldest first, so start at the top.`
             : "Everything from this Monday's briefing is handled."}
         </p>
       </div>
@@ -39,7 +39,10 @@ export default function HomePage() {
                       {item(f.id).inaccurate && <Tag tone="orchid">Reported</Tag>}
                     </div>
                     <p className="mt-1 text-ink">{f.summary}</p>
-                    <p className="text-muted">Flagged {fmtDate(f.week, { year: true })}</p>
+                    <p className="text-muted">
+                      Flagged {fmtDate(f.firstFlagged, { year: true })}
+                      {weeksFlagged(f) > 1 ? ` · in ${weeksFlagged(f)} weekly briefings` : " · new this week"}
+                    </p>
                   </div>
                   <Link href={`/review/${f.id}`} className={btn.primary}>
                     Review draft

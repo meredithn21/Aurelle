@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { addDays, chapterById, draftById, flagById, fmtDate, TODAY, WHY, type Evidence } from "@/lib/data";
+import { addDays, chapterById, draftById, flagById, fmtDate, TODAY, WHY, weeksFlagged, type Evidence } from "@/lib/data";
 import { useStore } from "@/lib/store";
 import { SourceViewer } from "@/components/dialogs";
 import { Card, Field, Modal, Tag, btn, inputCls } from "@/components/ui";
@@ -48,7 +48,11 @@ export default function ReviewClient({ id }: { id: string }) {
           <h1 className="mt-2 text-4xl font-semibold">
             {chapter.name}: {flag.label}
           </h1>
-          <p className="text-lg text-muted">From the {fmtDate(flag.week, { year: true })} briefing</p>
+          <p className="text-lg text-muted">
+            {weeksFlagged(flag) > 1
+              ? `First flagged ${fmtDate(flag.firstFlagged, { year: true })}, and still showing in the ${fmtDate(flag.week)} briefing`
+              : `New in the ${fmtDate(flag.week, { year: true })} briefing`}
+          </p>
         </div>
         <div className="flex gap-2">
           {sent && <Tag tone="teal">Sent (demo)</Tag>}

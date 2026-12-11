@@ -372,6 +372,19 @@ for (const f of replayFiles) {
   for (const ex of data.exceptions) exceptions.push({ week, chapterId: ex.chapter_id, note: ex.note });
 }
 
+// First flagged: the earliest Monday in the unbroken run of weekly briefings that raised the same
+// flag (same chapter and type, and same event for event flags) up to and including this week.
+{
+  const weeks = [...new Set(flags.map((f) => f.week))].sort();
+  const key = (f) => `${f.chapterId}|${f.type}|${f.eventTitle ?? ""}`;
+  const seen = new Map(weeks.map((w) => [w, new Set(flags.filter((f) => f.week === w).map(key))]));
+  for (const f of flags) {
+    let i = weeks.indexOf(f.week);
+    while (i > 0 && seen.get(weeks[i - 1]).has(key(f))) i--;
+    f.firstFlagged = weeks[i];
+  }
+}
+
 // Match a real draft to a flag (same week, chapter and flag type; events also match on title).
 function matchReal(flag, pool) {
   return pool.find((dr) => {

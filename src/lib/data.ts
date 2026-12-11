@@ -22,6 +22,8 @@ export type Flag = {
   summary: string;
   eventTitle: string | null;
   evidence: Evidence[];
+  /** Monday this flag first appeared in an unbroken run of weekly briefings. */
+  firstFlagged: string;
 };
 export type Draft = {
   id: string;
@@ -60,6 +62,8 @@ export const exceptions = exceptionsJson as { week: string; chapterId: string; n
 
 export const LATEST_WEEK = TODAY;
 export const latestFlags = flags.filter((f) => f.week === LATEST_WEEK);
+/** Number of weekly briefings in a row that have raised this flag, counting this week. */
+export const weeksFlagged = (f: Flag) => Math.round(diffDays(f.week, f.firstFlagged) / 7) + 1;
 export const flagById = Object.fromEntries(flags.map((f) => [f.id, f])) as Record<string, Flag>;
 export const draftById = Object.fromEntries(drafts.map((d) => [d.id, d])) as Record<string, Draft>;
 export const chapterById = Object.fromEntries(chapters.map((c) => [c.id, c])) as Record<string, Chapter>;

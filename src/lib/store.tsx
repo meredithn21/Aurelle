@@ -133,7 +133,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     [state.items]
   );
 
-  const openItems = useMemo(() => latestFlags.filter((f) => isOpen(f.id)).sort((a, b) => a.week.localeCompare(b.week) || a.id.localeCompare(b.id)), [isOpen]);
+  const openItems = useMemo(() => latestFlags.filter((f) => isOpen(f.id)).sort((a, b) => a.firstFlagged.localeCompare(b.firstFlagged) || a.id.localeCompare(b.id)), [isOpen]);
   const snoozedItems = useMemo(() => latestFlags.filter((f) => state.items[f.id]?.status === "snoozed" && !isOpen(f.id)), [state.items, isOpen]);
 
   const contacts = useMemo(() => [...state.contacts, ...baseContacts].sort((a, b) => b.date.localeCompare(a.date)), [state.contacts]);
