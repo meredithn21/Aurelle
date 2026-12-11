@@ -19,7 +19,7 @@ export type ActionKind = "Sent" | "Dismissed" | "Snoozed" | "Contact logged" | "
 export type Action = { id: string; date: string; kind: ActionKind; chapterId: string; text: string; itemId?: string };
 
 type State = {
-  v: 3;
+  v: 4;
   signedIn: boolean;
   items: Record<string, ItemState>;
   contacts: Contact[];
@@ -54,7 +54,7 @@ function seedActions(): Action[] {
 }
 
 function initialState(): State {
-  return { v: 3, signedIn: false, items: seedItems(), contacts: [], addedNotes: [], noteEdits: {}, mentions: {}, actions: seedActions() };
+  return { v: 4, signedIn: false, items: seedItems(), contacts: [], addedNotes: [], noteEdits: {}, mentions: {}, actions: seedActions() };
 }
 
 type Toast = { id: number; text: string };
@@ -102,7 +102,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         const parsed = JSON.parse(raw);
         // Loading saved demo state once on mount; it can't be read during the server render.
         // eslint-disable-next-line react-hooks/set-state-in-effect
-        if (parsed && parsed.v === 3) setState(parsed);
+        if (parsed && parsed.v === 4) setState(parsed);
       }
     } catch {
       // Storage unavailable or corrupt: start fresh.

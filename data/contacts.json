@@ -1,24 +1,15 @@
 [
  {
-  "id": "k741",
+  "id": "k738",
   "date": "2026-12-07",
   "chapterId": "wichita",
   "channel": "Aurelle email",
-  "staff": "Jordan",
-  "note": "Check-in sent: event cancelled or postponed.",
-  "itemId": "2026-12-07-wichita-2"
- },
- {
-  "id": "k742",
-  "date": "2026-12-07",
-  "chapterId": "wichita",
-  "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Component relations manager",
   "note": "Check-in sent: something to celebrate.",
   "itemId": "2026-12-07-wichita-3"
  },
  {
-  "id": "k743",
+  "id": "k739",
   "date": "2026-12-07",
   "chapterId": "wichita",
   "channel": "Aurelle email",
@@ -27,25 +18,25 @@
   "itemId": "2026-12-07-wichita-4"
  },
  {
-  "id": "k744",
-  "date": "2026-12-07",
-  "chapterId": "colorado-springs",
-  "channel": "Aurelle email",
-  "staff": "Component relations manager",
-  "note": "Check-in sent: no upcoming events.",
-  "itemId": "2026-12-07-colorado-springs-1"
- },
- {
-  "id": "k745",
+  "id": "k740",
   "date": "2026-12-07",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
   "staff": "Jordan",
+  "note": "Check-in sent: no upcoming events.",
+  "itemId": "2026-12-07-colorado-springs-1"
+ },
+ {
+  "id": "k741",
+  "date": "2026-12-07",
+  "chapterId": "colorado-springs",
+  "channel": "Aurelle email",
+  "staff": "Sam",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-12-07-colorado-springs-2"
  },
  {
-  "id": "k746",
+  "id": "k742",
   "date": "2026-12-07",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
@@ -54,25 +45,25 @@
   "itemId": "2026-12-07-colorado-springs-3"
  },
  {
-  "id": "k747",
+  "id": "k743",
   "date": "2026-12-07",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Component relations manager",
   "note": "Check-in sent: contact details.",
   "itemId": "2026-12-07-colorado-springs-4"
  },
  {
-  "id": "k748",
+  "id": "k744",
   "date": "2026-12-07",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-12-07-madison-1"
  },
  {
-  "id": "k749",
+  "id": "k745",
   "date": "2026-12-07",
   "chapterId": "madison",
   "channel": "Aurelle email",
@@ -81,7 +72,7 @@
   "itemId": "2026-12-07-madison-3"
  },
  {
-  "id": "k750",
+  "id": "k746",
   "date": "2026-12-07",
   "chapterId": "madison",
   "channel": "Aurelle email",
@@ -90,25 +81,25 @@
   "itemId": "2026-12-07-madison-4"
  },
  {
-  "id": "k751",
-  "date": "2026-12-07",
-  "chapterId": "north-dakota",
-  "channel": "Aurelle email",
-  "staff": "Priya",
-  "note": "Check-in sent: no upcoming events.",
-  "itemId": "2026-12-07-north-dakota-1"
- },
- {
-  "id": "k752",
+  "id": "k747",
   "date": "2026-12-07",
   "chapterId": "north-dakota",
   "channel": "Aurelle email",
   "staff": "Jordan",
+  "note": "Check-in sent: no upcoming events.",
+  "itemId": "2026-12-07-north-dakota-1"
+ },
+ {
+  "id": "k748",
+  "date": "2026-12-07",
+  "chapterId": "north-dakota",
+  "channel": "Aurelle email",
+  "staff": "Priya",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-12-07-north-dakota-2"
  },
  {
-  "id": "k753",
+  "id": "k749",
   "date": "2026-12-07",
   "chapterId": "north-dakota",
   "channel": "Aurelle email",
@@ -117,25 +108,25 @@
   "itemId": "2026-12-07-north-dakota-3"
  },
  {
-  "id": "k754",
+  "id": "k750",
   "date": "2026-12-07",
   "chapterId": "north-dakota",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Sam",
   "note": "Check-in sent: contact details.",
   "itemId": "2026-12-07-north-dakota-4"
  },
  {
-  "id": "k755",
+  "id": "k751",
   "date": "2026-12-07",
   "chapterId": "northern-vermont",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Jordan",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-12-07-northern-vermont-1"
  },
  {
-  "id": "k756",
+  "id": "k752",
   "date": "2026-12-07",
   "chapterId": "northern-vermont",
   "channel": "Aurelle email",
@@ -144,7 +135,7 @@
   "itemId": "2026-12-07-northern-vermont-2"
  },
  {
-  "id": "k757",
+  "id": "k753",
   "date": "2026-12-07",
   "chapterId": "northern-vermont",
   "channel": "Aurelle email",
@@ -153,34 +144,25 @@
   "itemId": "2026-12-07-northern-vermont-3"
  },
  {
-  "id": "k758",
+  "id": "k754",
   "date": "2026-12-07",
   "chapterId": "greater-rochester",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-12-07-greater-rochester-1"
  },
  {
-  "id": "k759",
-  "date": "2026-12-07",
-  "chapterId": "buffalo",
-  "channel": "Aurelle email",
-  "staff": "Priya",
-  "note": "Check-in sent: leadership listing.",
-  "itemId": "2026-12-07-buffalo-1"
- },
- {
-  "id": "k760",
+  "id": "k755",
   "date": "2026-12-07",
   "chapterId": "duluth",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Jordan",
   "note": "Check-in sent: leadership listing.",
   "itemId": "2026-12-07-duluth-1"
  },
  {
-  "id": "k761",
+  "id": "k756",
   "date": "2026-12-07",
   "chapterId": "duluth",
   "channel": "Aurelle email",
@@ -189,16 +171,16 @@
   "itemId": "2026-12-07-duluth-2"
  },
  {
-  "id": "k762",
+  "id": "k757",
   "date": "2026-12-07",
   "chapterId": "virginia-commonwealth",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Component relations manager",
   "note": "Check-in sent: leadership listing.",
   "itemId": "2026-12-07-virginia-commonwealth-1"
  },
  {
-  "id": "k763",
+  "id": "k758",
   "date": "2026-12-07",
   "chapterId": "virginia-commonwealth",
   "channel": "Aurelle email",
@@ -207,16 +189,16 @@
   "itemId": "2026-12-07-virginia-commonwealth-2"
  },
  {
-  "id": "k764",
+  "id": "k759",
   "date": "2026-12-07",
   "chapterId": "newark",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Priya",
   "note": "Check-in sent: contact details.",
   "itemId": "2026-12-07-newark-1"
  },
  {
-  "id": "k767",
+  "id": "k762",
   "date": "2026-12-04",
   "chapterId": "madison",
   "channel": "Email sent outside Aurelle",
@@ -224,7 +206,7 @@
   "note": "Emailed the chapter from my own inbox to ask for current leader names."
  },
  {
-  "id": "k765",
+  "id": "k760",
   "date": "2026-12-03",
   "chapterId": "buffalo",
   "channel": "Phone",
@@ -232,34 +214,34 @@
   "note": "Called Dana about the treasurer search. They hope to fill it at the January social."
  },
  {
-  "id": "k733",
+  "id": "k732",
   "date": "2026-12-02",
-  "chapterId": "wichita",
+  "chapterId": "buffalo",
   "channel": "Phone",
-  "staff": "Sam",
-  "note": "Caught up at the regional meeting.",
-  "itemId": "2026-11-30-wichita-1"
+  "staff": "Priya",
+  "note": "Left a friendly voicemail.",
+  "itemId": "2026-11-30-buffalo-1"
  },
  {
-  "id": "k734",
+  "id": "k735",
   "date": "2026-12-02",
-  "chapterId": "virginia-commonwealth",
-  "channel": "Aurelle email",
-  "staff": "Component relations manager",
-  "note": "Check-in sent: event could use promotion.",
-  "itemId": "2026-11-30-virginia-commonwealth-1"
- },
- {
-  "id": "k739",
-  "date": "2026-12-02",
-  "chapterId": "colorado-springs",
+  "chapterId": "madison",
   "channel": "In person or video",
   "staff": "Jordan",
-  "note": "Left a friendly voicemail.",
-  "itemId": "2026-11-30-colorado-springs-3"
+  "note": "Talked through upcoming plans.",
+  "itemId": "2026-11-30-madison-3"
  },
  {
-  "id": "k766",
+  "id": "k736",
+  "date": "2026-12-02",
+  "chapterId": "north-dakota",
+  "channel": "In person or video",
+  "staff": "Priya",
+  "note": "Quick call, all good.",
+  "itemId": "2026-11-30-north-dakota-3"
+ },
+ {
+  "id": "k761",
   "date": "2026-12-02",
   "chapterId": "virginia-commonwealth",
   "channel": "In person or video",
@@ -267,89 +249,62 @@
   "note": "Video call with Rowan about updating the leadership page."
  },
  {
-  "id": "k735",
+  "id": "k731",
   "date": "2026-12-01",
-  "chapterId": "newark",
-  "channel": "In person or video",
-  "staff": "Sam",
-  "note": "Caught up at the regional meeting.",
-  "itemId": "2026-11-30-newark-1"
- },
- {
-  "id": "k738",
-  "date": "2026-12-01",
-  "chapterId": "duluth",
-  "channel": "Aurelle email",
-  "staff": "Sam",
-  "note": "Check-in sent: leadership listing.",
-  "itemId": "2026-11-30-duluth-2"
- },
- {
-  "id": "k740",
-  "date": "2026-12-01",
-  "chapterId": "north-dakota",
-  "channel": "In person or video",
-  "staff": "Sam",
-  "note": "Talked through upcoming plans.",
-  "itemId": "2026-11-30-north-dakota-1"
- },
- {
-  "id": "k736",
-  "date": "2026-11-30",
-  "chapterId": "newark",
-  "channel": "Phone",
-  "staff": "Priya",
-  "note": "Caught up at the regional meeting.",
-  "itemId": "2026-11-30-newark-3"
- },
- {
-  "id": "k737",
-  "date": "2026-11-30",
-  "chapterId": "duluth",
-  "channel": "Email sent outside Aurelle",
-  "staff": "Jordan",
-  "note": "Left a friendly voicemail.",
-  "itemId": "2026-11-30-duluth-1"
- },
- {
-  "id": "k732",
-  "date": "2026-11-26",
-  "chapterId": "northern-vermont",
+  "chapterId": "wichita",
   "channel": "Email sent outside Aurelle",
   "staff": "Component relations manager",
   "note": "Shared a promotion idea.",
-  "itemId": "2026-11-23-northern-vermont-1"
+  "itemId": "2026-11-30-wichita-1"
  },
  {
-  "id": "k727",
-  "date": "2026-11-25",
-  "chapterId": "newark",
+  "id": "k733",
+  "date": "2026-12-01",
+  "chapterId": "buffalo",
+  "channel": "Phone",
+  "staff": "Priya",
+  "note": "Caught up at the regional meeting.",
+  "itemId": "2026-11-30-buffalo-2"
+ },
+ {
+  "id": "k734",
+  "date": "2026-12-01",
+  "chapterId": "colorado-springs",
+  "channel": "In person or video",
+  "staff": "Priya",
+  "note": "Shared a promotion idea.",
+  "itemId": "2026-11-30-colorado-springs-1"
+ },
+ {
+  "id": "k737",
+  "date": "2026-12-01",
+  "chapterId": "northern-vermont",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
-  "note": "Check-in sent: event could use promotion.",
-  "itemId": "2026-11-23-newark-1"
+  "staff": "Priya",
+  "note": "Check-in sent: no upcoming events.",
+  "itemId": "2026-11-30-northern-vermont-1"
  },
  {
   "id": "k730",
   "date": "2026-11-25",
-  "chapterId": "duluth",
+  "chapterId": "northern-vermont",
   "channel": "Aurelle email",
-  "staff": "Priya",
-  "note": "Check-in sent: leadership listing.",
-  "itemId": "2026-11-23-duluth-1"
+  "staff": "Jordan",
+  "note": "Check-in sent: contact details.",
+  "itemId": "2026-11-23-northern-vermont-2"
  },
  {
-  "id": "k731",
-  "date": "2026-11-25",
-  "chapterId": "duluth",
+  "id": "k729",
+  "date": "2026-11-24",
+  "chapterId": "colorado-springs",
   "channel": "In person or video",
-  "staff": "Priya",
-  "note": "Quick call, all good.",
-  "itemId": "2026-11-23-duluth-2"
+  "staff": "Component relations manager",
+  "note": "Caught up at the regional meeting.",
+  "itemId": "2026-11-23-colorado-springs-1"
  },
  {
   "id": "k728",
-  "date": "2026-11-24",
+  "date": "2026-11-23",
   "chapterId": "newark",
   "channel": "Aurelle email",
   "staff": "Priya",
@@ -357,93 +312,93 @@
   "itemId": "2026-11-23-newark-2"
  },
  {
-  "id": "k729",
-  "date": "2026-11-24",
-  "chapterId": "north-dakota",
-  "channel": "Email sent outside Aurelle",
-  "staff": "Component relations manager",
-  "note": "Quick call, all good.",
-  "itemId": "2026-11-23-north-dakota-3"
- },
- {
   "id": "k726",
   "date": "2026-11-19",
-  "chapterId": "newark",
-  "channel": "Phone",
-  "staff": "Priya",
-  "note": "Caught up at the regional meeting.",
-  "itemId": "2026-11-16-newark-1"
+  "chapterId": "north-dakota",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Jordan",
+  "note": "Shared a promotion idea.",
+  "itemId": "2026-11-16-north-dakota-3"
  },
  {
-  "id": "k721",
+  "id": "k722",
   "date": "2026-11-18",
   "chapterId": "buffalo",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Priya",
   "note": "Check-in sent: leadership listing.",
   "itemId": "2026-11-16-buffalo-2"
  },
  {
-  "id": "k724",
-  "date": "2026-11-18",
-  "chapterId": "colorado-springs",
-  "channel": "Aurelle email",
-  "staff": "Priya",
-  "note": "Check-in sent: membership check-in (proposed rule).",
-  "itemId": "2026-11-16-colorado-springs-5"
- },
- {
-  "id": "k725",
-  "date": "2026-11-18",
-  "chapterId": "duluth",
-  "channel": "Aurelle email",
-  "staff": "Sam",
-  "note": "Check-in sent: no recent messages.",
-  "itemId": "2026-11-16-duluth-1"
- },
- {
-  "id": "k722",
-  "date": "2026-11-17",
-  "chapterId": "wichita",
-  "channel": "Aurelle email",
-  "staff": "Priya",
-  "note": "Check-in sent: event cancelled or postponed.",
-  "itemId": "2026-11-16-wichita-1"
- },
- {
   "id": "k719",
-  "date": "2026-11-16",
+  "date": "2026-11-17",
   "chapterId": "northern-vermont",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Sam",
   "note": "Check-in sent: event could use promotion.",
   "itemId": "2026-11-16-northern-vermont-1"
  },
  {
+  "id": "k723",
+  "date": "2026-11-17",
+  "chapterId": "wichita",
+  "channel": "Aurelle email",
+  "staff": "Component relations manager",
+  "note": "Check-in sent: event cancelled or postponed.",
+  "itemId": "2026-11-16-wichita-1"
+ },
+ {
+  "id": "k725",
+  "date": "2026-11-17",
+  "chapterId": "madison",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Component relations manager",
+  "note": "Quick call, all good.",
+  "itemId": "2026-11-16-madison-3"
+ },
+ {
   "id": "k720",
   "date": "2026-11-16",
+  "chapterId": "northern-vermont",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Jordan",
+  "note": "Talked through upcoming plans.",
+  "itemId": "2026-11-16-northern-vermont-2"
+ },
+ {
+  "id": "k721",
+  "date": "2026-11-16",
   "chapterId": "greater-rochester",
-  "channel": "In person or video",
-  "staff": "Component relations manager",
-  "note": "Caught up at the regional meeting.",
+  "channel": "Phone",
+  "staff": "Priya",
+  "note": "Talked through upcoming plans.",
   "itemId": "2026-11-16-greater-rochester-2"
  },
  {
-  "id": "k723",
+  "id": "k724",
   "date": "2026-11-16",
   "chapterId": "wichita",
-  "channel": "In person or video",
-  "staff": "Priya",
-  "note": "Talked through upcoming plans.",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Component relations manager",
+  "note": "Quick call, all good.",
   "itemId": "2026-11-16-wichita-3"
+ },
+ {
+  "id": "k727",
+  "date": "2026-11-16",
+  "chapterId": "duluth",
+  "channel": "Aurelle email",
+  "staff": "Component relations manager",
+  "note": "Check-in sent: no recent messages.",
+  "itemId": "2026-11-16-duluth-1"
  },
  {
   "id": "k700",
   "date": "2026-11-11",
   "chapterId": "newark",
   "channel": "In person or video",
-  "staff": "Priya",
-  "note": "Left a friendly voicemail.",
+  "staff": "Component relations manager",
+  "note": "Talked through upcoming plans.",
   "itemId": "2026-11-09-newark-2"
  },
  {
@@ -451,7 +406,7 @@
   "date": "2026-11-11",
   "chapterId": "duluth",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Priya",
   "note": "Check-in sent: event could use promotion.",
   "itemId": "2026-11-09-duluth-1"
  },
@@ -469,7 +424,7 @@
   "date": "2026-11-11",
   "chapterId": "virginia-commonwealth",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Sam",
   "note": "Check-in sent: contact details.",
   "itemId": "2026-11-09-virginia-commonwealth-4"
  },
@@ -477,8 +432,8 @@
   "id": "k710",
   "date": "2026-11-11",
   "chapterId": "madison",
-  "channel": "Phone",
-  "staff": "Priya",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Sam",
   "note": "Quick call, all good.",
   "itemId": "2026-11-09-madison-1"
  },
@@ -487,7 +442,7 @@
   "date": "2026-11-11",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Component relations manager",
   "note": "Check-in sent: leadership listing.",
   "itemId": "2026-11-09-madison-3"
  },
@@ -496,7 +451,7 @@
   "date": "2026-11-11",
   "chapterId": "north-dakota",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-11-09-north-dakota-1"
  },
@@ -504,9 +459,9 @@
   "id": "k715",
   "date": "2026-11-11",
   "chapterId": "north-dakota",
-  "channel": "In person or video",
+  "channel": "Email sent outside Aurelle",
   "staff": "Jordan",
-  "note": "Talked through upcoming plans.",
+  "note": "Shared a promotion idea.",
   "itemId": "2026-11-09-north-dakota-3"
  },
  {
@@ -514,7 +469,7 @@
   "date": "2026-11-10",
   "chapterId": "newark",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Sam",
   "note": "Check-in sent: event could use promotion.",
   "itemId": "2026-11-09-newark-1"
  },
@@ -523,7 +478,7 @@
   "date": "2026-11-10",
   "chapterId": "newark",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Sam",
   "note": "Check-in sent: contact details.",
   "itemId": "2026-11-09-newark-3"
  },
@@ -532,7 +487,7 @@
   "date": "2026-11-10",
   "chapterId": "duluth",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Priya",
   "note": "Check-in sent: leadership listing.",
   "itemId": "2026-11-09-duluth-2"
  },
@@ -541,7 +496,7 @@
   "date": "2026-11-10",
   "chapterId": "virginia-commonwealth",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-11-09-virginia-commonwealth-2"
  },
@@ -550,7 +505,7 @@
   "date": "2026-11-10",
   "chapterId": "virginia-commonwealth",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Sam",
   "note": "Check-in sent: leadership listing.",
   "itemId": "2026-11-09-virginia-commonwealth-3"
  },
@@ -569,17 +524,26 @@
   "chapterId": "madison",
   "channel": "Phone",
   "staff": "Priya",
-  "note": "Caught up at the regional meeting.",
+  "note": "Quick call, all good.",
   "itemId": "2026-11-09-madison-4"
  },
  {
   "id": "k714",
   "date": "2026-11-10",
   "chapterId": "north-dakota",
-  "channel": "In person or video",
-  "staff": "Jordan",
-  "note": "Shared a promotion idea.",
+  "channel": "Phone",
+  "staff": "Component relations manager",
+  "note": "Caught up at the regional meeting.",
   "itemId": "2026-11-09-north-dakota-2"
+ },
+ {
+  "id": "k716",
+  "date": "2026-11-10",
+  "chapterId": "northern-vermont",
+  "channel": "Aurelle email",
+  "staff": "Jordan",
+  "note": "Check-in sent: no recent messages.",
+  "itemId": "2026-11-09-northern-vermont-1"
  },
  {
   "id": "k718",
@@ -595,25 +559,16 @@
   "date": "2026-11-09",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Priya",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-11-09-colorado-springs-1"
- },
- {
-  "id": "k716",
-  "date": "2026-11-09",
-  "chapterId": "northern-vermont",
-  "channel": "Aurelle email",
-  "staff": "Jordan",
-  "note": "Check-in sent: no recent messages.",
-  "itemId": "2026-11-09-northern-vermont-1"
  },
  {
   "id": "k717",
   "date": "2026-11-09",
   "chapterId": "northern-vermont",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Jordan",
   "note": "Check-in sent: leadership listing.",
   "itemId": "2026-11-09-northern-vermont-2"
  },
@@ -622,7 +577,7 @@
   "date": "2026-11-04",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Priya",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-11-02-sim-4"
  },
@@ -631,7 +586,7 @@
   "date": "2026-11-04",
   "chapterId": "greater-rochester",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Component relations manager",
   "note": "Check-in sent: contact details.",
   "itemId": "2026-11-02-sim-6"
  },
@@ -649,7 +604,7 @@
   "date": "2026-11-02",
   "chapterId": "north-dakota",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-11-02-sim-1"
  },
@@ -657,9 +612,9 @@
   "id": "k689",
   "date": "2026-10-28",
   "chapterId": "newark",
-  "channel": "Email sent outside Aurelle",
-  "staff": "Priya",
-  "note": "Shared a promotion idea.",
+  "channel": "In person or video",
+  "staff": "Sam",
+  "note": "Quick call, all good.",
   "itemId": "2026-10-26-sim-1"
  },
  {
@@ -667,7 +622,7 @@
   "date": "2026-10-28",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Jordan",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-10-26-sim-8"
  },
@@ -676,7 +631,7 @@
   "date": "2026-10-27",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Jordan",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-10-26-sim-7"
  },
@@ -685,7 +640,7 @@
   "date": "2026-10-26",
   "chapterId": "north-dakota",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Jordan",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-10-26-sim-2"
  },
@@ -702,9 +657,9 @@
   "id": "k692",
   "date": "2026-10-26",
   "chapterId": "colorado-springs",
-  "channel": "Email sent outside Aurelle",
-  "staff": "Sam",
-  "note": "Shared a promotion idea.",
+  "channel": "Phone",
+  "staff": "Component relations manager",
+  "note": "Left a friendly voicemail.",
   "itemId": "2026-10-26-sim-6"
  },
  {
@@ -712,7 +667,7 @@
   "date": "2026-10-21",
   "chapterId": "buffalo",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Priya",
   "note": "Check-in sent: contact details.",
   "itemId": "2026-10-19-sim-1"
  },
@@ -720,9 +675,9 @@
   "id": "k684",
   "date": "2026-10-21",
   "chapterId": "madison",
-  "channel": "In person or video",
-  "staff": "Component relations manager",
-  "note": "Talked through upcoming plans.",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Sam",
+  "note": "Left a friendly voicemail.",
   "itemId": "2026-10-19-sim-5"
  },
  {
@@ -730,7 +685,7 @@
   "date": "2026-10-21",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Jordan",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-10-19-sim-12"
  },
@@ -739,7 +694,7 @@
   "date": "2026-10-19",
   "chapterId": "north-dakota",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Priya",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-10-19-sim-4"
  },
@@ -748,7 +703,7 @@
   "date": "2026-10-19",
   "chapterId": "newark",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Jordan",
   "note": "Check-in sent: asked for help.",
   "itemId": "2026-10-19-sim-6"
  },
@@ -765,9 +720,9 @@
   "id": "k687",
   "date": "2026-10-19",
   "chapterId": "greater-rochester",
-  "channel": "In person or video",
+  "channel": "Phone",
   "staff": "Component relations manager",
-  "note": "Talked through upcoming plans.",
+  "note": "Left a friendly voicemail.",
   "itemId": "2026-10-19-sim-9"
  },
  {
@@ -775,7 +730,7 @@
   "date": "2026-10-14",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Priya",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-10-12-sim-4"
  },
@@ -784,7 +739,7 @@
   "date": "2026-10-14",
   "chapterId": "north-dakota",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Sam",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-10-12-sim-5"
  },
@@ -802,7 +757,7 @@
   "date": "2026-10-14",
   "chapterId": "north-dakota",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Jordan",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-10-12-sim-10"
  },
@@ -811,7 +766,7 @@
   "date": "2026-10-13",
   "chapterId": "duluth",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Priya",
   "note": "Check-in sent: event cancelled or postponed.",
   "itemId": "2026-10-12-sim-1"
  },
@@ -828,8 +783,8 @@
   "id": "k677",
   "date": "2026-10-12",
   "chapterId": "madison",
-  "channel": "Email sent outside Aurelle",
-  "staff": "Jordan",
+  "channel": "Phone",
+  "staff": "Sam",
   "note": "Quick call, all good.",
   "itemId": "2026-10-12-sim-3"
  },
@@ -847,7 +802,7 @@
   "date": "2026-10-06",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Priya",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-10-05-sim-3"
  },
@@ -865,7 +820,7 @@
   "date": "2026-10-05",
   "chapterId": "north-dakota",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Sam",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-10-05-sim-9"
  },
@@ -874,7 +829,7 @@
   "date": "2026-10-05",
   "chapterId": "wichita",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Priya",
   "note": "Check-in sent: asked for help.",
   "itemId": "2026-10-05-sim-10"
  },
@@ -883,7 +838,7 @@
   "date": "2026-09-30",
   "chapterId": "north-dakota",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-09-28-sim-1"
  },
@@ -892,7 +847,7 @@
   "date": "2026-09-30",
   "chapterId": "newark",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Sam",
   "note": "Check-in sent: event cancelled or postponed.",
   "itemId": "2026-09-28-sim-9"
  },
@@ -901,7 +856,7 @@
   "date": "2026-09-29",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Priya",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-09-28-sim-2"
  },
@@ -919,7 +874,7 @@
   "date": "2026-09-29",
   "chapterId": "wichita",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Priya",
   "note": "Check-in sent: event cancelled or postponed.",
   "itemId": "2026-09-28-sim-6"
  },
@@ -928,7 +883,7 @@
   "date": "2026-09-29",
   "chapterId": "northern-vermont",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Sam",
   "note": "Check-in sent: leadership listing.",
   "itemId": "2026-09-28-sim-7"
  },
@@ -937,7 +892,7 @@
   "date": "2026-09-29",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-09-28-sim-14"
  },
@@ -946,7 +901,7 @@
   "date": "2026-09-28",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Jordan",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-09-28-sim-10"
  },
@@ -955,7 +910,7 @@
   "date": "2026-09-28",
   "chapterId": "virginia-commonwealth",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Jordan",
   "note": "Check-in sent: asked for help.",
   "itemId": "2026-09-28-sim-13"
  },
@@ -972,8 +927,8 @@
   "id": "k655",
   "date": "2026-09-22",
   "chapterId": "newark",
-  "channel": "Phone",
-  "staff": "Priya",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Component relations manager",
   "note": "Quick call, all good.",
   "itemId": "2026-09-21-sim-2"
  },
@@ -982,7 +937,7 @@
   "date": "2026-09-22",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-09-21-sim-3"
  },
@@ -991,7 +946,7 @@
   "date": "2026-09-22",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Priya",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-09-21-sim-16"
  },
@@ -999,9 +954,9 @@
   "id": "k657",
   "date": "2026-09-21",
   "chapterId": "north-dakota",
-  "channel": "Phone",
-  "staff": "Priya",
-  "note": "Caught up at the regional meeting.",
+  "channel": "In person or video",
+  "staff": "Component relations manager",
+  "note": "Quick call, all good.",
   "itemId": "2026-09-21-sim-6"
  },
  {
@@ -1009,7 +964,7 @@
   "date": "2026-09-21",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Jordan",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-09-21-sim-9"
  },
@@ -1018,7 +973,7 @@
   "date": "2026-09-16",
   "chapterId": "north-dakota",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Jordan",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-09-14-sim-2"
  },
@@ -1027,7 +982,7 @@
   "date": "2026-09-16",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Priya",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-09-14-sim-8"
  },
@@ -1036,7 +991,7 @@
   "date": "2026-09-16",
   "chapterId": "duluth",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Sam",
   "note": "Check-in sent: something to celebrate.",
   "itemId": "2026-09-14-sim-11"
  },
@@ -1045,7 +1000,7 @@
   "date": "2026-09-15",
   "chapterId": "northern-vermont",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Priya",
   "note": "Check-in sent: event cancelled or postponed.",
   "itemId": "2026-09-14-sim-5"
  },
@@ -1054,8 +1009,8 @@
   "date": "2026-09-14",
   "chapterId": "colorado-springs",
   "channel": "In person or video",
-  "staff": "Priya",
-  "note": "Caught up at the regional meeting.",
+  "staff": "Component relations manager",
+  "note": "Shared a promotion idea.",
   "itemId": "2026-09-14-sim-1"
  },
  {
@@ -1063,7 +1018,7 @@
   "date": "2026-09-14",
   "chapterId": "buffalo",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Priya",
   "note": "Check-in sent: something to celebrate.",
   "itemId": "2026-09-14-sim-3"
  },
@@ -1081,7 +1036,7 @@
   "date": "2026-09-09",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Sam",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-09-07-sim-1"
  },
@@ -1090,7 +1045,7 @@
   "date": "2026-09-09",
   "chapterId": "buffalo",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Priya",
   "note": "Check-in sent: something to celebrate.",
   "itemId": "2026-09-07-sim-9"
  },
@@ -1099,7 +1054,7 @@
   "date": "2026-09-09",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-09-07-sim-10"
  },
@@ -1108,7 +1063,7 @@
   "date": "2026-09-08",
   "chapterId": "north-dakota",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Jordan",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-09-07-sim-4"
  },
@@ -1117,7 +1072,7 @@
   "date": "2026-09-08",
   "chapterId": "wichita",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Priya",
   "note": "Check-in sent: leadership listing.",
   "itemId": "2026-09-07-sim-5"
  },
@@ -1126,7 +1081,7 @@
   "date": "2026-09-08",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Sam",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-09-07-sim-11"
  },
@@ -1135,7 +1090,7 @@
   "date": "2026-09-08",
   "chapterId": "newark",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Component relations manager",
   "note": "Check-in sent: event could use promotion.",
   "itemId": "2026-09-07-sim-15"
  },
@@ -1162,7 +1117,7 @@
   "date": "2026-09-02",
   "chapterId": "wichita",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Jordan",
   "note": "Check-in sent: asked for help.",
   "itemId": "2026-08-31-sim-12"
  },
@@ -1171,7 +1126,7 @@
   "date": "2026-09-01",
   "chapterId": "virginia-commonwealth",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Jordan",
   "note": "Check-in sent: leadership listing.",
   "itemId": "2026-08-31-sim-9"
  },
@@ -1180,7 +1135,7 @@
   "date": "2026-09-01",
   "chapterId": "greater-rochester",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Jordan",
   "note": "Check-in sent: something to celebrate.",
   "itemId": "2026-08-31-sim-13"
  },
@@ -1189,8 +1144,8 @@
   "date": "2026-08-31",
   "chapterId": "northern-vermont",
   "channel": "In person or video",
-  "staff": "Component relations manager",
-  "note": "Caught up at the regional meeting.",
+  "staff": "Sam",
+  "note": "Left a friendly voicemail.",
   "itemId": "2026-08-31-sim-1"
  },
  {
@@ -1207,7 +1162,7 @@
   "date": "2026-08-31",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Priya",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-08-31-sim-4"
  },
@@ -1216,7 +1171,7 @@
   "date": "2026-08-31",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-08-31-sim-5"
  },
@@ -1225,7 +1180,7 @@
   "date": "2026-08-31",
   "chapterId": "buffalo",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Component relations manager",
   "note": "Check-in sent: leadership listing.",
   "itemId": "2026-08-31-sim-10"
  },
@@ -1234,7 +1189,7 @@
   "date": "2026-08-31",
   "chapterId": "north-dakota",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Jordan",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-08-31-sim-15"
  },
@@ -1243,8 +1198,8 @@
   "date": "2026-08-26",
   "chapterId": "north-dakota",
   "channel": "Email sent outside Aurelle",
-  "staff": "Priya",
-  "note": "Talked through upcoming plans.",
+  "staff": "Sam",
+  "note": "Shared a promotion idea.",
   "itemId": "2026-08-24-sim-2"
  },
  {
@@ -1252,7 +1207,7 @@
   "date": "2026-08-26",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Sam",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-08-24-sim-3"
  },
@@ -1261,8 +1216,8 @@
   "date": "2026-08-25",
   "chapterId": "madison",
   "channel": "Phone",
-  "staff": "Sam",
-  "note": "Quick call, all good.",
+  "staff": "Jordan",
+  "note": "Left a friendly voicemail.",
   "itemId": "2026-08-24-sim-8"
  },
  {
@@ -1270,7 +1225,7 @@
   "date": "2026-08-25",
   "chapterId": "madison",
   "channel": "Email sent outside Aurelle",
-  "staff": "Priya",
+  "staff": "Jordan",
   "note": "Caught up at the regional meeting.",
   "itemId": "2026-08-24-sim-10"
  },
@@ -1288,7 +1243,7 @@
   "date": "2026-08-24",
   "chapterId": "north-dakota",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Sam",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-08-24-sim-4"
  },
@@ -1296,9 +1251,9 @@
   "id": "k624",
   "date": "2026-08-24",
   "chapterId": "wichita",
-  "channel": "Phone",
-  "staff": "Component relations manager",
-  "note": "Talked through upcoming plans.",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Jordan",
+  "note": "Shared a promotion idea.",
   "itemId": "2026-08-24-sim-6"
  },
  {
@@ -1306,7 +1261,7 @@
   "date": "2026-08-24",
   "chapterId": "virginia-commonwealth",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Component relations manager",
   "note": "Check-in sent: something to celebrate.",
   "itemId": "2026-08-24-sim-7"
  },
@@ -1323,9 +1278,9 @@
   "id": "k612",
   "date": "2026-08-19",
   "chapterId": "greater-rochester",
-  "channel": "Email sent outside Aurelle",
-  "staff": "Priya",
-  "note": "Quick call, all good.",
+  "channel": "Phone",
+  "staff": "Sam",
+  "note": "Shared a promotion idea.",
   "itemId": "2026-08-17-sim-1"
  },
  {
@@ -1333,7 +1288,7 @@
   "date": "2026-08-19",
   "chapterId": "north-dakota",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Jordan",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-08-17-sim-7"
  },
@@ -1342,7 +1297,7 @@
   "date": "2026-08-18",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Jordan",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-08-17-sim-2"
  },
@@ -1350,8 +1305,8 @@
   "id": "k614",
   "date": "2026-08-18",
   "chapterId": "madison",
-  "channel": "In person or video",
-  "staff": "Jordan",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Priya",
   "note": "Quick call, all good.",
   "itemId": "2026-08-17-sim-3"
  },
@@ -1359,9 +1314,9 @@
   "id": "k615",
   "date": "2026-08-18",
   "chapterId": "virginia-commonwealth",
-  "channel": "In person or video",
-  "staff": "Priya",
-  "note": "Quick call, all good.",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Jordan",
+  "note": "Caught up at the regional meeting.",
   "itemId": "2026-08-17-sim-5"
  },
  {
@@ -1369,7 +1324,7 @@
   "date": "2026-08-18",
   "chapterId": "duluth",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Priya",
   "note": "Check-in sent: asked for help.",
   "itemId": "2026-08-17-sim-9"
  },
@@ -1387,7 +1342,7 @@
   "date": "2026-08-17",
   "chapterId": "buffalo",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Component relations manager",
   "note": "Check-in sent: asked for help.",
   "itemId": "2026-08-17-sim-10"
  },
@@ -1396,7 +1351,7 @@
   "date": "2026-08-17",
   "chapterId": "newark",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Priya",
   "note": "Check-in sent: asked for help.",
   "itemId": "2026-08-17-sim-11"
  },
@@ -1404,9 +1359,9 @@
   "id": "k604",
   "date": "2026-08-12",
   "chapterId": "newark",
-  "channel": "Phone",
+  "channel": "Email sent outside Aurelle",
   "staff": "Jordan",
-  "note": "Talked through upcoming plans.",
+  "note": "Caught up at the regional meeting.",
   "itemId": "2026-08-10-sim-1"
  },
  {
@@ -1414,7 +1369,7 @@
   "date": "2026-08-12",
   "chapterId": "northern-vermont",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Priya",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-08-10-sim-4"
  },
@@ -1441,7 +1396,7 @@
   "date": "2026-08-10",
   "chapterId": "buffalo",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Component relations manager",
   "note": "Check-in sent: asked for help.",
   "itemId": "2026-08-10-sim-5"
  },
@@ -1449,8 +1404,8 @@
   "id": "k609",
   "date": "2026-08-10",
   "chapterId": "virginia-commonwealth",
-  "channel": "In person or video",
-  "staff": "Priya",
+  "channel": "Phone",
+  "staff": "Jordan",
   "note": "Left a friendly voicemail.",
   "itemId": "2026-08-10-sim-7"
  },
@@ -1460,7 +1415,7 @@
   "chapterId": "north-dakota",
   "channel": "Email sent outside Aurelle",
   "staff": "Sam",
-  "note": "Shared a promotion idea.",
+  "note": "Caught up at the regional meeting.",
   "itemId": "2026-08-10-sim-11"
  },
  {
@@ -1468,7 +1423,7 @@
   "date": "2026-08-10",
   "chapterId": "buffalo",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Jordan",
   "note": "Check-in sent: contact details.",
   "itemId": "2026-08-10-sim-12"
  },
@@ -1477,7 +1432,7 @@
   "date": "2026-08-05",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-08-03-sim-9"
  },
@@ -1486,7 +1441,7 @@
   "date": "2026-08-05",
   "chapterId": "virginia-commonwealth",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-08-03-sim-12"
  },
@@ -1503,9 +1458,9 @@
   "id": "k597",
   "date": "2026-08-04",
   "chapterId": "northern-vermont",
-  "channel": "Phone",
-  "staff": "Sam",
-  "note": "Talked through upcoming plans.",
+  "channel": "In person or video",
+  "staff": "Component relations manager",
+  "note": "Left a friendly voicemail.",
   "itemId": "2026-08-03-sim-2"
  },
  {
@@ -1521,8 +1476,8 @@
   "id": "k599",
   "date": "2026-08-04",
   "chapterId": "greater-rochester",
-  "channel": "In person or video",
-  "staff": "Jordan",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Priya",
   "note": "Quick call, all good.",
   "itemId": "2026-08-03-sim-6"
  },
@@ -1531,7 +1486,7 @@
   "date": "2026-08-04",
   "chapterId": "northern-vermont",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Priya",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-08-03-sim-8"
  },
@@ -1558,7 +1513,7 @@
   "date": "2026-07-27",
   "chapterId": "buffalo",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Sam",
   "note": "Check-in sent: asked for help.",
   "itemId": "2026-07-27-sim-2"
  },
@@ -1566,9 +1521,9 @@
   "id": "k593",
   "date": "2026-07-20",
   "chapterId": "colorado-springs",
-  "channel": "In person or video",
-  "staff": "Jordan",
-  "note": "Talked through upcoming plans.",
+  "channel": "Phone",
+  "staff": "Sam",
+  "note": "Caught up at the regional meeting.",
   "itemId": "2026-07-20-sim-3"
  },
  {
@@ -1576,7 +1531,7 @@
   "date": "2026-07-13",
   "chapterId": "greater-rochester",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Sam",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-07-13-sim-1"
  },
@@ -1585,7 +1540,7 @@
   "date": "2026-07-13",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Sam",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-07-13-sim-2"
  },
@@ -1594,7 +1549,7 @@
   "date": "2026-07-06",
   "chapterId": "virginia-commonwealth",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Priya",
   "note": "Check-in sent: event cancelled or postponed.",
   "itemId": "2026-07-06-sim-1"
  },
@@ -1603,8 +1558,8 @@
   "date": "2026-07-01",
   "chapterId": "north-dakota",
   "channel": "Phone",
-  "staff": "Sam",
-  "note": "Shared a promotion idea.",
+  "staff": "Jordan",
+  "note": "Left a friendly voicemail.",
   "itemId": "2026-06-29-sim-1"
  },
  {
@@ -1612,7 +1567,7 @@
   "date": "2026-06-30",
   "chapterId": "newark",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Jordan",
   "note": "Check-in sent: asked for help.",
   "itemId": "2026-06-29-sim-3"
  },
@@ -1620,18 +1575,18 @@
   "id": "k586",
   "date": "2026-06-22",
   "chapterId": "buffalo",
-  "channel": "In person or video",
+  "channel": "Phone",
   "staff": "Component relations manager",
-  "note": "Left a friendly voicemail.",
+  "note": "Shared a promotion idea.",
   "itemId": "2026-06-22-sim-1"
  },
  {
   "id": "k587",
   "date": "2026-06-22",
   "chapterId": "north-dakota",
-  "channel": "Email sent outside Aurelle",
-  "staff": "Sam",
-  "note": "Talked through upcoming plans.",
+  "channel": "Phone",
+  "staff": "Component relations manager",
+  "note": "Shared a promotion idea.",
   "itemId": "2026-06-22-sim-3"
  },
  {
@@ -1639,7 +1594,7 @@
   "date": "2026-06-16",
   "chapterId": "duluth",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Sam",
   "note": "Check-in sent: asked for help.",
   "itemId": "2026-06-15-sim-2"
  },
@@ -1648,7 +1603,7 @@
   "date": "2026-06-09",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-06-08-sim-3"
  },
@@ -1657,7 +1612,7 @@
   "date": "2026-06-08",
   "chapterId": "duluth",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Sam",
   "note": "Check-in sent: event cancelled or postponed.",
   "itemId": "2026-06-08-sim-2"
  },
@@ -1666,17 +1621,17 @@
   "date": "2026-06-03",
   "chapterId": "northern-vermont",
   "channel": "Email sent outside Aurelle",
-  "staff": "Sam",
-  "note": "Left a friendly voicemail.",
+  "staff": "Component relations manager",
+  "note": "Caught up at the regional meeting.",
   "itemId": "2026-06-01-sim-1"
  },
  {
   "id": "k582",
   "date": "2026-06-03",
   "chapterId": "greater-rochester",
-  "channel": "Phone",
-  "staff": "Sam",
-  "note": "Caught up at the regional meeting.",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Jordan",
+  "note": "Shared a promotion idea.",
   "itemId": "2026-06-01-sim-2"
  },
  {
@@ -1684,7 +1639,7 @@
   "date": "2026-05-26",
   "chapterId": "greater-rochester",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Sam",
   "note": "Check-in sent: event cancelled or postponed.",
   "itemId": "2026-05-25-sim-1"
  },
@@ -1693,7 +1648,7 @@
   "date": "2026-05-25",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-05-25-sim-4"
  },
@@ -1702,7 +1657,7 @@
   "date": "2026-05-20",
   "chapterId": "wichita",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Sam",
   "note": "Check-in sent: contact details.",
   "itemId": "2026-05-18-sim-1"
  },
@@ -1720,7 +1675,7 @@
   "date": "2026-05-12",
   "chapterId": "buffalo",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Priya",
   "note": "Check-in sent: asked for help.",
   "itemId": "2026-05-11-sim-1"
  },
@@ -1729,7 +1684,7 @@
   "date": "2026-05-11",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-05-11-sim-3"
  },
@@ -1737,8 +1692,8 @@
   "id": "k573",
   "date": "2026-05-06",
   "chapterId": "north-dakota",
-  "channel": "Phone",
-  "staff": "Component relations manager",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Priya",
   "note": "Shared a promotion idea.",
   "itemId": "2026-05-04-sim-1"
  },
@@ -1747,7 +1702,7 @@
   "date": "2026-05-06",
   "chapterId": "virginia-commonwealth",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Component relations manager",
   "note": "Check-in sent: event could use promotion.",
   "itemId": "2026-05-04-sim-4"
  },
@@ -1756,7 +1711,7 @@
   "date": "2026-04-29",
   "chapterId": "northern-vermont",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Jordan",
   "note": "Check-in sent: contact details.",
   "itemId": "2026-04-27-sim-7"
  },
@@ -1765,7 +1720,7 @@
   "date": "2026-04-28",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Jordan",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-04-27-sim-1"
  },
@@ -1773,7 +1728,7 @@
   "id": "k569",
   "date": "2026-04-28",
   "chapterId": "northern-vermont",
-  "channel": "In person or video",
+  "channel": "Email sent outside Aurelle",
   "staff": "Component relations manager",
   "note": "Shared a promotion idea.",
   "itemId": "2026-04-27-sim-2"
@@ -1782,8 +1737,8 @@
   "id": "k570",
   "date": "2026-04-27",
   "chapterId": "buffalo",
-  "channel": "Phone",
-  "staff": "Sam",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Component relations manager",
   "note": "Left a friendly voicemail.",
   "itemId": "2026-04-27-sim-3"
  },
@@ -1792,7 +1747,7 @@
   "date": "2026-04-27",
   "chapterId": "wichita",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Jordan",
   "note": "Check-in sent: leadership listing.",
   "itemId": "2026-04-27-sim-4"
  },
@@ -1801,7 +1756,7 @@
   "date": "2026-04-22",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Sam",
   "note": "Check-in sent: contact details.",
   "itemId": "2026-04-20-sim-7"
  },
@@ -1809,9 +1764,9 @@
   "id": "k566",
   "date": "2026-04-22",
   "chapterId": "virginia-commonwealth",
-  "channel": "Email sent outside Aurelle",
-  "staff": "Component relations manager",
-  "note": "Left a friendly voicemail.",
+  "channel": "In person or video",
+  "staff": "Sam",
+  "note": "Caught up at the regional meeting.",
   "itemId": "2026-04-20-sim-10"
  },
  {
@@ -1819,7 +1774,7 @@
   "date": "2026-04-22",
   "chapterId": "madison",
   "channel": "Phone",
-  "staff": "Sam",
+  "staff": "Component relations manager",
   "note": "Caught up at the regional meeting.",
   "itemId": "2026-04-20-sim-11"
  },
@@ -1837,7 +1792,7 @@
   "date": "2026-04-21",
   "chapterId": "buffalo",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Sam",
   "note": "Check-in sent: event could use promotion.",
   "itemId": "2026-04-20-sim-2"
  },
@@ -1855,7 +1810,7 @@
   "date": "2026-04-14",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Jordan",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-04-13-sim-2"
  },
@@ -1864,7 +1819,7 @@
   "date": "2026-04-13",
   "chapterId": "newark",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Jordan",
   "note": "Check-in sent: event could use promotion.",
   "itemId": "2026-04-13-sim-3"
  },
@@ -1882,7 +1837,7 @@
   "date": "2026-04-06",
   "chapterId": "virginia-commonwealth",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Priya",
   "note": "Check-in sent: event could use promotion.",
   "itemId": "2026-04-06-sim-2"
  },
@@ -1890,9 +1845,9 @@
   "id": "k556",
   "date": "2026-03-31",
   "chapterId": "colorado-springs",
-  "channel": "In person or video",
-  "staff": "Jordan",
-  "note": "Shared a promotion idea.",
+  "channel": "Phone",
+  "staff": "Priya",
+  "note": "Left a friendly voicemail.",
   "itemId": "2026-03-30-sim-3"
  },
  {
@@ -1900,7 +1855,7 @@
   "date": "2026-03-30",
   "chapterId": "duluth",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Priya",
   "note": "Check-in sent: event cancelled or postponed.",
   "itemId": "2026-03-30-sim-2"
  },
@@ -1909,7 +1864,7 @@
   "date": "2026-03-30",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Priya",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-03-30-sim-4"
  },
@@ -1918,7 +1873,7 @@
   "date": "2026-03-25",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Jordan",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-03-23-sim-5"
  },
@@ -1927,17 +1882,17 @@
   "date": "2026-03-25",
   "chapterId": "greater-rochester",
   "channel": "Email sent outside Aurelle",
-  "staff": "Sam",
-  "note": "Caught up at the regional meeting.",
+  "staff": "Priya",
+  "note": "Quick call, all good.",
   "itemId": "2026-03-23-sim-6"
  },
  {
   "id": "k554",
   "date": "2026-03-24",
   "chapterId": "greater-rochester",
-  "channel": "Email sent outside Aurelle",
-  "staff": "Component relations manager",
-  "note": "Talked through upcoming plans.",
+  "channel": "Phone",
+  "staff": "Sam",
+  "note": "Quick call, all good.",
   "itemId": "2026-03-23-sim-7"
  },
  {
@@ -1945,7 +1900,7 @@
   "date": "2026-03-23",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Priya",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-03-23-sim-1"
  },
@@ -1955,7 +1910,7 @@
   "chapterId": "northern-vermont",
   "channel": "Phone",
   "staff": "Sam",
-  "note": "Talked through upcoming plans.",
+  "note": "Shared a promotion idea.",
   "itemId": "2026-03-23-sim-3"
  },
  {
@@ -1963,7 +1918,7 @@
   "date": "2026-03-16",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Jordan",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-03-16-sim-1"
  },
@@ -1981,7 +1936,7 @@
   "date": "2026-03-11",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Priya",
   "note": "Check-in sent: leadership listing.",
   "itemId": "2026-03-09-sim-1"
  },
@@ -1990,7 +1945,7 @@
   "date": "2026-03-11",
   "chapterId": "north-dakota",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Sam",
   "note": "Check-in sent: asked for help.",
   "itemId": "2026-03-09-sim-5"
  },
@@ -2008,7 +1963,7 @@
   "date": "2026-03-10",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Priya",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-03-09-sim-4"
  },
@@ -2016,9 +1971,9 @@
   "id": "k544",
   "date": "2026-03-09",
   "chapterId": "north-dakota",
-  "channel": "Email sent outside Aurelle",
-  "staff": "Jordan",
-  "note": "Shared a promotion idea.",
+  "channel": "Phone",
+  "staff": "Component relations manager",
+  "note": "Left a friendly voicemail.",
   "itemId": "2026-03-09-sim-3"
  },
  {
@@ -2026,7 +1981,7 @@
   "date": "2026-03-09",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Jordan",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-03-09-sim-6"
  },
@@ -2034,8 +1989,8 @@
   "id": "k539",
   "date": "2026-03-02",
   "chapterId": "colorado-springs",
-  "channel": "Phone",
-  "staff": "Priya",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Jordan",
   "note": "Talked through upcoming plans.",
   "itemId": "2026-03-02-sim-1"
  },
@@ -2044,7 +1999,7 @@
   "date": "2026-03-02",
   "chapterId": "virginia-commonwealth",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Sam",
   "note": "Check-in sent: something to celebrate.",
   "itemId": "2026-03-02-sim-5"
  },
@@ -2053,7 +2008,7 @@
   "date": "2026-03-02",
   "chapterId": "newark",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Sam",
   "note": "Check-in sent: something to celebrate.",
   "itemId": "2026-03-02-sim-9"
  },
@@ -2062,7 +2017,7 @@
   "date": "2026-02-25",
   "chapterId": "northern-vermont",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Component relations manager",
   "note": "Check-in sent: asked for help.",
   "itemId": "2026-02-23-sim-5"
  },
@@ -2072,7 +2027,7 @@
   "chapterId": "madison",
   "channel": "Email sent outside Aurelle",
   "staff": "Jordan",
-  "note": "Shared a promotion idea.",
+  "note": "Caught up at the regional meeting.",
   "itemId": "2026-02-23-sim-6"
  },
  {
@@ -2088,9 +2043,9 @@
   "id": "k535",
   "date": "2026-02-24",
   "chapterId": "wichita",
-  "channel": "Email sent outside Aurelle",
-  "staff": "Jordan",
-  "note": "Quick call, all good.",
+  "channel": "In person or video",
+  "staff": "Priya",
+  "note": "Left a friendly voicemail.",
   "itemId": "2026-02-23-sim-3"
  },
  {
@@ -2098,7 +2053,7 @@
   "date": "2026-02-24",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-02-23-sim-9"
  },
@@ -2116,7 +2071,7 @@
   "date": "2026-02-18",
   "chapterId": "duluth",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Priya",
   "note": "Check-in sent: something to celebrate.",
   "itemId": "2026-02-16-sim-5"
  },
@@ -2125,7 +2080,7 @@
   "date": "2026-02-17",
   "chapterId": "buffalo",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Jordan",
   "note": "Check-in sent: asked for help.",
   "itemId": "2026-02-16-sim-1"
  },
@@ -2134,7 +2089,7 @@
   "date": "2026-02-16",
   "chapterId": "buffalo",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Sam",
   "note": "Check-in sent: contact details.",
   "itemId": "2026-02-16-sim-2"
  },
@@ -2143,7 +2098,7 @@
   "date": "2026-02-16",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Sam",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-02-16-sim-3"
  },
@@ -2161,7 +2116,7 @@
   "date": "2026-02-11",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Jordan",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-02-09-sim-4"
  },
@@ -2170,8 +2125,8 @@
   "date": "2026-02-11",
   "chapterId": "newark",
   "channel": "Phone",
-  "staff": "Sam",
-  "note": "Shared a promotion idea.",
+  "staff": "Jordan",
+  "note": "Quick call, all good.",
   "itemId": "2026-02-09-sim-7"
  },
  {
@@ -2179,7 +2134,7 @@
   "date": "2026-02-09",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Jordan",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-02-09-sim-1"
  },
@@ -2188,7 +2143,7 @@
   "date": "2026-02-09",
   "chapterId": "duluth",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Component relations manager",
   "note": "Check-in sent: something to celebrate.",
   "itemId": "2026-02-09-sim-6"
  },
@@ -2196,9 +2151,9 @@
   "id": "k523",
   "date": "2026-02-04",
   "chapterId": "greater-rochester",
-  "channel": "In person or video",
-  "staff": "Sam",
-  "note": "Quick call, all good.",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Jordan",
+  "note": "Talked through upcoming plans.",
   "itemId": "2026-02-02-sim-5"
  },
  {
@@ -2206,7 +2161,7 @@
   "date": "2026-02-03",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Jordan",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-02-02-sim-1"
  },
@@ -2215,7 +2170,7 @@
   "date": "2026-02-02",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Sam",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-02-02-sim-2"
  },
@@ -2223,17 +2178,17 @@
   "id": "k522",
   "date": "2026-02-02",
   "chapterId": "madison",
-  "channel": "In person or video",
+  "channel": "Phone",
   "staff": "Priya",
-  "note": "Left a friendly voicemail.",
+  "note": "Shared a promotion idea.",
   "itemId": "2026-02-02-sim-4"
  },
  {
   "id": "k515",
   "date": "2026-01-28",
   "chapterId": "colorado-springs",
-  "channel": "Phone",
-  "staff": "Component relations manager",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Sam",
   "note": "Quick call, all good.",
   "itemId": "2026-01-26-sim-1"
  },
@@ -2242,7 +2197,7 @@
   "date": "2026-01-28",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-01-26-sim-3"
  },
@@ -2250,7 +2205,7 @@
   "id": "k517",
   "date": "2026-01-28",
   "chapterId": "north-dakota",
-  "channel": "Phone",
+  "channel": "In person or video",
   "staff": "Jordan",
   "note": "Left a friendly voicemail.",
   "itemId": "2026-01-26-sim-4"
@@ -2260,7 +2215,7 @@
   "date": "2026-01-28",
   "chapterId": "colorado-springs",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Priya",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-01-26-sim-6"
  },
@@ -2269,7 +2224,7 @@
   "date": "2026-01-27",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Jordan",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-01-26-sim-5"
  },
@@ -2286,9 +2241,9 @@
   "id": "k513",
   "date": "2026-01-21",
   "chapterId": "wichita",
-  "channel": "Phone",
+  "channel": "In person or video",
   "staff": "Priya",
-  "note": "Quick call, all good.",
+  "note": "Shared a promotion idea.",
   "itemId": "2026-01-19-sim-5"
  },
  {
@@ -2296,7 +2251,7 @@
   "date": "2026-01-20",
   "chapterId": "newark",
   "channel": "Email sent outside Aurelle",
-  "staff": "Jordan",
+  "staff": "Component relations manager",
   "note": "Shared a promotion idea.",
   "itemId": "2026-01-19-sim-1"
  },
@@ -2306,7 +2261,7 @@
   "chapterId": "duluth",
   "channel": "Phone",
   "staff": "Priya",
-  "note": "Shared a promotion idea.",
+  "note": "Talked through upcoming plans.",
   "itemId": "2026-01-19-sim-2"
  },
  {
@@ -2314,7 +2269,7 @@
   "date": "2026-01-19",
   "chapterId": "virginia-commonwealth",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Priya",
   "note": "Check-in sent: event cancelled or postponed.",
   "itemId": "2026-01-19-sim-7"
  },
@@ -2323,7 +2278,7 @@
   "date": "2026-01-14",
   "chapterId": "wichita",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Sam",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-01-12-sim-5"
  },
@@ -2341,7 +2296,7 @@
   "date": "2026-01-13",
   "chapterId": "madison",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Jordan",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-01-12-sim-7"
  },
@@ -2350,7 +2305,7 @@
   "date": "2026-01-13",
   "chapterId": "newark",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-01-12-sim-9"
  },
@@ -2359,7 +2314,7 @@
   "date": "2026-01-12",
   "chapterId": "newark",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Jordan",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-01-12-sim-2"
  },
@@ -2367,18 +2322,18 @@
   "id": "k507",
   "date": "2026-01-12",
   "chapterId": "buffalo",
-  "channel": "In person or video",
-  "staff": "Component relations manager",
-  "note": "Talked through upcoming plans.",
+  "channel": "Phone",
+  "staff": "Jordan",
+  "note": "Shared a promotion idea.",
   "itemId": "2026-01-12-sim-6"
  },
  {
   "id": "k499",
   "date": "2026-01-07",
   "chapterId": "wichita",
-  "channel": "Phone",
-  "staff": "Priya",
-  "note": "Shared a promotion idea.",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Sam",
+  "note": "Left a friendly voicemail.",
   "itemId": "2026-01-05-sim-2"
  },
  {
@@ -2395,7 +2350,7 @@
   "date": "2026-01-06",
   "chapterId": "wichita",
   "channel": "Aurelle email",
-  "staff": "Sam",
+  "staff": "Component relations manager",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-01-05-sim-5"
  },
@@ -2404,7 +2359,7 @@
   "date": "2026-01-05",
   "chapterId": "northern-vermont",
   "channel": "Aurelle email",
-  "staff": "Jordan",
+  "staff": "Sam",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-01-05-sim-1"
  },
@@ -2413,7 +2368,7 @@
   "date": "2026-01-05",
   "chapterId": "greater-rochester",
   "channel": "Aurelle email",
-  "staff": "Component relations manager",
+  "staff": "Jordan",
   "note": "Check-in sent: no upcoming events.",
   "itemId": "2026-01-05-sim-3"
  },
@@ -2422,7 +2377,7 @@
   "date": "2026-01-05",
   "chapterId": "newark",
   "channel": "Aurelle email",
-  "staff": "Priya",
+  "staff": "Sam",
   "note": "Check-in sent: no recent messages.",
   "itemId": "2026-01-05-sim-6"
  }

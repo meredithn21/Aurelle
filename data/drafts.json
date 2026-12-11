@@ -338,19 +338,6 @@
   "source": "template"
  },
  {
-  "id": "2026-11-09-north-dakota-5",
-  "flagId": "2026-11-09-north-dakota-5",
-  "chapterId": "north-dakota",
-  "week": "2026-11-09",
-  "type": "MEMBERSHIP_RECOGNITION",
-  "to": "north-dakota@icaa.org",
-  "from": "chapters@icaa.org",
-  "subject": "North Dakota: recognition idea",
-  "staffNote": "The recognition rule behind this flag is still proposed, not confirmed. Please find a contact in our own records before sending.",
-  "body": "Hello North Dakota team,\n\nCongratulations on welcoming 7 new members in the last 30 days. Is there anything we can do to help your new members feel at home?\n\nWarmly,\nICAA chapter services",
-  "source": "template"
- },
- {
   "id": "2026-11-09-northern-vermont-1",
   "flagId": "2026-11-09-northern-vermont-1",
   "chapterId": "northern-vermont",
@@ -598,19 +585,6 @@
   "source": "template"
  },
  {
-  "id": "2026-11-16-colorado-springs-5",
-  "flagId": "2026-11-16-colorado-springs-5",
-  "chapterId": "colorado-springs",
-  "week": "2026-11-16",
-  "type": "MEMBERSHIP_SUPPORT",
-  "to": "colorado-springs@icaa.org",
-  "from": "chapters@icaa.org",
-  "subject": "Colorado Springs: membership support check",
-  "staffNote": "The membership file shows 61 members for Colorado Springs, down from 62 at the start of November, with no new members in the last 30 days. This is a small number and the support rule is still proposed, so treat it as a prompt for a friendly check-in, not as a conclusion about the chapter.",
-  "body": "Hello Colorado Springs team,\n\nWe wanted to check in and say hello. Would a short welcome note to new and prospective members, shared through national channels, be useful?\n\nWarmly,\nICAA chapter services",
-  "source": "replay"
- },
- {
   "id": "2026-11-16-madison-1",
   "flagId": "2026-11-16-madison-1",
   "chapterId": "madison",
@@ -713,19 +687,6 @@
   "staffNote": "The page shows no contact email and no social links. Please look up a current contact in our own records.",
   "body": "Hello North Dakota team,\n\nWe want to be sure we can reach your chapter easily. What is the best email address for chapter news?\n\nWarmly,\nICAA chapter services",
   "source": "template"
- },
- {
-  "id": "2026-11-16-north-dakota-5",
-  "flagId": "2026-11-16-north-dakota-5",
-  "chapterId": "north-dakota",
-  "week": "2026-11-16",
-  "type": "MEMBERSHIP_RECOGNITION",
-  "to": "north-dakota@icaa.org",
-  "from": "chapters@icaa.org",
-  "subject": "North Dakota: recognition idea",
-  "staffNote": "The membership file shows 10 new members in the last 30 days against 101 total members for North Dakota. The page lists no upcoming events and no contact details, so please find a contact in our own records before sending a congratulations note. The recognition rule behind this flag is still proposed, not confirmed.",
-  "body": "Hello North Dakota team,\n\nCongratulations on welcoming 10 new members in the last 30 days. Is there anything we can do to help your new members feel at home?\n\nWarmly,\nICAA chapter services",
-  "source": "replay"
  },
  {
   "id": "2026-11-16-virginia-commonwealth-1",
@@ -1014,19 +975,6 @@
   "source": "template"
  },
  {
-  "id": "2026-11-23-north-dakota-5",
-  "flagId": "2026-11-23-north-dakota-5",
-  "chapterId": "north-dakota",
-  "week": "2026-11-23",
-  "type": "MEMBERSHIP_RECOGNITION",
-  "to": "north-dakota@icaa.org",
-  "from": "chapters@icaa.org",
-  "subject": "North Dakota: recognition idea",
-  "staffNote": "The recognition rule behind this flag is still proposed, not confirmed. Please find a contact in our own records before sending.",
-  "body": "Hello North Dakota team,\n\nCongratulations on welcoming 14 new members in the last 30 days. Is there anything we can do to help your new members feel at home?\n\nWarmly,\nICAA chapter services",
-  "source": "template"
- },
- {
   "id": "2026-11-23-colorado-springs-1",
   "flagId": "2026-11-23-colorado-springs-1",
   "chapterId": "colorado-springs",
@@ -1076,19 +1024,6 @@
   "subject": "Colorado Springs: best way to reach the chapter",
   "staffNote": "The page shows no contact email and no social links. Please look up a current contact in our own records.",
   "body": "Hello Colorado Springs team,\n\nWe want to be sure we can reach your chapter easily. What is the best email address for chapter news?\n\nWarmly,\nICAA chapter services",
-  "source": "template"
- },
- {
-  "id": "2026-11-23-colorado-springs-5",
-  "flagId": "2026-11-23-colorado-springs-5",
-  "chapterId": "colorado-springs",
-  "week": "2026-11-23",
-  "type": "MEMBERSHIP_SUPPORT",
-  "to": "colorado-springs@icaa.org",
-  "from": "chapters@icaa.org",
-  "subject": "Colorado Springs: saying hello",
-  "staffNote": "The support rule behind this flag is still proposed. Treat it as a prompt for a friendly check-in, not a conclusion about the chapter.",
-  "body": "Hello Colorado Springs team,\n\nWe wanted to check in and say hello. Would a short welcome note to new and prospective members, shared through national channels, be useful?\n\nWarmly,\nICAA chapter services",
   "source": "template"
  },
  {
@@ -1456,19 +1391,6 @@
   "source": "template"
  },
  {
-  "id": "2026-11-30-colorado-springs-5",
-  "flagId": "2026-11-30-colorado-springs-5",
-  "chapterId": "colorado-springs",
-  "week": "2026-11-30",
-  "type": "MEMBERSHIP_SUPPORT",
-  "to": "colorado-springs@icaa.org",
-  "from": "chapters@icaa.org",
-  "subject": "Colorado Springs: saying hello",
-  "staffNote": "The support rule behind this flag is still proposed. Treat it as a prompt for a friendly check-in, not a conclusion about the chapter.",
-  "body": "Hello Colorado Springs team,\n\nWe wanted to check in and say hello. Would a short welcome note to new and prospective members, shared through national channels, be useful?\n\nWarmly,\nICAA chapter services",
-  "source": "template"
- },
- {
   "id": "2026-11-30-madison-1",
   "flagId": "2026-11-30-madison-1",
   "chapterId": "madison",
@@ -1570,19 +1492,6 @@
   "subject": "North Dakota: best way to reach the chapter",
   "staffNote": "The page shows no contact email and no social links. Please look up a current contact in our own records.",
   "body": "Hello North Dakota team,\n\nWe want to be sure we can reach your chapter easily. What is the best email address for chapter news?\n\nWarmly,\nICAA chapter services",
-  "source": "template"
- },
- {
-  "id": "2026-11-30-north-dakota-5",
-  "flagId": "2026-11-30-north-dakota-5",
-  "chapterId": "north-dakota",
-  "week": "2026-11-30",
-  "type": "MEMBERSHIP_RECOGNITION",
-  "to": "north-dakota@icaa.org",
-  "from": "chapters@icaa.org",
-  "subject": "North Dakota: recognition idea",
-  "staffNote": "The recognition rule behind this flag is still proposed, not confirmed. Please find a contact in our own records before sending.",
-  "body": "Hello North Dakota team,\n\nCongratulations on welcoming 14 new members in the last 30 days. Is there anything we can do to help your new members feel at home?\n\nWarmly,\nICAA chapter services",
   "source": "template"
  },
  {
@@ -1729,19 +1638,6 @@
   "source": "template"
  },
  {
-  "id": "2026-12-07-colorado-springs-5",
-  "flagId": "2026-12-07-colorado-springs-5",
-  "chapterId": "colorado-springs",
-  "week": "2026-12-07",
-  "type": "MEMBERSHIP_SUPPORT",
-  "to": "colorado-springs@icaa.org",
-  "from": "chapters@icaa.org",
-  "subject": "Colorado Springs: membership support check",
-  "staffNote": "The membership file shows 61 members for Colorado Springs, down from 62 at the start of November, with no new members in the last 30 days. This is a small number and the support rule is still proposed, so treat it as a prompt for a friendly check-in, not as a conclusion about the chapter.",
-  "body": "Hello Colorado Springs team,\n\nWe wanted to check in and say hello. Would a short welcome note to new and prospective members, shared through national channels, be useful?\n\nWarmly,\nICAA chapter services",
-  "source": "replay (earlier week)"
- },
- {
   "id": "2026-12-07-madison-1",
   "flagId": "2026-12-07-madison-1",
   "chapterId": "madison",
@@ -1844,19 +1740,6 @@
   "staffNote": "The page shows no contact email and no social links. Please look up a current contact in our own records.",
   "body": "Hello North Dakota team,\n\nWe want to be sure we can reach your chapter easily. What is the best email address for chapter news?\n\nWarmly,\nICAA chapter services",
   "source": "template"
- },
- {
-  "id": "2026-12-07-north-dakota-5",
-  "flagId": "2026-12-07-north-dakota-5",
-  "chapterId": "north-dakota",
-  "week": "2026-12-07",
-  "type": "MEMBERSHIP_RECOGNITION",
-  "to": "north-dakota@icaa.org",
-  "from": "chapters@icaa.org",
-  "subject": "North Dakota: recognition idea",
-  "staffNote": "The membership file shows 10 new members in the last 30 days against 101 total members for North Dakota. The page lists no upcoming events and no contact details, so please find a contact in our own records before sending a congratulations note. The recognition rule behind this flag is still proposed, not confirmed.",
-  "body": "Hello North Dakota team,\n\nCongratulations on welcoming 10 new members in the last 30 days. Is there anything we can do to help your new members feel at home?\n\nWarmly,\nICAA chapter services",
-  "source": "replay (earlier week)"
  },
  {
   "id": "2026-12-07-northern-vermont-1",

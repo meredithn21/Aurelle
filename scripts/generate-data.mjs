@@ -347,6 +347,7 @@ function splitReplayBody(body) {
 
 // ---------- read replay ----------
 const replayFiles = fs.readdirSync(path.join(OUT, "replay")).filter((f) => /^output_.*\.json$/.test(f)).sort();
+const PROPOSED_TYPES = new Set(["MEMBERSHIP_RECOGNITION", "MEMBERSHIP_SUPPORT"]);
 const flags = [];
 const rawDrafts = [];
 const exceptions = [];
@@ -356,6 +357,9 @@ for (const f of replayFiles) {
   const week = data.as_of_date;
   for (const c of data.chapters) {
     c.flags.forEach((fl, i) => {
+      // The membership rules are still proposed, so they are left out of the app (see Future features on About).
+      // Ids keep the original position, so they match the replay files.
+      if (PROPOSED_TYPES.has(fl.flag_type)) return;
       if (fl.flag_type === "ONLINE_PRESENCE" && /No contact email/.test(fl.summary)) latestOnlinePresence.add(`${week}|${c.chapter_id}`);
       flags.push({
         id: `${week}-${c.chapter_id}-${i + 1}`,
@@ -369,7 +373,7 @@ for (const f of replayFiles) {
       });
     });
   }
-  for (const dr of data.drafts) rawDrafts.push({ week, ...dr });
+  for (const dr of data.drafts) if (!PROPOSED_TYPES.has(dr.flag_type)) rawDrafts.push({ week, ...dr });
   for (const ex of data.exceptions) exceptions.push({ week, chapterId: ex.chapter_id, note: ex.note });
 }
 
@@ -542,7 +546,8 @@ for (const week of mondays) {
 // ---------- this week's carried-over items ----------
 // Items in the Dec 7 briefing that were first flagged in an earlier week start out mostly handled:
 // 90% completed (check-in sent), 10% snoozed or dismissed, with more snoozed than dismissed.
-// Membership flags rest on proposed rules, so those wait (snoozed); the newsletter-date note is dismissed.
+// A cancelled event still on the calendar and an open role being filled next month wait (snoozed);
+// the newsletter-date note is dismissed.
 {
   const live = briefings.find((b) => b.live);
   const flagOf = Object.fromEntries(flags.map((f) => [f.id, f]));
@@ -550,7 +555,7 @@ for (const week of mondays) {
   const rest = Math.max(1, Math.round(carried.length * 0.1));
   const dismissedN = Math.floor((rest - 1) / 2);
   const snoozedN = rest - dismissedN;
-  const rank = (t) => (t.startsWith("MEMBERSHIP") ? 0 : t === "DATE_FORMAT" ? 1 : 2);
+  const rank = (t) => (t === "EVENT_CANCELLED_POSTPONED" ? 0 : t === "DATE_FORMAT" ? 1 : t === "LEADERSHIP" ? 2 : 3);
   const order = [...carried].sort((x, y) => rank(x.type) - rank(y.type) || x.id.localeCompare(y.id));
   const dismissPick = order.filter((it) => it.type === "DATE_FORMAT").slice(0, dismissedN);
   const snoozePick = order.filter((it) => !dismissPick.includes(it)).slice(0, snoozedN);

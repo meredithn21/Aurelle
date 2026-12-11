@@ -91,8 +91,6 @@ export const WHY: Record<string, string> = {
   ONLINE_PRESENCE: "The page has no contact email or working social link, or a listed link does not load.",
   ACHIEVEMENT: "A recent chapter message mentions an award or milestone.",
   ASSISTANCE_REQUEST: "A recent chapter message asks readers for help.",
-  MEMBERSHIP_RECOGNITION: "Proposed rule: new members in the last 30 days are a large share of the total.",
-  MEMBERSHIP_SUPPORT: "Proposed rule: total membership is down and no one joined in the last 30 days.",
   DATE_FORMAT: "Newsletter dates can't be read as calendar dates, so none were guessed.",
 };
 

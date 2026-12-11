@@ -8,12 +8,12 @@
   {
    "month": 2,
    "checkins": 14,
-   "reengaged": 4
+   "reengaged": 6
   },
   {
    "month": 3,
    "checkins": 13,
-   "reengaged": 8
+   "reengaged": 10
   },
   {
    "month": 4,
@@ -23,7 +23,7 @@
   {
    "month": 5,
    "checkins": 7,
-   "reengaged": 6
+   "reengaged": 7
   },
   {
    "month": 6,
@@ -38,27 +38,27 @@
   {
    "month": 8,
    "checkins": 27,
-   "reengaged": 16
+   "reengaged": 14
   },
   {
    "month": 9,
    "checkins": 31,
-   "reengaged": 11
+   "reengaged": 12
   },
   {
    "month": 10,
    "checkins": 20,
-   "reengaged": 9
+   "reengaged": 10
   },
   {
    "month": 11,
-   "checkins": 27,
+   "checkins": 25,
    "reengaged": 10
   },
   {
    "month": 12,
-   "checkins": 2,
-   "reengaged": 2
+   "checkins": 1,
+   "reengaged": 0
   }
  ],
  "reengaged": [
@@ -80,12 +80,12 @@
   {
    "chapterId": "wichita",
    "checkinDate": "2026-01-06",
-   "activityDate": "2026-01-16"
+   "activityDate": "2026-01-20"
   },
   {
    "chapterId": "madison",
    "checkinDate": "2026-01-07",
-   "activityDate": "2026-01-26"
+   "activityDate": "2026-01-14"
   },
   {
    "chapterId": "newark",
@@ -95,12 +95,22 @@
   {
    "chapterId": "virginia-commonwealth",
    "checkinDate": "2026-01-19",
-   "activityDate": "2026-01-23"
+   "activityDate": "2026-02-05"
+  },
+  {
+   "chapterId": "madison",
+   "checkinDate": "2026-01-21",
+   "activityDate": "2026-01-25"
   },
   {
    "chapterId": "madison",
    "checkinDate": "2026-01-27",
-   "activityDate": "2026-02-25"
+   "activityDate": "2026-02-09"
+  },
+  {
+   "chapterId": "madison",
+   "checkinDate": "2026-02-09",
+   "activityDate": "2026-02-12"
   },
   {
    "chapterId": "duluth",
@@ -113,9 +123,19 @@
    "activityDate": "2026-02-23"
   },
   {
+   "chapterId": "madison",
+   "checkinDate": "2026-02-16",
+   "activityDate": "2026-02-20"
+  },
+  {
    "chapterId": "buffalo",
    "checkinDate": "2026-02-24",
-   "activityDate": "2026-02-25"
+   "activityDate": "2026-03-09"
+  },
+  {
+   "chapterId": "colorado-springs",
+   "checkinDate": "2026-02-24",
+   "activityDate": "2026-03-19"
   },
   {
    "chapterId": "northern-vermont",
@@ -131,11 +151,6 @@
    "chapterId": "newark",
    "checkinDate": "2026-03-02",
    "activityDate": "2026-03-19"
-  },
-  {
-   "chapterId": "colorado-springs",
-   "checkinDate": "2026-03-09",
-   "activityDate": "2026-03-30"
   },
   {
    "chapterId": "buffalo",
@@ -158,14 +173,19 @@
    "activityDate": "2026-03-26"
   },
   {
+   "chapterId": "colorado-springs",
+   "checkinDate": "2026-03-23",
+   "activityDate": "2026-03-28"
+  },
+  {
    "chapterId": "duluth",
    "checkinDate": "2026-03-30",
-   "activityDate": "2026-04-01"
+   "activityDate": "2026-04-11"
   },
   {
    "chapterId": "colorado-springs",
    "checkinDate": "2026-03-30",
-   "activityDate": "2026-04-11"
+   "activityDate": "2026-04-28"
   },
   {
    "chapterId": "virginia-commonwealth",
@@ -175,12 +195,7 @@
   {
    "chapterId": "newark",
    "checkinDate": "2026-04-13",
-   "activityDate": "2026-04-21"
-  },
-  {
-   "chapterId": "colorado-springs",
-   "checkinDate": "2026-04-14",
-   "activityDate": "2026-04-29"
+   "activityDate": "2026-04-20"
   },
   {
    "chapterId": "duluth",
@@ -190,17 +205,17 @@
   {
    "chapterId": "buffalo",
    "checkinDate": "2026-04-21",
-   "activityDate": "2026-05-03"
-  },
-  {
-   "chapterId": "madison",
-   "checkinDate": "2026-04-22",
-   "activityDate": "2026-05-10"
+   "activityDate": "2026-04-28"
   },
   {
    "chapterId": "wichita",
    "checkinDate": "2026-04-27",
    "activityDate": "2026-05-02"
+  },
+  {
+   "chapterId": "colorado-springs",
+   "checkinDate": "2026-04-28",
+   "activityDate": "2026-05-08"
   },
   {
    "chapterId": "northern-vermont",
@@ -210,12 +225,12 @@
   {
    "chapterId": "virginia-commonwealth",
    "checkinDate": "2026-05-06",
-   "activityDate": "2026-05-25"
+   "activityDate": "2026-05-16"
   },
   {
    "chapterId": "madison",
    "checkinDate": "2026-05-11",
-   "activityDate": "2026-06-09"
+   "activityDate": "2026-05-23"
   },
   {
    "chapterId": "buffalo",
@@ -225,27 +240,27 @@
   {
    "chapterId": "wichita",
    "checkinDate": "2026-05-20",
+   "activityDate": "2026-05-28"
+  },
+  {
+   "chapterId": "madison",
+   "checkinDate": "2026-05-25",
    "activityDate": "2026-06-11"
   },
   {
    "chapterId": "greater-rochester",
    "checkinDate": "2026-05-26",
-   "activityDate": "2026-06-03"
+   "activityDate": "2026-06-08"
+  },
+  {
+   "chapterId": "colorado-springs",
+   "checkinDate": "2026-06-09",
+   "activityDate": "2026-06-27"
   },
   {
    "chapterId": "newark",
    "checkinDate": "2026-06-30",
    "activityDate": "2026-07-11"
-  },
-  {
-   "chapterId": "greater-rochester",
-   "checkinDate": "2026-07-13",
-   "activityDate": "2026-08-10"
-  },
-  {
-   "chapterId": "colorado-springs",
-   "checkinDate": "2026-07-13",
-   "activityDate": "2026-08-02"
   },
   {
    "chapterId": "buffalo",
@@ -261,6 +276,11 @@
    "chapterId": "wichita",
    "checkinDate": "2026-08-03",
    "activityDate": "2026-08-04"
+  },
+  {
+   "chapterId": "greater-rochester",
+   "checkinDate": "2026-08-04",
+   "activityDate": "2026-08-19"
   },
   {
    "chapterId": "duluth",
@@ -280,7 +300,7 @@
   {
    "chapterId": "north-dakota",
    "checkinDate": "2026-08-10",
-   "activityDate": "2026-08-19"
+   "activityDate": "2026-08-25"
   },
   {
    "chapterId": "buffalo",
@@ -290,32 +310,27 @@
   {
    "chapterId": "duluth",
    "checkinDate": "2026-08-11",
-   "activityDate": "2026-08-23"
+   "activityDate": "2026-08-12"
   },
   {
    "chapterId": "northern-vermont",
    "checkinDate": "2026-08-12",
-   "activityDate": "2026-08-22"
+   "activityDate": "2026-08-13"
   },
   {
    "chapterId": "buffalo",
    "checkinDate": "2026-08-17",
-   "activityDate": "2026-08-21"
+   "activityDate": "2026-08-22"
   },
   {
    "chapterId": "newark",
    "checkinDate": "2026-08-17",
-   "activityDate": "2026-08-24"
+   "activityDate": "2026-09-04"
   },
   {
-   "chapterId": "colorado-springs",
+   "chapterId": "duluth",
    "checkinDate": "2026-08-18",
-   "activityDate": "2026-08-28"
-  },
-  {
-   "chapterId": "north-dakota",
-   "checkinDate": "2026-08-19",
-   "activityDate": "2026-09-05"
+   "activityDate": "2026-08-23"
   },
   {
    "chapterId": "virginia-commonwealth",
@@ -340,12 +355,12 @@
   {
    "chapterId": "greater-rochester",
    "checkinDate": "2026-09-01",
-   "activityDate": "2026-09-14"
+   "activityDate": "2026-09-08"
   },
   {
    "chapterId": "wichita",
    "checkinDate": "2026-09-08",
-   "activityDate": "2026-09-19"
+   "activityDate": "2026-09-11"
   },
   {
    "chapterId": "newark",
@@ -355,12 +370,17 @@
   {
    "chapterId": "buffalo",
    "checkinDate": "2026-09-09",
-   "activityDate": "2026-09-23"
+   "activityDate": "2026-09-14"
+  },
+  {
+   "chapterId": "buffalo",
+   "checkinDate": "2026-09-14",
+   "activityDate": "2026-09-17"
   },
   {
    "chapterId": "greater-rochester",
    "checkinDate": "2026-09-14",
-   "activityDate": "2026-09-19"
+   "activityDate": "2026-09-20"
   },
   {
    "chapterId": "northern-vermont",
@@ -405,12 +425,12 @@
   {
    "chapterId": "duluth",
    "checkinDate": "2026-10-13",
-   "activityDate": "2026-10-20"
+   "activityDate": "2026-10-18"
   },
   {
    "chapterId": "virginia-commonwealth",
    "checkinDate": "2026-10-14",
-   "activityDate": "2026-10-17"
+   "activityDate": "2026-10-16"
   },
   {
    "chapterId": "newark",
@@ -420,7 +440,7 @@
   {
    "chapterId": "buffalo",
    "checkinDate": "2026-10-21",
-   "activityDate": "2026-11-08"
+   "activityDate": "2026-10-31"
   },
   {
    "chapterId": "greater-rochester",
@@ -463,19 +483,14 @@
    "activityDate": "2026-11-21"
   },
   {
-   "chapterId": "duluth",
-   "checkinDate": "2026-11-18",
-   "activityDate": "2026-12-03"
-  },
-  {
    "chapterId": "newark",
-   "checkinDate": "2026-11-24",
-   "activityDate": "2026-11-28"
+   "checkinDate": "2026-11-23",
+   "activityDate": "2026-11-24"
   },
   {
-   "chapterId": "virginia-commonwealth",
-   "checkinDate": "2026-12-02",
-   "activityDate": "2026-12-05"
+   "chapterId": "northern-vermont",
+   "checkinDate": "2026-11-25",
+   "activityDate": "2026-11-26"
   }
  ],
  "labels": {

@@ -474,24 +474,6 @@
   "firstFlagged": "2026-11-09"
  },
  {
-  "id": "2026-11-09-north-dakota-5",
-  "week": "2026-11-09",
-  "chapterId": "north-dakota",
-  "type": "MEMBERSHIP_RECOGNITION",
-  "label": "New members (proposed rule)",
-  "summary": "New members in the last 30 days are a large share of total membership.",
-  "eventTitle": null,
-  "evidence": [
-   {
-    "sourceType": "Membership snapshot",
-    "quote": "98 members, 7 new in the last 30 days.",
-    "date": "2026-11-09",
-    "url": null
-   }
-  ],
-  "firstFlagged": "2026-11-09"
- },
- {
   "id": "2026-11-09-northern-vermont-1",
   "week": "2026-11-09",
   "chapterId": "northern-vermont",
@@ -834,24 +816,6 @@
   "firstFlagged": "2026-11-09"
  },
  {
-  "id": "2026-11-16-colorado-springs-5",
-  "week": "2026-11-16",
-  "chapterId": "colorado-springs",
-  "type": "MEMBERSHIP_SUPPORT",
-  "label": "Membership check-in (proposed rule)",
-  "summary": "Total membership is down and no new members joined in the last 30 days.",
-  "eventTitle": null,
-  "evidence": [
-   {
-    "sourceType": "Membership snapshot",
-    "quote": "61 members, 0 new in the last 30 days.",
-    "date": "2026-11-16",
-    "url": null
-   }
-  ],
-  "firstFlagged": "2026-11-16"
- },
- {
   "id": "2026-11-16-madison-1",
   "week": "2026-11-16",
   "chapterId": "madison",
@@ -991,24 +955,6 @@
     "quote": "ICAA · North Dakota CHAPTER",
     "date": "2026-11-16",
     "url": "https://chapterintel.vercel.app/chapters/north-dakota"
-   }
-  ],
-  "firstFlagged": "2026-11-09"
- },
- {
-  "id": "2026-11-16-north-dakota-5",
-  "week": "2026-11-16",
-  "chapterId": "north-dakota",
-  "type": "MEMBERSHIP_RECOGNITION",
-  "label": "New members (proposed rule)",
-  "summary": "New members in the last 30 days are a large share of total membership.",
-  "eventTitle": null,
-  "evidence": [
-   {
-    "sourceType": "Membership snapshot",
-    "quote": "101 members, 10 new in the last 30 days.",
-    "date": "2026-11-16",
-    "url": null
    }
   ],
   "firstFlagged": "2026-11-09"
@@ -1416,24 +1362,6 @@
   "firstFlagged": "2026-11-09"
  },
  {
-  "id": "2026-11-23-north-dakota-5",
-  "week": "2026-11-23",
-  "chapterId": "north-dakota",
-  "type": "MEMBERSHIP_RECOGNITION",
-  "label": "New members (proposed rule)",
-  "summary": "New members in the last 30 days are a large share of total membership.",
-  "eventTitle": null,
-  "evidence": [
-   {
-    "sourceType": "Membership snapshot",
-    "quote": "105 members, 14 new in the last 30 days.",
-    "date": "2026-11-23",
-    "url": null
-   }
-  ],
-  "firstFlagged": "2026-11-09"
- },
- {
   "id": "2026-11-23-colorado-springs-1",
   "week": "2026-11-23",
   "chapterId": "colorado-springs",
@@ -1504,24 +1432,6 @@
    }
   ],
   "firstFlagged": "2026-11-09"
- },
- {
-  "id": "2026-11-23-colorado-springs-5",
-  "week": "2026-11-23",
-  "chapterId": "colorado-springs",
-  "type": "MEMBERSHIP_SUPPORT",
-  "label": "Membership check-in (proposed rule)",
-  "summary": "Total membership is down and no new members joined in the last 30 days.",
-  "eventTitle": null,
-  "evidence": [
-   {
-    "sourceType": "Membership snapshot",
-    "quote": "61 members, 0 new in the last 30 days.",
-    "date": "2026-11-23",
-    "url": null
-   }
-  ],
-  "firstFlagged": "2026-11-16"
  },
  {
   "id": "2026-11-23-greater-rochester-1",
@@ -2040,24 +1950,6 @@
   "firstFlagged": "2026-11-09"
  },
  {
-  "id": "2026-11-30-colorado-springs-5",
-  "week": "2026-11-30",
-  "chapterId": "colorado-springs",
-  "type": "MEMBERSHIP_SUPPORT",
-  "label": "Membership check-in (proposed rule)",
-  "summary": "Total membership is down and no new members joined in the last 30 days.",
-  "eventTitle": null,
-  "evidence": [
-   {
-    "sourceType": "Membership snapshot",
-    "quote": "61 members, 0 new in the last 30 days.",
-    "date": "2026-11-30",
-    "url": null
-   }
-  ],
-  "firstFlagged": "2026-11-16"
- },
- {
   "id": "2026-11-30-madison-1",
   "week": "2026-11-30",
   "chapterId": "madison",
@@ -2197,24 +2089,6 @@
     "quote": "ICAA · North Dakota CHAPTER",
     "date": "2026-11-30",
     "url": "https://chapterintel.vercel.app/chapters/north-dakota"
-   }
-  ],
-  "firstFlagged": "2026-11-09"
- },
- {
-  "id": "2026-11-30-north-dakota-5",
-  "week": "2026-11-30",
-  "chapterId": "north-dakota",
-  "type": "MEMBERSHIP_RECOGNITION",
-  "label": "New members (proposed rule)",
-  "summary": "New members in the last 30 days are a large share of total membership.",
-  "eventTitle": null,
-  "evidence": [
-   {
-    "sourceType": "Membership snapshot",
-    "quote": "108 members, 14 new in the last 30 days.",
-    "date": "2026-11-30",
-    "url": null
    }
   ],
   "firstFlagged": "2026-11-09"
@@ -2418,24 +2292,6 @@
   "firstFlagged": "2026-11-09"
  },
  {
-  "id": "2026-12-07-colorado-springs-5",
-  "week": "2026-12-07",
-  "chapterId": "colorado-springs",
-  "type": "MEMBERSHIP_SUPPORT",
-  "label": "Membership check-in (proposed rule)",
-  "summary": "Total membership is down and no new members joined in the last 30 days.",
-  "eventTitle": null,
-  "evidence": [
-   {
-    "sourceType": "Membership snapshot",
-    "quote": "60 members, 0 new in the last 30 days.",
-    "date": "2026-12-07",
-    "url": null
-   }
-  ],
-  "firstFlagged": "2026-11-16"
- },
- {
   "id": "2026-12-07-madison-1",
   "week": "2026-12-07",
   "chapterId": "madison",
@@ -2575,24 +2431,6 @@
     "quote": "ICAA · North Dakota CHAPTER",
     "date": "2026-12-07",
     "url": "https://chapterintel.vercel.app/chapters/north-dakota"
-   }
-  ],
-  "firstFlagged": "2026-11-09"
- },
- {
-  "id": "2026-12-07-north-dakota-5",
-  "week": "2026-12-07",
-  "chapterId": "north-dakota",
-  "type": "MEMBERSHIP_RECOGNITION",
-  "label": "New members (proposed rule)",
-  "summary": "New members in the last 30 days are a large share of total membership.",
-  "eventTitle": null,
-  "evidence": [
-   {
-    "sourceType": "Membership snapshot",
-    "quote": "111 members, 16 new in the last 30 days.",
-    "date": "2026-12-07",
-    "url": null
    }
   ],
   "firstFlagged": "2026-11-09"
