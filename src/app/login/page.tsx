@@ -58,11 +58,10 @@ export default function LoginPage() {
         </form>
       </main>
       <footer className="bg-plum text-cream">
-        <div className="mx-auto flex max-w-6xl justify-between px-6 py-5">
-          <span className="font-display text-xl font-semibold" style={{ color: "#fff3c2" }}>
-            Aurelle
-          </span>
-          <nav aria-label="Footer" className="flex gap-6">
+        <div className="mx-auto flex max-w-6xl items-center gap-8 px-6 py-5">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/brand/aurelle-logo-cream.svg" alt="Aurelle" className="h-8 w-auto" />
+          <nav aria-label="Footer" className="flex flex-1 gap-6">
             <Link href="/about" className="text-cream underline-offset-4 hover:underline">
               About
             </Link>

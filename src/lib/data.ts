@@ -58,7 +58,7 @@ export type BriefingItem = {
 };
 export type Briefing = { date: string; source: "replay" | "simulated"; live: boolean; items: BriefingItem[] };
 export type Contact = { id: string; date: string; chapterId: string; channel: string; staff: string; note: string; itemId?: string };
-export type Reengaged = { chapterId: string; checkinDate: string; activityDate: string; quietSince: string };
+export type Reengaged = { chapterId: string; checkinDate: string; activityDate: string };
 
 export const chapters = chaptersJson as Chapter[];
 export const flags = flagsJson as Flag[];

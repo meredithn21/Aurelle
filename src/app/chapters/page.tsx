@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { activityInLast90, chapters, fmtDate } from "@/lib/data";
+import { activityInLast90, addDays, chapters, fmtDate, TODAY } from "@/lib/data";
 import { useStore } from "@/lib/store";
 import { Card } from "@/components/ui";
 
@@ -49,6 +49,12 @@ export default function ChaptersPage() {
     <div className="space-y-6">
       <h1 className="text-5xl font-semibold">Chapters</h1>
       <Card>
+        <div className="mb-5 space-y-1 text-lg">
+          <p>Select a chapter&apos;s name to see its open items, history, leaders, events and notes.</p>
+          <p className="text-muted">
+            Activity counts the chapter&apos;s own events, newsletters and chapter messages from the last 90 days ({fmtDate(addDays(TODAY, -90))} to {fmtDate(TODAY)}).
+          </p>
+        </div>
         <div className="overflow-x-auto">
           <table className="w-full text-left">
             <caption className="sr-only">Chapter directory. Select a column heading to sort.</caption>
@@ -83,7 +89,6 @@ export default function ChaptersPage() {
             </tbody>
           </table>
         </div>
-        <p className="mt-4 text-muted">A prompt for a conversation, not a grade.</p>
       </Card>
     </div>
   );

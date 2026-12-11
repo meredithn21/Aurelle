@@ -3,106 +3,479 @@
   {
    "month": 1,
    "checkins": 15,
-   "reengaged": 0
+   "reengaged": 7
   },
   {
    "month": 2,
    "checkins": 14,
-   "reengaged": 0
+   "reengaged": 4
   },
   {
    "month": 3,
    "checkins": 13,
-   "reengaged": 1
+   "reengaged": 8
   },
   {
    "month": 4,
    "checkins": 10,
-   "reengaged": 0
+   "reengaged": 6
   },
   {
    "month": 5,
    "checkins": 7,
-   "reengaged": 0
+   "reengaged": 6
   },
   {
    "month": 6,
    "checkins": 4,
-   "reengaged": 0
+   "reengaged": 3
   },
   {
    "month": 7,
    "checkins": 5,
-   "reengaged": 0
+   "reengaged": 1
   },
   {
    "month": 8,
    "checkins": 27,
-   "reengaged": 4
+   "reengaged": 16
   },
   {
    "month": 9,
    "checkins": 31,
-   "reengaged": 0
+   "reengaged": 11
   },
   {
    "month": 10,
    "checkins": 20,
-   "reengaged": 0
+   "reengaged": 9
   },
   {
    "month": 11,
    "checkins": 27,
-   "reengaged": 2
+   "reengaged": 10
   },
   {
    "month": 12,
    "checkins": 2,
-   "reengaged": 0
+   "reengaged": 2
   }
  ],
  "reengaged": [
   {
-   "chapterId": "north-dakota",
-   "checkinDate": "2026-03-11",
-   "activityDate": "2026-03-12",
-   "quietSince": "2026-01-27"
+   "chapterId": "northern-vermont",
+   "checkinDate": "2026-01-05",
+   "activityDate": "2026-01-13"
   },
   {
    "chapterId": "greater-rochester",
-   "checkinDate": "2026-08-04",
-   "activityDate": "2026-08-21",
-   "quietSince": "2026-05-12"
+   "checkinDate": "2026-01-05",
+   "activityDate": "2026-01-08"
+  },
+  {
+   "chapterId": "newark",
+   "checkinDate": "2026-01-05",
+   "activityDate": "2026-01-12"
+  },
+  {
+   "chapterId": "wichita",
+   "checkinDate": "2026-01-06",
+   "activityDate": "2026-01-16"
+  },
+  {
+   "chapterId": "madison",
+   "checkinDate": "2026-01-07",
+   "activityDate": "2026-01-26"
+  },
+  {
+   "chapterId": "newark",
+   "checkinDate": "2026-01-12",
+   "activityDate": "2026-01-14"
+  },
+  {
+   "chapterId": "virginia-commonwealth",
+   "checkinDate": "2026-01-19",
+   "activityDate": "2026-01-23"
+  },
+  {
+   "chapterId": "madison",
+   "checkinDate": "2026-01-27",
+   "activityDate": "2026-02-25"
+  },
+  {
+   "chapterId": "duluth",
+   "checkinDate": "2026-02-09",
+   "activityDate": "2026-02-23"
+  },
+  {
+   "chapterId": "buffalo",
+   "checkinDate": "2026-02-16",
+   "activityDate": "2026-02-23"
+  },
+  {
+   "chapterId": "buffalo",
+   "checkinDate": "2026-02-24",
+   "activityDate": "2026-02-25"
+  },
+  {
+   "chapterId": "northern-vermont",
+   "checkinDate": "2026-02-25",
+   "activityDate": "2026-03-12"
+  },
+  {
+   "chapterId": "virginia-commonwealth",
+   "checkinDate": "2026-03-02",
+   "activityDate": "2026-03-05"
+  },
+  {
+   "chapterId": "newark",
+   "checkinDate": "2026-03-02",
+   "activityDate": "2026-03-19"
+  },
+  {
+   "chapterId": "colorado-springs",
+   "checkinDate": "2026-03-09",
+   "activityDate": "2026-03-30"
+  },
+  {
+   "chapterId": "buffalo",
+   "checkinDate": "2026-03-10",
+   "activityDate": "2026-03-12"
+  },
+  {
+   "chapterId": "madison",
+   "checkinDate": "2026-03-11",
+   "activityDate": "2026-03-15"
+  },
+  {
+   "chapterId": "north-dakota",
+   "checkinDate": "2026-03-11",
+   "activityDate": "2026-03-12"
+  },
+  {
+   "chapterId": "duluth",
+   "checkinDate": "2026-03-16",
+   "activityDate": "2026-03-26"
+  },
+  {
+   "chapterId": "duluth",
+   "checkinDate": "2026-03-30",
+   "activityDate": "2026-04-01"
+  },
+  {
+   "chapterId": "colorado-springs",
+   "checkinDate": "2026-03-30",
+   "activityDate": "2026-04-11"
+  },
+  {
+   "chapterId": "virginia-commonwealth",
+   "checkinDate": "2026-04-06",
+   "activityDate": "2026-04-08"
+  },
+  {
+   "chapterId": "newark",
+   "checkinDate": "2026-04-13",
+   "activityDate": "2026-04-21"
+  },
+  {
+   "chapterId": "colorado-springs",
+   "checkinDate": "2026-04-14",
+   "activityDate": "2026-04-29"
+  },
+  {
+   "chapterId": "duluth",
+   "checkinDate": "2026-04-21",
+   "activityDate": "2026-04-25"
+  },
+  {
+   "chapterId": "buffalo",
+   "checkinDate": "2026-04-21",
+   "activityDate": "2026-05-03"
+  },
+  {
+   "chapterId": "madison",
+   "checkinDate": "2026-04-22",
+   "activityDate": "2026-05-10"
+  },
+  {
+   "chapterId": "wichita",
+   "checkinDate": "2026-04-27",
+   "activityDate": "2026-05-02"
+  },
+  {
+   "chapterId": "northern-vermont",
+   "checkinDate": "2026-04-29",
+   "activityDate": "2026-05-02"
+  },
+  {
+   "chapterId": "virginia-commonwealth",
+   "checkinDate": "2026-05-06",
+   "activityDate": "2026-05-25"
+  },
+  {
+   "chapterId": "madison",
+   "checkinDate": "2026-05-11",
+   "activityDate": "2026-06-09"
+  },
+  {
+   "chapterId": "buffalo",
+   "checkinDate": "2026-05-12",
+   "activityDate": "2026-05-24"
+  },
+  {
+   "chapterId": "wichita",
+   "checkinDate": "2026-05-20",
+   "activityDate": "2026-06-11"
+  },
+  {
+   "chapterId": "greater-rochester",
+   "checkinDate": "2026-05-26",
+   "activityDate": "2026-06-03"
+  },
+  {
+   "chapterId": "newark",
+   "checkinDate": "2026-06-30",
+   "activityDate": "2026-07-11"
+  },
+  {
+   "chapterId": "greater-rochester",
+   "checkinDate": "2026-07-13",
+   "activityDate": "2026-08-10"
+  },
+  {
+   "chapterId": "colorado-springs",
+   "checkinDate": "2026-07-13",
+   "activityDate": "2026-08-02"
+  },
+  {
+   "chapterId": "buffalo",
+   "checkinDate": "2026-07-27",
+   "activityDate": "2026-08-01"
+  },
+  {
+   "chapterId": "newark",
+   "checkinDate": "2026-07-29",
+   "activityDate": "2026-08-02"
+  },
+  {
+   "chapterId": "wichita",
+   "checkinDate": "2026-08-03",
+   "activityDate": "2026-08-04"
   },
   {
    "chapterId": "duluth",
    "checkinDate": "2026-08-04",
-   "activityDate": "2026-08-11",
-   "quietSince": "2026-05-15"
+   "activityDate": "2026-08-11"
   },
   {
    "chapterId": "northern-vermont",
    "checkinDate": "2026-08-04",
-   "activityDate": "2026-08-10",
-   "quietSince": "2026-05-14"
+   "activityDate": "2026-08-10"
   },
   {
    "chapterId": "virginia-commonwealth",
    "checkinDate": "2026-08-05",
-   "activityDate": "2026-08-14",
-   "quietSince": "2026-05-25"
+   "activityDate": "2026-08-14"
+  },
+  {
+   "chapterId": "north-dakota",
+   "checkinDate": "2026-08-10",
+   "activityDate": "2026-08-19"
+  },
+  {
+   "chapterId": "buffalo",
+   "checkinDate": "2026-08-10",
+   "activityDate": "2026-08-14"
+  },
+  {
+   "chapterId": "duluth",
+   "checkinDate": "2026-08-11",
+   "activityDate": "2026-08-23"
+  },
+  {
+   "chapterId": "northern-vermont",
+   "checkinDate": "2026-08-12",
+   "activityDate": "2026-08-22"
+  },
+  {
+   "chapterId": "buffalo",
+   "checkinDate": "2026-08-17",
+   "activityDate": "2026-08-21"
+  },
+  {
+   "chapterId": "newark",
+   "checkinDate": "2026-08-17",
+   "activityDate": "2026-08-24"
+  },
+  {
+   "chapterId": "colorado-springs",
+   "checkinDate": "2026-08-18",
+   "activityDate": "2026-08-28"
+  },
+  {
+   "chapterId": "north-dakota",
+   "checkinDate": "2026-08-19",
+   "activityDate": "2026-09-05"
+  },
+  {
+   "chapterId": "virginia-commonwealth",
+   "checkinDate": "2026-08-24",
+   "activityDate": "2026-09-04"
+  },
+  {
+   "chapterId": "duluth",
+   "checkinDate": "2026-08-24",
+   "activityDate": "2026-08-26"
+  },
+  {
+   "chapterId": "wichita",
+   "checkinDate": "2026-08-31",
+   "activityDate": "2026-09-05"
+  },
+  {
+   "chapterId": "buffalo",
+   "checkinDate": "2026-08-31",
+   "activityDate": "2026-09-01"
+  },
+  {
+   "chapterId": "greater-rochester",
+   "checkinDate": "2026-09-01",
+   "activityDate": "2026-09-14"
+  },
+  {
+   "chapterId": "wichita",
+   "checkinDate": "2026-09-08",
+   "activityDate": "2026-09-19"
+  },
+  {
+   "chapterId": "newark",
+   "checkinDate": "2026-09-08",
+   "activityDate": "2026-09-09"
+  },
+  {
+   "chapterId": "buffalo",
+   "checkinDate": "2026-09-09",
+   "activityDate": "2026-09-23"
+  },
+  {
+   "chapterId": "greater-rochester",
+   "checkinDate": "2026-09-14",
+   "activityDate": "2026-09-19"
+  },
+  {
+   "chapterId": "northern-vermont",
+   "checkinDate": "2026-09-15",
+   "activityDate": "2026-09-22"
+  },
+  {
+   "chapterId": "duluth",
+   "checkinDate": "2026-09-16",
+   "activityDate": "2026-09-19"
+  },
+  {
+   "chapterId": "virginia-commonwealth",
+   "checkinDate": "2026-09-28",
+   "activityDate": "2026-10-09"
+  },
+  {
+   "chapterId": "wichita",
+   "checkinDate": "2026-09-29",
+   "activityDate": "2026-10-03"
+  },
+  {
+   "chapterId": "northern-vermont",
+   "checkinDate": "2026-09-29",
+   "activityDate": "2026-10-08"
+  },
+  {
+   "chapterId": "newark",
+   "checkinDate": "2026-09-30",
+   "activityDate": "2026-10-05"
+  },
+  {
+   "chapterId": "wichita",
+   "checkinDate": "2026-10-05",
+   "activityDate": "2026-10-07"
+  },
+  {
+   "chapterId": "newark",
+   "checkinDate": "2026-10-12",
+   "activityDate": "2026-10-19"
+  },
+  {
+   "chapterId": "duluth",
+   "checkinDate": "2026-10-13",
+   "activityDate": "2026-10-20"
+  },
+  {
+   "chapterId": "virginia-commonwealth",
+   "checkinDate": "2026-10-14",
+   "activityDate": "2026-10-17"
+  },
+  {
+   "chapterId": "newark",
+   "checkinDate": "2026-10-19",
+   "activityDate": "2026-10-22"
+  },
+  {
+   "chapterId": "buffalo",
+   "checkinDate": "2026-10-21",
+   "activityDate": "2026-11-08"
+  },
+  {
+   "chapterId": "greater-rochester",
+   "checkinDate": "2026-10-26",
+   "activityDate": "2026-11-24"
+  },
+  {
+   "chapterId": "northern-vermont",
+   "checkinDate": "2026-11-09",
+   "activityDate": "2026-11-19"
+  },
+  {
+   "chapterId": "newark",
+   "checkinDate": "2026-11-10",
+   "activityDate": "2026-11-14"
+  },
+  {
+   "chapterId": "duluth",
+   "checkinDate": "2026-11-10",
+   "activityDate": "2026-11-18"
   },
   {
    "chapterId": "virginia-commonwealth",
    "checkinDate": "2026-11-10",
-   "activityDate": "2026-11-15",
-   "quietSince": "2026-10-13"
+   "activityDate": "2026-11-15"
+  },
+  {
+   "chapterId": "wichita",
+   "checkinDate": "2026-11-10",
+   "activityDate": "2026-11-12"
+  },
+  {
+   "chapterId": "wichita",
+   "checkinDate": "2026-11-17",
+   "activityDate": "2026-11-27"
+  },
+  {
+   "chapterId": "buffalo",
+   "checkinDate": "2026-11-18",
+   "activityDate": "2026-11-21"
   },
   {
    "chapterId": "duluth",
-   "checkinDate": "2026-11-11",
-   "activityDate": "2026-11-18",
-   "quietSince": "2026-10-20"
+   "checkinDate": "2026-11-18",
+   "activityDate": "2026-12-03"
+  },
+  {
+   "chapterId": "newark",
+   "checkinDate": "2026-11-24",
+   "activityDate": "2026-11-28"
+  },
+  {
+   "chapterId": "virginia-commonwealth",
+   "checkinDate": "2026-12-02",
+   "activityDate": "2026-12-05"
   }
  ],
  "labels": {

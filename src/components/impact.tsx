@@ -20,10 +20,10 @@ export function useImpact() {
 
 export function Tiles({ data }: { data: ReturnType<typeof useImpact> }) {
   const tiles = [
-    { n: data.checkins, label: "Check-ins sent this year" },
-    { n: data.reengaged.length, label: "Chapters re-engaged within 30 days after a check-in" },
-    { n: data.resolved, label: "Flags resolved (sent, logged or dismissed)" },
-    { n: `${data.hoursLow} to ${data.hoursHigh} hours`, label: `Estimated staff time saved (${data.chaptersReviewed} chapter reviews)` },
+    { n: data.checkins, label: "Check-ins sent this year", sub: "" },
+    { n: data.reengaged.length, label: "Chapters re-engaged within 30 days after a check-in", sub: "" },
+    { n: data.resolved, label: "Flags resolved", sub: "(sent, logged or dismissed)" },
+    { n: `${data.hoursLow} to ${data.hoursHigh} hours`, label: "Estimated staff time saved", sub: `(${data.chaptersReviewed} chapter reviews)` },
   ];
   return (
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -32,6 +32,7 @@ export function Tiles({ data }: { data: ReturnType<typeof useImpact> }) {
           <div className="mb-2 h-2 w-12 rounded-full bg-yellow" aria-hidden />
           <p className="font-display text-4xl font-semibold text-plum">{t.n}</p>
           <p className="mt-1 text-ink">{t.label}</p>
+          {t.sub && <p className="text-muted">{t.sub}</p>}
         </div>
       ))}
     </div>
@@ -54,13 +55,7 @@ export function MonthlyChart({ monthly, width = 960 }: { monthly: { month: numbe
     <figure>
       <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby="chart-title chart-desc" className="w-full">
         <title id="chart-title">Check-in messages sent and chapters re-engaged, by month, 2026</title>
-        <desc id="chart-desc">Check-ins dip from May through July and rise in August and September. The table below has the same numbers.</desc>
-        <defs>
-          <pattern id="stripes" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-            <rect width="8" height="8" fill="#ffd500" />
-            <line x1="0" y1="0" x2="0" y2="8" stroke="#561840" strokeWidth="3" />
-          </pattern>
-        </defs>
+        <desc id="chart-desc">Plum bars show check-ins sent and coral bars show chapters re-engaged, each month. Check-ins dip from May through July and rise in August and September. The table has the same numbers.</desc>
         {ticks.map((t) => (
           <g key={t}>
             <line x1={pad.l} x2={W - pad.r} y1={y(t)} y2={y(t)} stroke="#e8dfe3" />
@@ -77,7 +72,7 @@ export function MonthlyChart({ monthly, width = 960 }: { monthly: { month: numbe
               <text x={x0 + bw / 2} y={y(m.checkins) - 6} textAnchor="middle" fontSize="16" fill="#2a1626">
                 {m.checkins}
               </text>
-              <rect x={x0 + bw + 4} y={y(m.reengaged)} width={bw} height={Math.max(0, pad.t + ch - y(m.reengaged))} fill="url(#stripes)" stroke="#561840" rx="3" />
+              <rect x={x0 + bw + 4} y={y(m.reengaged)} width={bw} height={Math.max(0, pad.t + ch - y(m.reengaged))} fill="#ff8470" stroke="#561840" strokeWidth="1" rx="3" />
               <text x={x0 + bw * 1.5 + 4} y={y(m.reengaged) - 6} textAnchor="middle" fontSize="16" fill="#2a1626">
                 {m.reengaged}
               </text>
@@ -90,13 +85,13 @@ export function MonthlyChart({ monthly, width = 960 }: { monthly: { month: numbe
       </svg>
       <figcaption className="mt-2 flex flex-wrap gap-6">
         <span className="flex items-center gap-2">
-          <span className="inline-block h-4 w-6 rounded bg-plum" aria-hidden /> Check-ins sent (solid)
+          <span className="inline-block h-4 w-6 rounded bg-plum" aria-hidden /> Check-ins sent (plum)
         </span>
         <span className="flex items-center gap-2">
           <svg width="24" height="16" aria-hidden>
-            <rect width="24" height="16" rx="3" fill="url(#stripes)" stroke="#561840" />
+            <rect x="0.5" y="0.5" width="23" height="15" rx="3" fill="#ff8470" stroke="#561840" />
           </svg>
-          Chapters re-engaged after a check-in (striped)
+          Chapters re-engaged after a check-in (coral)
         </span>
       </figcaption>
     </figure>
@@ -133,7 +128,7 @@ export function ReengagedList({ data }: { data: ReturnType<typeof useImpact> }) 
     <ul className="divide-y divide-line">
       {[...data.reengaged].reverse().map((r) => (
         <li key={r.chapterId + r.activityDate} className="py-3">
-          <span className="font-semibold text-plum">{chapterById[r.chapterId].name}</span>: quiet since {fmtDate(r.quietSince)}, check-in on {fmtDate(r.checkinDate)}, new activity on{" "}
+          <span className="font-semibold text-plum">{chapterById[r.chapterId].name}</span>: check-in on {fmtDate(r.checkinDate)}, new activity on{" "}
           {fmtDate(r.activityDate)}.
         </li>
       ))}

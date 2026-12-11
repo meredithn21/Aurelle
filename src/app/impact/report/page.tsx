@@ -36,9 +36,12 @@ export default function ReportPage() {
             <MonthlyTable monthly={data.monthly} />
           </div>
         </section>
-        <section className="break-inside-avoid">
+        <section>
           <h2 className="mb-3 text-2xl font-semibold">Re-engaged chapters</h2>
-          <ReengagedList data={data} />
+          <p className="mb-2 text-muted">After a check-in, these chapters had new activity within the following 30 days.</p>
+          <div className="columns-2 gap-8">
+            <ReengagedList data={data} />
+          </div>
         </section>
         <section className="break-inside-avoid">
           <h2 className="mb-3 text-2xl font-semibold">How we counted</h2>

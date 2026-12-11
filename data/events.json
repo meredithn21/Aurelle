@@ -79,6 +79,15 @@
   ]
  },
  {
+  "id": "e770",
+  "chapterId": "wichita",
+  "title": "Wichita: Scoop social",
+  "date": "2026-01-16",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
   "id": "e184",
   "chapterId": "greater-rochester",
   "title": "Greater Rochester: Flavor pairing night",
@@ -158,6 +167,15 @@
   ]
  },
  {
+  "id": "e772",
+  "chapterId": "virginia-commonwealth",
+  "title": "Virginia Commonwealth: Board check-in call",
+  "date": "2026-01-23",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
   "id": "e153",
   "chapterId": "buffalo",
   "title": "Buffalo: Dairy farm field day",
@@ -180,6 +198,33 @@
     "url": null
    }
   ]
+ },
+ {
+  "id": "e768",
+  "chapterId": "northern-vermont",
+  "title": "Northern Vermont: Volunteer planning huddle",
+  "date": "2026-01-24",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e771",
+  "chapterId": "madison",
+  "title": "Madison: Member welcome social",
+  "date": "2026-01-26",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e769",
+  "chapterId": "greater-rochester",
+  "title": "Greater Rochester: Scoop social",
+  "date": "2026-01-28",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
  },
  {
   "id": "e216",
@@ -481,6 +526,42 @@
   ]
  },
  {
+  "id": "e774",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Board check-in call",
+  "date": "2026-02-25",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e773",
+  "chapterId": "madison",
+  "title": "Madison: Member welcome social",
+  "date": "2026-03-02",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e776",
+  "chapterId": "duluth",
+  "title": "Duluth: Scoop social",
+  "date": "2026-03-03",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e775",
+  "chapterId": "madison",
+  "title": "Madison: Board check-in call",
+  "date": "2026-03-09",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
   "id": "e187",
   "chapterId": "greater-rochester",
   "title": "Greater Rochester: Dairy farm field day",
@@ -613,6 +694,24 @@
     "url": null
    }
   ]
+ },
+ {
+  "id": "e778",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Coffee and catch-up",
+  "date": "2026-03-17",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e780",
+  "chapterId": "north-dakota",
+  "title": "North Dakota: Member welcome social",
+  "date": "2026-03-18",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
  },
  {
   "id": "e155",
@@ -821,6 +920,33 @@
   ]
  },
  {
+  "id": "e777",
+  "chapterId": "colorado-springs",
+  "title": "Colorado Springs: Volunteer planning huddle",
+  "date": "2026-03-30",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e779",
+  "chapterId": "madison",
+  "title": "Madison: Board check-in call",
+  "date": "2026-03-31",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e781",
+  "chapterId": "duluth",
+  "title": "Duluth: Coffee and catch-up",
+  "date": "2026-04-01",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
   "id": "e231",
   "chapterId": "virginia-commonwealth",
   "title": "Virginia Commonwealth: Spring churn social",
@@ -910,6 +1036,15 @@
   ]
  },
  {
+  "id": "e782",
+  "chapterId": "duluth",
+  "title": "Duluth: Coffee and catch-up",
+  "date": "2026-04-09",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
   "id": "e174",
   "chapterId": "duluth",
   "title": "Duluth: Frozen custard 101",
@@ -925,6 +1060,15 @@
     "url": null
    }
   ]
+ },
+ {
+  "id": "e783",
+  "chapterId": "colorado-springs",
+  "title": "Colorado Springs: Board check-in call",
+  "date": "2026-04-11",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
  },
  {
   "id": "e188",
@@ -1030,6 +1174,15 @@
   ]
  },
  {
+  "id": "e785",
+  "chapterId": "newark",
+  "title": "Newark: Volunteer planning huddle",
+  "date": "2026-04-21",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
   "id": "e244",
   "chapterId": "wichita",
   "title": "Wichita: Scoop shop tour",
@@ -1059,6 +1212,60 @@
     "url": null
    }
   ]
+ },
+ {
+  "id": "e784",
+  "chapterId": "colorado-springs",
+  "title": "Colorado Springs: Coffee and catch-up",
+  "date": "2026-04-29",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e786",
+  "chapterId": "colorado-springs",
+  "title": "Colorado Springs: Coffee and catch-up",
+  "date": "2026-05-01",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e788",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Board check-in call",
+  "date": "2026-05-03",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e790",
+  "chapterId": "wichita",
+  "title": "Wichita: Board check-in call",
+  "date": "2026-05-03",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e787",
+  "chapterId": "duluth",
+  "title": "Duluth: Member welcome social",
+  "date": "2026-05-04",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e789",
+  "chapterId": "madison",
+  "title": "Madison: Volunteer planning huddle",
+  "date": "2026-05-10",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
  },
  {
   "id": "e246",
@@ -1174,6 +1381,15 @@
   ]
  },
  {
+  "id": "e791",
+  "chapterId": "colorado-springs",
+  "title": "Colorado Springs: Coffee and catch-up",
+  "date": "2026-05-19",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
   "id": "e158",
   "chapterId": "buffalo",
   "title": "Buffalo: Spring churn social",
@@ -1227,6 +1443,33 @@
     "url": null
    }
   ]
+ },
+ {
+  "id": "e792",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Board check-in call",
+  "date": "2026-05-29",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e794",
+  "chapterId": "greater-rochester",
+  "title": "Greater Rochester: Coffee and catch-up",
+  "date": "2026-06-03",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e793",
+  "chapterId": "madison",
+  "title": "Madison: Volunteer planning huddle",
+  "date": "2026-06-09",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
  },
  {
   "id": "e247",
@@ -1342,6 +1585,15 @@
   ]
  },
  {
+  "id": "e795",
+  "chapterId": "newark",
+  "title": "Newark: Scoop social",
+  "date": "2026-07-15",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
   "id": "e206",
   "chapterId": "newark",
   "title": "Newark: Sundae science night",
@@ -1388,6 +1640,15 @@
     "url": null
    }
   ]
+ },
+ {
+  "id": "e797",
+  "chapterId": "colorado-springs",
+  "title": "Colorado Springs: Board check-in call",
+  "date": "2026-08-02",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
  },
  {
   "id": "e162",
@@ -1462,6 +1723,15 @@
   ]
  },
  {
+  "id": "e796",
+  "chapterId": "greater-rochester",
+  "title": "Greater Rochester: Board check-in call",
+  "date": "2026-08-10",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
   "id": "e177",
   "chapterId": "duluth",
   "title": "Duluth: Small business clinic",
@@ -1527,6 +1797,24 @@
   ]
  },
  {
+  "id": "e798",
+  "chapterId": "wichita",
+  "title": "Wichita: Board check-in call",
+  "date": "2026-08-14",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e799",
+  "chapterId": "greater-rochester",
+  "title": "Greater Rochester: Board check-in call",
+  "date": "2026-08-14",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
   "id": "e250",
   "chapterId": "wichita",
   "title": "Wichita: Sundae science night",
@@ -1561,6 +1849,15 @@
   ]
  },
  {
+  "id": "e800",
+  "chapterId": "north-dakota",
+  "title": "North Dakota: Board check-in call",
+  "date": "2026-08-19",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
   "id": "e189",
   "chapterId": "greater-rochester",
   "title": "Greater Rochester: Holiday pint swap",
@@ -1576,6 +1873,15 @@
     "url": null
    }
   ]
+ },
+ {
+  "id": "e801",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Scoop social",
+  "date": "2026-08-21",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
  },
  {
   "id": "e221",
@@ -1660,6 +1966,15 @@
   ]
  },
  {
+  "id": "e804",
+  "chapterId": "newark",
+  "title": "Newark: Coffee and catch-up",
+  "date": "2026-08-24",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
   "id": "e176",
   "chapterId": "duluth",
   "title": "Duluth: Kickoff mixer",
@@ -1675,6 +1990,24 @@
     "url": null
    }
   ]
+ },
+ {
+  "id": "e805",
+  "chapterId": "colorado-springs",
+  "title": "Colorado Springs: Board check-in call",
+  "date": "2026-08-28",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e802",
+  "chapterId": "northern-vermont",
+  "title": "Northern Vermont: Volunteer planning huddle",
+  "date": "2026-08-29",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
  },
  {
   "id": "e222",
@@ -1699,6 +2032,15 @@
     "url": null
    }
   ]
+ },
+ {
+  "id": "e808",
+  "chapterId": "duluth",
+  "title": "Duluth: Member welcome social",
+  "date": "2026-09-03",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
  },
  {
   "id": "e209",
@@ -1763,6 +2105,15 @@
   ]
  },
  {
+  "id": "e807",
+  "chapterId": "north-dakota",
+  "title": "North Dakota: Volunteer planning huddle",
+  "date": "2026-09-05",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
   "id": "e235",
   "chapterId": "virginia-commonwealth",
   "title": "Virginia Commonwealth: Frozen custard 101",
@@ -1816,6 +2167,42 @@
     "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
    }
   ]
+ },
+ {
+  "id": "e803",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Scoop social",
+  "date": "2026-09-07",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e806",
+  "chapterId": "duluth",
+  "title": "Duluth: Member welcome social",
+  "date": "2026-09-07",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e810",
+  "chapterId": "wichita",
+  "title": "Wichita: Coffee and catch-up",
+  "date": "2026-09-07",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e809",
+  "chapterId": "virginia-commonwealth",
+  "title": "Virginia Commonwealth: Scoop social",
+  "date": "2026-09-13",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
  },
  {
   "id": "e190",
@@ -1895,6 +2282,15 @@
     "url": null
    }
   ]
+ },
+ {
+  "id": "e811",
+  "chapterId": "greater-rochester",
+  "title": "Greater Rochester: Scoop social",
+  "date": "2026-09-19",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
  },
  {
   "id": "e191",
@@ -2010,6 +2406,15 @@
   ]
  },
  {
+  "id": "e815",
+  "chapterId": "greater-rochester",
+  "title": "Greater Rochester: Coffee and catch-up",
+  "date": "2026-09-22",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
   "id": "e165",
   "chapterId": "buffalo",
   "title": "Buffalo: Food safety refresher",
@@ -2106,6 +2511,33 @@
   ]
  },
  {
+  "id": "e812",
+  "chapterId": "newark",
+  "title": "Newark: Scoop social",
+  "date": "2026-09-26",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e813",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Scoop social",
+  "date": "2026-09-26",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e814",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Scoop social",
+  "date": "2026-09-27",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
   "id": "e183",
   "chapterId": "duluth",
   "title": "Duluth: Spring churn social",
@@ -2186,6 +2618,15 @@
     "url": "https://chapterintel.vercel.app/chapters/wichita"
    }
   ]
+ },
+ {
+  "id": "e816",
+  "chapterId": "northern-vermont",
+  "title": "Northern Vermont: Board check-in call",
+  "date": "2026-10-08",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
  },
  {
   "id": "e237",
@@ -2274,6 +2715,15 @@
   ]
  },
  {
+  "id": "e818",
+  "chapterId": "wichita",
+  "title": "Wichita: Member welcome social",
+  "date": "2026-10-13",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
   "id": "e166",
   "chapterId": "buffalo",
   "title": "Buffalo: Summer cone crawl",
@@ -2320,6 +2770,15 @@
     "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
    }
   ]
+ },
+ {
+  "id": "e817",
+  "chapterId": "virginia-commonwealth",
+  "title": "Virginia Commonwealth: Board check-in call",
+  "date": "2026-10-17",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
  },
  {
   "id": "e182",
@@ -2406,6 +2865,24 @@
     "url": "https://chapterintel.vercel.app/chapters/newark"
    }
   ]
+ },
+ {
+  "id": "e819",
+  "chapterId": "northern-vermont",
+  "title": "Northern Vermont: Scoop social",
+  "date": "2026-10-24",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
+ },
+ {
+  "id": "e820",
+  "chapterId": "virginia-commonwealth",
+  "title": "Virginia Commonwealth: Board check-in call",
+  "date": "2026-10-24",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": []
  },
  {
   "id": "e226",

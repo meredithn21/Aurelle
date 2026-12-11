@@ -9,6 +9,7 @@ const ROOT = path.resolve(import.meta.dirname, "..");
 const OUT = path.join(ROOT, "data");
 const TEST_SITE = "https://chapterintel.vercel.app";
 const TODAY = "2026-12-07";
+const RESPONSE_RATE = 0.5;
 
 // ---------- seeded random ----------
 function mulberry32(a) {
@@ -578,20 +579,44 @@ for (const it of briefings.find((b) => b.live).items) {
     contacts.push({ id: nid("k"), date: TODAY, chapterId: it.chapterId, channel: "Aurelle email", staff: pick(STAFF), note: `Check-in sent: ${(LABELS[it.type] || it.type).toLowerCase()}.`, itemId: it.id });
   }
 }
+// Recent contacts staff logged themselves, outside Aurelle, for a third of the chapters.
+for (const [chapterId, date, channel, staff, note] of [
+  ["buffalo", "2026-12-03", "Phone", "Jordan", "Called Dana about the treasurer search. They hope to fill it at the January social."],
+  ["virginia-commonwealth", "2026-12-02", "In person or video", "Sam", "Video call with Rowan about updating the leadership page."],
+  ["madison", "2026-12-04", "Email sent outside Aurelle", "Priya", "Emailed the chapter from my own inbox to ask for current leader names."],
+]) contacts.push({ id: nid("k"), date, chapterId, channel, staff, note });
 contacts.sort((a, b) => b.date.localeCompare(a.date));
 
 // ---------- impact ----------
 // This week's sends are counted live in the app (it reads them from the demo state), so they are left out here.
 const liveIds = new Set(briefings.find((b) => b.live).items.map((i) => i.id));
 const checkins = contacts.filter((c) => c.channel === "Aurelle email" && !liveIds.has(c.itemId));
+// Chapters often answer a check-in with something new on the calendar. Earlier in the year, about half
+// of sent check-ins are followed by a small chapter event within 30 days. These stay out of the replay
+// window (quiet chapters before Sep 8, the rest before Nov 1), so the real Nov 9 to Dec 7 flags still hold.
+{
+  const QUIET = new Set(["colorado-springs", "north-dakota", "madison"]);
+  const RESP = ["Coffee and catch-up", "Volunteer planning huddle", "Member welcome social", "Board check-in call", "Scoop social"];
+  for (const ci of [...checkins].sort((a, b) => a.date.localeCompare(b.date))) {
+    const ch = CHAPTERS.find((c) => c.id === ci.chapterId);
+    if (!chance(RESPONSE_RATE)) continue;
+    let date = addDays(ci.date, 4 + Math.floor(rng() * 20));
+    if (onBreak(ch.style, date)) date = addDays(SUMMER_BREAK[1], 1 + Math.floor(rng() * 10));
+    const limit = QUIET.has(ch.id) ? "2026-09-07" : "2026-10-31";
+    if (date > limit || diffDays(date, ci.date) > 30 || ACT[ch.id].includes(date)) continue;
+    events.push({ id: nid("e"), chapterId: ch.id, title: `${ch.name}: ${pick(RESP)}`, date, status: "scheduled", lowPromotion: false, mentions: [] });
+    ACT[ch.id].push(date);
+    ACT[ch.id].sort();
+  }
+  events.sort((a, b) => (a.date || "9999").localeCompare(b.date || "9999"));
+}
+// Re-engaged: new chapter activity within 30 days after a check-in. One new activity counts once, even if several check-ins came before it.
 const reengaged = [];
 for (const ci of [...checkins].sort((a, b) => a.date.localeCompare(b.date))) {
-  const last = lastActivityBefore(ci.chapterId, ci.date);
-  if (!last || diffDays(ci.date, last) <= 21) continue;
   const next = ACT[ci.chapterId].find((x) => x > ci.date && diffDays(x, ci.date) <= 30 && x <= TODAY);
   if (!next) continue;
-  if (reengaged.some((r) => r.chapterId === ci.chapterId && Math.abs(diffDays(r.activityDate, next)) <= 30)) continue;
-  reengaged.push({ chapterId: ci.chapterId, checkinDate: ci.date, activityDate: next, quietSince: last });
+  if (reengaged.some((r) => r.chapterId === ci.chapterId && r.activityDate === next)) continue;
+  reengaged.push({ chapterId: ci.chapterId, checkinDate: ci.date, activityDate: next });
 }
 const monthly = Array.from({ length: 12 }, (_, i) => ({
   month: i + 1,

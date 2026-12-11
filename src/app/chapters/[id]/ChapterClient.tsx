@@ -6,6 +6,7 @@ import { briefings, chapterById, events, fmtDate, label, latestFlags, TODAY, typ
 import { useStore } from "@/lib/store";
 import { LogContactDialog, SourceViewer } from "@/components/dialogs";
 import { Card, Empty, Field, PRIVACY_HELP, Tabs, Tag, btn, inputCls } from "@/components/ui";
+import { ItemRow } from "@/components/ItemRow";
 
 type Tab = "history" | "leaders" | "events" | "notes";
 const TABS: { id: Tab; label: string }[] = [
@@ -16,7 +17,7 @@ const TABS: { id: Tab; label: string }[] = [
 ];
 const OUTCOME_WORDS: Record<string, string> = {
   sent: "Check-in sent",
-  contact_logged: "Staff reached out",
+  contact_logged: "Logged by staff",
   dismissed: "Dismissed",
   snoozed: "Snoozed",
   open: "Still open",
@@ -40,80 +41,115 @@ export default function ChapterClient({ id }: { id: string }) {
         <h1 className="mt-2 text-5xl font-semibold">{chapter.name}</h1>
         <p className="text-lg text-muted">{chapter.email}</p>
       </div>
-      <Tabs tabs={TABS} active={tab} onChange={setTab} label="Chapter sections" />
-      <div role="tabpanel" id={`panel-${tab}`} aria-labelledby={`tab-${tab}`}>
-        {tab === "history" && <History id={id} />}
-        {tab === "leaders" && <Leaders id={id} />}
-        {tab === "events" && <Events id={id} />}
-        {tab === "notes" && <Notes id={id} />}
+      <div className="grid items-start gap-6 lg:grid-cols-[minmax(320px,1fr)_2fr]">
+        <OpenItems id={id} />
+        <div>
+          <Tabs tabs={TABS} active={tab} onChange={setTab} label="Chapter sections" />
+          <div role="tabpanel" id={`panel-${tab}`} aria-labelledby={`tab-${tab}`}>
+            {tab === "history" && <History id={id} />}
+            {tab === "leaders" && <Leaders id={id} />}
+            {tab === "events" && <Events id={id} />}
+            {tab === "notes" && <Notes id={id} />}
+          </div>
+        </div>
       </div>
     </div>
   );
 }
 
+function OpenItems({ id }: { id: string }) {
+  const { openItems, snoozedItems } = useStore();
+  const open = openItems.filter((f) => f.chapterId === id);
+  const snoozed = snoozedItems.filter((f) => f.chapterId === id);
+  return (
+    <Card title="Open items" className="lg:sticky lg:top-6">
+      {open.length === 0 ? (
+        <Empty>No open items. All caught up here!</Empty>
+      ) : (
+        <ul className="divide-y divide-line">
+          {open.map((f) => (
+            <ItemRow key={f.id} f={f} showChapter={false} />
+          ))}
+        </ul>
+      )}
+      {snoozed.length > 0 && (
+        <details className="mt-4 rounded-xl bg-paper px-4 py-3">
+          <summary className="cursor-pointer font-semibold text-plum">Snoozed ({snoozed.length})</summary>
+          <ul className="divide-y divide-line">
+            {snoozed.map((f) => (
+              <ItemRow key={f.id} f={f} showChapter={false} />
+            ))}
+          </ul>
+        </details>
+      )}
+    </Card>
+  );
+}
+
 function History({ id }: { id: string }) {
-  const { state, contacts, item } = useStore();
+  const { contacts, item } = useStore();
   const [logOpen, setLogOpen] = useState(false);
-  type Entry = { key: string; date: string; title: string; detail: string; tone: "teal" | "plain" | "orchid" };
+  type Entry = { key: string; date: string; title: string; tag: string; tone: "teal" | "plain" | "orchid"; detail?: string };
+  const mine = contacts.filter((c) => c.chapterId === id);
+  const byItem = new Map(mine.filter((c) => c.itemId).map((c) => [c.itemId!, c]));
   const entries: Entry[] = [];
+  const contactDetail = (c?: (typeof mine)[number]) => (c ? `${c.channel} · ${c.staff}: ${c.note}` : undefined);
+
   for (const b of briefings) {
     for (const it of b.items) {
       if (it.chapterId !== id) continue;
+      const c = byItem.get(it.id);
       if (b.live) {
         const s = item(it.id);
-        const status = s.status === "open" ? "Open in this week's briefing" : s.status === "sent" ? "Check-in sent" : s.status === "snoozed" ? `Snoozed until ${fmtDate(s.snoozeUntil)}` : "Dismissed";
-        entries.push({ key: it.id, date: b.date, title: label(it.type), detail: status, tone: s.status === "sent" ? "teal" : "plain" });
+        const tag = s.status === "open" ? "Open in this week's briefing" : s.status === "sent" ? "Check-in sent" : s.status === "snoozed" ? `Snoozed until ${fmtDate(s.snoozeUntil)}` : "Dismissed";
+        entries.push({ key: it.id, date: s.date ?? b.date, title: label(it.type), tag, tone: s.status === "sent" ? "teal" : s.status === "open" ? "orchid" : "plain", detail: contactDetail(c) });
       } else {
-        entries.push({ key: it.id, date: it.outcomeDate ?? b.date, title: label(it.type), detail: OUTCOME_WORDS[it.outcome ?? "open"], tone: it.outcome === "sent" ? "teal" : "plain" });
+        const o = it.outcome ?? "open";
+        entries.push({
+          key: it.id,
+          date: it.outcomeDate ?? b.date,
+          title: label(it.type),
+          tag: o === "contact_logged" ? "Logged by staff" : OUTCOME_WORDS[o],
+          tone: o === "sent" || o === "contact_logged" ? "teal" : "plain",
+          detail: contactDetail(c),
+        });
       }
     }
   }
-  entries.sort((a, b) => b.date.localeCompare(a.date));
-  const log = contacts.filter((c) => c.chapterId === id);
-  void state;
+  // Contacts staff logged on their own, outside a briefing item.
+  for (const c of mine.filter((c) => !c.itemId)) {
+    entries.push({ key: c.id, date: c.date, title: "Contact logged", tag: "Logged by staff", tone: "teal", detail: contactDetail(c) });
+  }
+  entries.sort((a, b) => b.date.localeCompare(a.date) || a.key.localeCompare(b.key));
 
   return (
-    <div className="grid gap-6 lg:grid-cols-2">
-      <Card title="Aurelle timeline">
-        {entries.length === 0 ? (
-          <Empty>No Aurelle activity for this chapter yet.</Empty>
-        ) : (
-          <ol className="max-h-[640px] space-y-3 overflow-y-auto pr-2">
-            {entries.map((e) => (
-              <li key={e.key} className="border-l-4 border-yellow pl-4">
-                <p className="text-muted">{fmtDate(e.date, { year: true })}</p>
-                <p className="font-semibold">{e.title}</p>
-                <Tag tone={e.tone}>{e.detail}</Tag>
-              </li>
-            ))}
-          </ol>
-        )}
-      </Card>
-      <Card
-        title="Contact log"
-        action={
-          <button type="button" className={btn.primary} onClick={() => setLogOpen(true)}>
-            Log a contact
-          </button>
-        }
-      >
-        {log.length === 0 ? (
-          <Empty>No contacts logged yet. A quick hello counts!</Empty>
-        ) : (
-          <ul className="max-h-[640px] divide-y divide-line overflow-y-auto pr-2">
-            {log.map((c) => (
-              <li key={c.id} className="py-3">
-                <p className="text-muted">
-                  {fmtDate(c.date, { year: true })} · {c.channel} · {c.staff}
-                </p>
-                <p>{c.note}</p>
-              </li>
-            ))}
-          </ul>
-        )}
-      </Card>
+    <Card
+      title="History"
+      action={
+        <button type="button" className={btn.primary} onClick={() => setLogOpen(true)}>
+          Log a contact
+        </button>
+      }
+    >
+      <p className="-mt-2 mb-4 text-muted">Aurelle flags, check-ins and contacts staff logged themselves, newest first.</p>
+      {entries.length === 0 ? (
+        <Empty>Nothing here yet. A quick hello counts!</Empty>
+      ) : (
+        <ol className="max-h-[720px] space-y-4 overflow-y-auto pr-2">
+          {entries.map((e) => (
+            <li key={e.key} className="border-l-4 border-yellow pl-4">
+              <p className="text-muted">{fmtDate(e.date, { year: true })}</p>
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="font-semibold">{e.title}</span>
+                <Tag tone={e.tone}>{e.tag}</Tag>
+              </div>
+              {e.detail && <p className="mt-1 text-ink">{e.detail}</p>}
+            </li>
+          ))}
+        </ol>
+      )}
       <LogContactDialog open={logOpen} onClose={() => setLogOpen(false)} chapterId={id} />
-    </div>
+    </Card>
   );
 }
 
@@ -168,7 +204,7 @@ function Events({ id }: { id: string }) {
   const flaggedLow = new Set(latestFlags.filter((f) => f.type === "EVENT_LOW_PROMOTION").map((f) => f.eventTitle));
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr]">
+    <div className="grid gap-6 2xl:grid-cols-[1.4fr_1fr]">
       <Card title="Upcoming events">
         {upcoming.length === 0 ? (
           <Empty>No upcoming events are listed right now. A good excuse to ask what&apos;s next!</Empty>
@@ -281,7 +317,7 @@ function Notes({ id }: { id: string }) {
   const [draft, setDraft] = useState("");
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr]">
+    <div className="grid gap-6 2xl:grid-cols-[1.4fr_1fr]">
       <Card title="Staff notes">
         {notes.length === 0 ? (
           <Empty>No notes yet. Jot down anything future-you will thank you for.</Empty>

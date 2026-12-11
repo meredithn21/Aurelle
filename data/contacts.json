@@ -216,6 +216,22 @@
   "itemId": "2026-12-07-newark-1"
  },
  {
+  "id": "k767",
+  "date": "2026-12-04",
+  "chapterId": "madison",
+  "channel": "Email sent outside Aurelle",
+  "staff": "Priya",
+  "note": "Emailed the chapter from my own inbox to ask for current leader names."
+ },
+ {
+  "id": "k765",
+  "date": "2026-12-03",
+  "chapterId": "buffalo",
+  "channel": "Phone",
+  "staff": "Jordan",
+  "note": "Called Dana about the treasurer search. They hope to fill it at the January social."
+ },
+ {
   "id": "k733",
   "date": "2026-12-02",
   "chapterId": "wichita",
@@ -241,6 +257,14 @@
   "staff": "Jordan",
   "note": "Left a friendly voicemail.",
   "itemId": "2026-11-30-colorado-springs-3"
+ },
+ {
+  "id": "k766",
+  "date": "2026-12-02",
+  "chapterId": "virginia-commonwealth",
+  "channel": "In person or video",
+  "staff": "Sam",
+  "note": "Video call with Rowan about updating the leadership page."
  },
  {
   "id": "k735",
