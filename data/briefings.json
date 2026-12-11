@@ -2828,7 +2828,7 @@
     "chapterId": "newark",
     "type": "ONLINE_PRESENCE",
     "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
-    "outcome": "open",
+    "outcome": "sent",
     "outcomeDate": "2026-11-10",
     "inaccurate": false
    },
@@ -2891,7 +2891,7 @@
     "chapterId": "virginia-commonwealth",
     "type": "ONLINE_PRESENCE",
     "summary": "The chapter page does not show a working way to reach the chapter online: A listed link does not load.",
-    "outcome": "open",
+    "outcome": "sent",
     "outcomeDate": "2026-11-11",
     "inaccurate": false
    },
@@ -3168,8 +3168,8 @@
     "chapterId": "wichita",
     "type": "EVENT_CANCELLED_POSTPONED",
     "summary": "The event \"Wichita: Packaging with purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
-    "outcome": "open",
-    "outcomeDate": "2026-11-18",
+    "outcome": "sent",
+    "outcomeDate": "2026-11-17",
     "inaccurate": false
    },
    {
@@ -3366,8 +3366,8 @@
     "chapterId": "newark",
     "type": "ONLINE_PRESENCE",
     "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
-    "outcome": "open",
-    "outcomeDate": "2026-11-16",
+    "outcome": "contact_logged",
+    "outcomeDate": "2026-11-19",
     "inaccurate": false
    }
   ]
@@ -3589,7 +3589,7 @@
     "chapterId": "duluth",
     "type": "LEADERSHIP",
     "summary": "The leadership listing needs a look: Open roles listed: Early Careers Coordinator, Education Co-chair, Outreach Coordinator.",
-    "outcome": "open",
+    "outcome": "sent",
     "outcomeDate": "2026-11-25",
     "inaccurate": false
    },
@@ -3607,8 +3607,8 @@
     "chapterId": "northern-vermont",
     "type": "LEADERSHIP",
     "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
-    "outcome": "open",
-    "outcomeDate": "2026-11-24",
+    "outcome": "contact_logged",
+    "outcomeDate": "2026-11-26",
     "inaccurate": false
    },
    {
@@ -3668,8 +3668,8 @@
     "chapterId": "wichita",
     "type": "ACHIEVEMENT",
     "summary": "A recent chapter message mentions an award or milestone.",
-    "outcome": "open",
-    "outcomeDate": "2026-11-30",
+    "outcome": "snoozed",
+    "outcomeDate": "2026-12-07",
     "inaccurate": false
    },
    {
@@ -3749,8 +3749,8 @@
     "chapterId": "duluth",
     "type": "LEADERSHIP",
     "summary": "The leadership listing needs a look: Open roles listed: Early Careers Coordinator, Education Co-chair, Outreach Coordinator.",
-    "outcome": "open",
-    "outcomeDate": "2026-11-30",
+    "outcome": "sent",
+    "outcomeDate": "2026-12-01",
     "inaccurate": false
    },
    {

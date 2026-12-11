@@ -516,6 +516,28 @@ for (const week of mondays) {
   briefings.push({ date: week, source: isReplay ? "replay" : "simulated", live: false, items });
 }
 
+// ---------- close out items still open in past weeks ----------
+// Before the Dec 7 week, nothing stays open: 90% are completed (check-in sent or contact logged)
+// and the other 10% are snoozed or dismissed, with more snoozed than dismissed.
+{
+  const stillOpen = briefings.filter((b) => !b.live).flatMap((b) => b.items.map((it) => ({ b, it }))).filter(({ it }) => it.outcome === "open");
+  const n = stillOpen.length;
+  const rest = n ? Math.max(1, Math.round(n * 0.1)) : 0;
+  const dismissedN = Math.floor((rest - 1) / 2); // always fewer dismissed than snoozed
+  const snoozedN = rest - dismissedN;
+  const complete = n - rest;
+  // The most recent ones are the likeliest to be waiting, so they take the snoozed and dismissed slots.
+  stillOpen.sort((x, y) => x.b.date.localeCompare(y.b.date) || x.it.id.localeCompare(y.it.id));
+  stillOpen.forEach(({ b, it }, i) => {
+    if (i < complete) it.outcome = i % 3 === 2 ? "contact_logged" : "sent";
+    else if (i < complete + snoozedN) it.outcome = "snoozed";
+    else it.outcome = "dismissed";
+    it.outcomeDate = addDays(b.date, it.outcome === "snoozed" ? 7 : 1 + (i % 3));
+    it.inaccurate = false;
+  });
+  console.log({ closedOut: n, complete, snoozed: snoozedN, dismissed: dismissedN });
+}
+
 // ---------- contact log ----------
 const contacts = [];
 for (const b of briefings) {
