@@ -49,10 +49,7 @@ function ChapterPage({ id }: { id: string }) {
         </Link>
         <div className="mt-2 flex flex-wrap items-center justify-between gap-4">
           <h1 className="text-5xl font-semibold">{chapter.name}</h1>
-          <div className="text-right text-lg">
-            <p className="text-muted">{website}</p>
-            <p className="text-muted">{chapter.email}</p>
-          </div>
+          <ContactCard website={website} email={chapter.email} social={SOCIAL[id] ?? []} />
         </div>
       </div>
       <Tabs tabs={TABS} active={tab} onChange={setPicked} label="Chapter sections" />
@@ -466,5 +463,85 @@ function FoldCard({ title, children }: { title: string; children: React.ReactNod
       </summary>
       <div className="px-6 pb-6">{children}</div>
     </details>
+  );
+}
+
+// Demo social accounts. Chapters whose page shows no working social link get none,
+// and Virginia Commonwealth's LinkedIn link does not load, so it is left off.
+type Social = "linkedin" | "instagram" | "facebook";
+const SOCIAL: Record<string, Social[]> = {
+  buffalo: ["linkedin", "instagram", "facebook"],
+  wichita: ["linkedin", "instagram"],
+  "greater-rochester": ["linkedin", "instagram"],
+  duluth: ["linkedin"],
+  "virginia-commonwealth": ["facebook"],
+};
+const SOCIAL_NAME: Record<Social, string> = { linkedin: "LinkedIn", instagram: "Instagram", facebook: "Facebook" };
+
+function ContactCard({ website, email, social }: { website: string; email: string; social: Social[] }) {
+  return (
+    <div className="rounded-2xl border-2 border-coral bg-white px-5 py-3 text-lg">
+      <p className="flex items-center gap-2 text-muted">
+        <GlobeIcon /> {website}
+      </p>
+      <p className="flex items-center gap-2 text-muted">
+        <MailIcon /> {email}
+      </p>
+      {social.length > 0 && (
+        <div className="mt-2 flex gap-3 text-coral-dark">
+          {social.map((k) => (
+            <SocialIcon key={k} kind={k} />
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
+const iconProps = { width: 20, height: 20, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 2, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
+
+function GlobeIcon() {
+  return (
+    <svg {...iconProps} className="shrink-0 text-coral-dark" aria-hidden>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
+    </svg>
+  );
+}
+
+function MailIcon() {
+  return (
+    <svg {...iconProps} className="shrink-0 text-coral-dark" aria-hidden>
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <path d="m3 7 9 6 9-6" />
+    </svg>
+  );
+}
+
+function SocialIcon({ kind }: { kind: Social }) {
+  const label = SOCIAL_NAME[kind];
+  return (
+    <svg width="26" height="26" viewBox="0 0 24 24" role="img" aria-label={label}>
+      <title>{label}</title>
+      {kind === "linkedin" && (
+        <>
+          <rect x="2" y="2" width="20" height="20" rx="4" fill="currentColor" />
+          <path d="M7 10v7M7 7v.01M11 17v-7m0 3a3 3 0 0 1 6 0v4" stroke="#fff" strokeWidth="2" strokeLinecap="round" fill="none" />
+        </>
+      )}
+      {kind === "instagram" && (
+        <>
+          <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" strokeWidth="2" />
+          <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" strokeWidth="2" />
+          <circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" />
+        </>
+      )}
+      {kind === "facebook" && (
+        <>
+          <rect x="2" y="2" width="20" height="20" rx="4" fill="currentColor" />
+          <path d="M15.5 8H14a1.5 1.5 0 0 0-1.5 1.5V22M10 13h5" stroke="#fff" strokeWidth="2" strokeLinecap="round" fill="none" />
+        </>
+      )}
+    </svg>
   );
 }
