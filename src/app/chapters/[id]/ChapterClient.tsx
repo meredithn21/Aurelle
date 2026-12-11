@@ -1,0 +1,360 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useState } from "react";
+import { briefings, chapterById, events, fmtDate, label, latestFlags, TODAY, type Evidence, type Mention } from "@/lib/data";
+import { useStore } from "@/lib/store";
+import { LogContactDialog, SourceViewer } from "@/components/dialogs";
+import { Card, Empty, Field, PRIVACY_HELP, Tabs, Tag, btn, inputCls } from "@/components/ui";
+
+type Tab = "history" | "leaders" | "events" | "notes";
+const TABS: { id: Tab; label: string }[] = [
+  { id: "history", label: "History" },
+  { id: "leaders", label: "Leaders" },
+  { id: "events", label: "Events" },
+  { id: "notes", label: "Notes" },
+];
+const OUTCOME_WORDS: Record<string, string> = {
+  sent: "Check-in sent",
+  contact_logged: "Staff reached out",
+  dismissed: "Dismissed",
+  snoozed: "Snoozed",
+  open: "Still open",
+};
+
+export default function ChapterClient({ id }: { id: string }) {
+  const chapter = chapterById[id];
+  const [tab, setTab] = useState<Tab>("history");
+  useEffect(() => {
+    const t = new URLSearchParams(window.location.search).get("tab") as Tab | null;
+    if (t && TABS.some((x) => x.id === t)) setTab(t);
+  }, []);
+  if (!chapter) return <Empty>We couldn&apos;t find that chapter.</Empty>;
+
+  return (
+    <div className="space-y-6">
+      <div>
+        <Link href="/chapters" className="text-plum underline-offset-4 hover:underline">
+          ← All chapters
+        </Link>
+        <h1 className="mt-2 text-5xl font-semibold">{chapter.name}</h1>
+        <p className="text-lg text-muted">{chapter.email}</p>
+      </div>
+      <Tabs tabs={TABS} active={tab} onChange={setTab} label="Chapter sections" />
+      <div role="tabpanel" id={`panel-${tab}`} aria-labelledby={`tab-${tab}`}>
+        {tab === "history" && <History id={id} />}
+        {tab === "leaders" && <Leaders id={id} />}
+        {tab === "events" && <Events id={id} />}
+        {tab === "notes" && <Notes id={id} />}
+      </div>
+    </div>
+  );
+}
+
+function History({ id }: { id: string }) {
+  const { state, contacts, item } = useStore();
+  const [logOpen, setLogOpen] = useState(false);
+  type Entry = { key: string; date: string; title: string; detail: string; tone: "teal" | "plain" | "orchid" };
+  const entries: Entry[] = [];
+  for (const b of briefings) {
+    for (const it of b.items) {
+      if (it.chapterId !== id) continue;
+      if (b.live) {
+        const s = item(it.id);
+        const status = s.status === "open" ? "Open in this week's briefing" : s.status === "sent" ? "Check-in sent (demo)" : s.status === "snoozed" ? `Snoozed until ${fmtDate(s.snoozeUntil)}` : "Dismissed";
+        entries.push({ key: it.id, date: b.date, title: label(it.type), detail: status, tone: s.status === "sent" ? "teal" : "plain" });
+      } else {
+        entries.push({ key: it.id, date: it.outcomeDate ?? b.date, title: label(it.type), detail: OUTCOME_WORDS[it.outcome ?? "open"], tone: it.outcome === "sent" ? "teal" : "plain" });
+      }
+    }
+  }
+  entries.sort((a, b) => b.date.localeCompare(a.date));
+  const log = contacts.filter((c) => c.chapterId === id);
+  void state;
+
+  return (
+    <div className="grid gap-6 lg:grid-cols-2">
+      <Card title="Aurelle timeline">
+        {entries.length === 0 ? (
+          <Empty>No Aurelle activity for this chapter yet.</Empty>
+        ) : (
+          <ol className="max-h-[640px] space-y-3 overflow-y-auto pr-2">
+            {entries.map((e) => (
+              <li key={e.key} className="border-l-4 border-yellow pl-4">
+                <p className="text-muted">{fmtDate(e.date, { year: true })}</p>
+                <p className="font-semibold">{e.title}</p>
+                <Tag tone={e.tone}>{e.detail}</Tag>
+              </li>
+            ))}
+          </ol>
+        )}
+      </Card>
+      <Card
+        title="Contact log"
+        action={
+          <button type="button" className={btn.primary} onClick={() => setLogOpen(true)}>
+            Log a contact
+          </button>
+        }
+      >
+        {log.length === 0 ? (
+          <Empty>No contacts logged yet. A quick hello counts!</Empty>
+        ) : (
+          <ul className="max-h-[640px] divide-y divide-line overflow-y-auto pr-2">
+            {log.map((c) => (
+              <li key={c.id} className="py-3">
+                <p className="text-muted">
+                  {fmtDate(c.date, { year: true })} · {c.channel} · {c.staff}
+                </p>
+                <p>{c.note}</p>
+              </li>
+            ))}
+          </ul>
+        )}
+      </Card>
+      <LogContactDialog open={logOpen} onClose={() => setLogOpen(false)} chapterId={id} />
+    </div>
+  );
+}
+
+function Leaders({ id }: { id: string }) {
+  const leaders = chapterById[id].leaders;
+  const words = (l: (typeof leaders)[number]) => {
+    if (l.status === "vacant") return { text: "Open role", tone: "orchid" as const };
+    if (l.status === "unlisted") return { text: l.name ? "Named elsewhere on the page, no term listed" : "Not listed on the page", tone: "plain" as const };
+    if (l.status === "ended") return { text: `Term ended ${fmtDate(l.termEnd, { year: true })}`, tone: "coral" as const };
+    return { text: "Current term", tone: "teal" as const };
+  };
+  return (
+    <Card title="Leaders and terms">
+      <table className="w-full text-left">
+        <thead className="border-b-2 border-line">
+          <tr>
+            <th className="px-4 py-3">Role</th>
+            <th className="px-4 py-3">Name</th>
+            <th className="px-4 py-3">Term</th>
+            <th className="px-4 py-3">Status</th>
+          </tr>
+        </thead>
+        <tbody className="divide-y divide-line">
+          {leaders.map((l, i) => {
+            const w = words(l);
+            return (
+              <tr key={i}>
+                <td className="px-4 py-3 font-semibold">{l.role}</td>
+                <td className="px-4 py-3">{l.name ?? "Not listed"}</td>
+                <td className="px-4 py-3">{l.termStart ? `${fmtDate(l.termStart, { year: true })} to ${fmtDate(l.termEnd, { year: true })}` : "Not listed"}</td>
+                <td className="px-4 py-3">
+                  <Tag tone={w.tone}>{w.text}</Tag>
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+      <p className="mt-4 text-muted">From the public chapter page. Missing details are usually a page that needs updating, nothing more.</p>
+    </Card>
+  );
+}
+
+const SOURCE_TYPES = ["Chapter page", "Chapter message", "Newsletter", "Staff-submitted"];
+
+function Events({ id }: { id: string }) {
+  const { state, addMention } = useStore();
+  const [source, setSource] = useState<Evidence | null>(null);
+  const mine = events.filter((e) => e.chapterId === id);
+  const upcoming = mine.filter((e) => !e.date || e.date >= TODAY).sort((a, b) => (a.date ?? "9999").localeCompare(b.date ?? "9999"));
+  const past = mine.filter((e) => e.date && e.date < TODAY).sort((a, b) => b.date!.localeCompare(a.date!));
+  const flaggedLow = new Set(latestFlags.filter((f) => f.type === "EVENT_LOW_PROMOTION").map((f) => f.eventTitle));
+
+  return (
+    <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr]">
+      <Card title="Upcoming events">
+        {upcoming.length === 0 ? (
+          <Empty>No upcoming events are listed right now. A good excuse to ask what&apos;s next!</Empty>
+        ) : (
+          <ul className="space-y-4">
+            {upcoming.map((e) => {
+              const mentions: Mention[] = [...(state.mentions[e.id] ?? []), ...e.mentions];
+              return (
+                <li key={e.id} className="rounded-xl border border-line">
+                  <details>
+                    <summary className="flex cursor-pointer flex-wrap items-center gap-3 p-4">
+                      <span className="text-lg font-semibold">{e.title.split(": ")[1]}</span>
+                      <span className="text-muted">{e.status === "postponed" ? "Postponed, new date to be announced" : fmtDate(e.date, { year: true, weekday: true })}</span>
+                      {e.status === "cancelled" && <Tag tone="coral">Cancelled</Tag>}
+                      {e.status === "postponed" && <Tag>Postponed</Tag>}
+                      {(flaggedLow.has(e.title) || (e.lowPromotion && mentions.length === 0)) && e.status === "scheduled" && <Tag tone="orchid">Low promotion</Tag>}
+                      <span className="ml-auto text-plum">
+                        {mentions.length} mention{mentions.length === 1 ? "" : "s"}
+                      </span>
+                    </summary>
+                    <div className="border-t border-line p-4">
+                      <h3 className="mb-2 text-xl font-semibold">Event mentions</h3>
+                      {mentions.length === 0 ? (
+                        <Empty>No recent mentions yet. A little promotion could help!</Empty>
+                      ) : (
+                        <ul className="space-y-2">
+                          {mentions.map((m) => (
+                            <li key={m.id} className="flex flex-wrap items-baseline justify-between gap-2">
+                              <span>
+                                <span className="font-semibold">{m.sourceType}</span> · {fmtDate(m.date, { year: true })}: “{m.quote}”
+                              </span>
+                              <button type="button" className="text-plum underline underline-offset-4" onClick={() => setSource({ sourceType: m.sourceType, quote: m.quote, date: m.date, url: m.url })}>
+                                View source
+                              </button>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                      <AddEvidence onSave={(m) => addMention(e.id, m)} />
+                    </div>
+                  </details>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+      </Card>
+      <Card title="Past events">
+        {past.length === 0 ? (
+          <Empty>No past events on record this year.</Empty>
+        ) : (
+          <ul className="max-h-[640px] divide-y divide-line overflow-y-auto pr-2">
+            {past.map((e) => (
+              <li key={e.id} className="flex justify-between gap-3 py-2">
+                <span>{e.title.split(": ")[1]}</span>
+                <span className="whitespace-nowrap text-muted">{fmtDate(e.date, { year: true })}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </Card>
+      <SourceViewer evidence={source} onClose={() => setSource(null)} />
+    </div>
+  );
+}
+
+function AddEvidence({ onSave }: { onSave: (m: Omit<Mention, "id">) => void }) {
+  const [sourceType, setSourceType] = useState("Staff-submitted");
+  const [quote, setQuote] = useState("");
+  const [date, setDate] = useState(TODAY);
+  return (
+    <form
+      className="mt-4 space-y-3 rounded-xl bg-paper p-4"
+      onSubmit={(e) => {
+        e.preventDefault();
+        if (!quote.trim()) return;
+        onSave({ sourceType, quote: quote.trim(), date, url: null });
+        setQuote("");
+      }}
+    >
+      <h4 className="font-semibold text-plum">Add evidence</h4>
+      <div className="grid gap-3 md:grid-cols-2">
+        <Field label="Source type">
+          <select className={inputCls} value={sourceType} onChange={(e) => setSourceType(e.target.value)}>
+            {SOURCE_TYPES.map((s) => (
+              <option key={s}>{s}</option>
+            ))}
+          </select>
+        </Field>
+        <Field label="Date">
+          <input type="date" className={inputCls} value={date} max={TODAY} onChange={(e) => setDate(e.target.value)} />
+        </Field>
+      </div>
+      <Field label="Short quote or summary" help={PRIVACY_HELP}>
+        <input className={inputCls} value={quote} onChange={(e) => setQuote(e.target.value)} placeholder="Mentioned in the December newsletter" />
+      </Field>
+      <button type="submit" className={btn.secondary}>
+        Save evidence
+      </button>
+    </form>
+  );
+}
+
+function Notes({ id }: { id: string }) {
+  const { notesFor, addNote, editNote } = useStore();
+  const notes = notesFor(id);
+  const [author, setAuthor] = useState("");
+  const [text, setText] = useState("");
+  const [editing, setEditing] = useState<string | null>(null);
+  const [draft, setDraft] = useState("");
+
+  return (
+    <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr]">
+      <Card title="Staff notes">
+        {notes.length === 0 ? (
+          <Empty>No notes yet. Jot down anything future-you will thank you for.</Empty>
+        ) : (
+          <ul className="space-y-4">
+            {notes.map((n) => (
+              <li key={n.id} className="rounded-xl border border-line p-4">
+                <p className="text-muted">
+                  {fmtDate(n.date, { year: true })} · {n.author}
+                  {n.edited ? " · edited" : ""}
+                </p>
+                {editing === n.id ? (
+                  <form
+                    className="mt-2 space-y-2"
+                    onSubmit={(e) => {
+                      e.preventDefault();
+                      if (draft.trim()) editNote(n.id, draft.trim());
+                      setEditing(null);
+                    }}
+                  >
+                    <Field label="Edit note" help={PRIVACY_HELP}>
+                      <textarea className={inputCls} rows={3} value={draft} onChange={(e) => setDraft(e.target.value)} />
+                    </Field>
+                    <div className="flex gap-2">
+                      <button type="submit" className={btn.primary}>
+                        Save
+                      </button>
+                      <button type="button" className={btn.secondary} onClick={() => setEditing(null)}>
+                        Cancel
+                      </button>
+                    </div>
+                  </form>
+                ) : (
+                  <>
+                    <p className="mt-1">{n.text}</p>
+                    <button
+                      type="button"
+                      className="mt-2 text-plum underline underline-offset-4"
+                      onClick={() => {
+                        setEditing(n.id);
+                        setDraft(n.text);
+                      }}
+                    >
+                      Edit
+                    </button>
+                  </>
+                )}
+              </li>
+            ))}
+          </ul>
+        )}
+      </Card>
+      <Card title="Add a note">
+        <form
+          className="space-y-3"
+          onSubmit={(e) => {
+            e.preventDefault();
+            if (!text.trim()) return;
+            addNote(id, author.trim() || "Demo staff", text.trim());
+            setText("");
+          }}
+        >
+          <Field label="Your first name or role">
+            <input className={inputCls} value={author} onChange={(e) => setAuthor(e.target.value)} placeholder="Demo staff" />
+          </Field>
+          <Field label="Note" help={PRIVACY_HELP}>
+            <textarea className={inputCls} rows={4} value={text} onChange={(e) => setText(e.target.value)} />
+          </Field>
+          <button type="submit" className={btn.primary}>
+            Save note
+          </button>
+        </form>
+      </Card>
+    </div>
+  );
+}
