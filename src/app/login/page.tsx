@@ -27,8 +27,8 @@ export default function LoginPage() {
           <div className="mb-6 h-3 w-24 rounded-full bg-yellow" aria-hidden />
           <h1 className="text-5xl font-semibold leading-tight md:text-6xl">Know Which Chapters Need a Hello This Week.</h1>
           <p className="mt-6 max-w-xl text-xl text-muted">
-            Every Monday, Aurelle reads public chapter pages and drafts friendly check-ins, so you can spend your time on the conversations instead of the
-            spreadsheet.
+            Every Monday, Aurelle takes a look at your chapters to draft a quick message where it&apos;s needed, so you can invest your time in the meaningful
+            conversations.
           </p>
         </div>
         <form
