@@ -14,18 +14,10 @@ export default function LoginPage() {
 
   return (
     <div className="flex min-h-screen flex-col bg-paper">
-      <header className="border-b border-line bg-white">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-          <Logo className="h-9" />
-          <a href="#signin" className="rounded-lg px-3 py-2 text-[19px] font-semibold text-plum underline-offset-4 hover:underline">
-            Sign in
-          </a>
-        </div>
-      </header>
       <main className="mx-auto grid w-full max-w-6xl flex-1 items-center gap-12 px-6 py-16 md:grid-cols-[1.2fr_1fr]">
         <div>
-          <div className="mb-6 h-3 w-24 rounded-full bg-yellow" aria-hidden />
-          <h1 className="text-5xl font-semibold leading-tight md:text-6xl">Know Which Chapters Need a Hello This Week.</h1>
+          <Logo className="mb-10 h-24 md:h-28" />
+          <h1 className="text-5xl font-semibold leading-tight md:text-6xl">Know which chapters need a “Hello” this week.</h1>
           <p className="mt-6 max-w-xl text-xl text-muted">
             Every Monday, Aurelle takes a look at your chapters to draft a quick message where it&apos;s needed, so you can invest your time in the meaningful
             conversations.
