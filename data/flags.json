@@ -1,0 +1,2633 @@
+[
+ {
+  "id": "2026-11-09-newark-1",
+  "week": "2026-11-09",
+  "chapterId": "newark",
+  "type": "EVENT_LOW_PROMOTION",
+  "label": "Event could use promotion",
+  "summary": "The event \"Newark: The scoop on mentoring\" is coming up and the page shows little or no related communication.",
+  "eventTitle": "Newark: The scoop on mentoring",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Newark: The scoop on mentoring",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-newark-2",
+  "week": "2026-11-09",
+  "chapterId": "newark",
+  "type": "EVENT_LOW_PROMOTION",
+  "label": "Event could use promotion",
+  "summary": "The event \"Newark: Seasonal flavor lab\" is coming up and the page shows little or no related communication.",
+  "eventTitle": "Newark: Seasonal flavor lab",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Newark: Seasonal flavor lab",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-newark-3",
+  "week": "2026-11-09",
+  "chapterId": "newark",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Newark CHAPTER",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-duluth-1",
+  "week": "2026-11-09",
+  "chapterId": "duluth",
+  "type": "EVENT_LOW_PROMOTION",
+  "label": "Event could use promotion",
+  "summary": "The event \"Duluth: A thoughtful year ahead\" is coming up and the page shows little or no related communication.",
+  "eventTitle": "Duluth: A thoughtful year ahead",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Duluth: A thoughtful year ahead",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-duluth-2",
+  "week": "2026-11-09",
+  "chapterId": "duluth",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: Open roles listed: Early Careers Coordinator, Education Co-chair, Outreach Coordinator.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "chair Vacant position",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-duluth-3",
+  "week": "2026-11-09",
+  "chapterId": "duluth",
+  "type": "ASSISTANCE_REQUEST",
+  "label": "Asked for help",
+  "summary": "A recent chapter message asks readers for help.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter message",
+    "quote": "We are looking for a member to serve as Early Careers Coordinator, a role that is currently open.",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-virginia-commonwealth-1",
+  "week": "2026-11-09",
+  "chapterId": "virginia-commonwealth",
+  "type": "EVENT_LOW_PROMOTION",
+  "label": "Event could use promotion",
+  "summary": "The event \"Virginia Commonwealth: Better market days\" is coming up and the page shows little or no related communication.",
+  "eventTitle": "Virginia Commonwealth: Better market days",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Virginia Commonwealth: Better market days",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-virginia-commonwealth-2",
+  "week": "2026-11-09",
+  "chapterId": "virginia-commonwealth",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Published Sep 1, 2026",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-virginia-commonwealth-3",
+  "week": "2026-11-09",
+  "chapterId": "virginia-commonwealth",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: No named leaders on the roster.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Chapter Leadership Chapter President Name not provided Additional leadership position Details not provided Upcoming Ev",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-virginia-commonwealth-4",
+  "week": "2026-11-09",
+  "chapterId": "virginia-commonwealth",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: A listed link does not load.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Virginia Commonwealth CHAPTER",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   },
+   {
+    "sourceType": "Link check",
+    "quote": "The chapter's LinkedIn link did not load.",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-wichita-1",
+  "week": "2026-11-09",
+  "chapterId": "wichita",
+  "type": "EVENT_LOW_PROMOTION",
+  "label": "Event could use promotion",
+  "summary": "The event \"Wichita: Welcoming every guest\" is coming up and the page shows little or no related communication.",
+  "eventTitle": "Wichita: Welcoming every guest",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Wichita: Welcoming every guest",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-wichita-2",
+  "week": "2026-11-09",
+  "chapterId": "wichita",
+  "type": "EVENT_CANCELLED_POSTPONED",
+  "label": "Event cancelled or postponed",
+  "summary": "The event \"Wichita: Packaging with purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
+  "eventTitle": "Wichita: Packaging with purpose — Cancelled",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Wichita: Packaging with purpose — Cancelled",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-wichita-3",
+  "week": "2026-11-09",
+  "chapterId": "wichita",
+  "type": "ACHIEVEMENT",
+  "label": "Something to celebrate",
+  "summary": "A recent chapter message mentions an award or milestone.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter message",
+    "quote": "ICAA has named Wichita a 2026 Chapter of Distinction in recognition of our mentoring program for first-year shop owners.",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-buffalo-1",
+  "week": "2026-11-09",
+  "chapterId": "buffalo",
+  "type": "EVENT_CANCELLED_POSTPONED",
+  "label": "Event cancelled or postponed",
+  "summary": "The event \"Buffalo: Welcoming every guest — Postponed (new date to be announced)\" is labelled cancelled or postponed on the chapter page.",
+  "eventTitle": "Buffalo: Welcoming every guest — Postponed (new date to be announced)",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Buffalo: Welcoming every guest — Postponed (new date to be announced)",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-colorado-springs-1",
+  "week": "2026-11-09",
+  "chapterId": "colorado-springs",
+  "type": "NO_UPCOMING_EVENT",
+  "label": "No upcoming events",
+  "summary": "No upcoming event is listed on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "No upcoming events are currently listed.",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-colorado-springs-2",
+  "week": "2026-11-09",
+  "chapterId": "colorado-springs",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Published Jan 1, 2024",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-colorado-springs-3",
+  "week": "2026-11-09",
+  "chapterId": "colorado-springs",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: No named leaders on the roster.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Chapter Leadership Leadership information is not currently listed. Upcoming Events No upcoming events are currently li",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-colorado-springs-4",
+  "week": "2026-11-09",
+  "chapterId": "colorado-springs",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Colorado Springs CHAPTER",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-madison-1",
+  "week": "2026-11-09",
+  "chapterId": "madison",
+  "type": "NO_UPCOMING_EVENT",
+  "label": "No upcoming events",
+  "summary": "No upcoming event is listed on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "No upcoming events are currently listed.",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-madison-2",
+  "week": "2026-11-09",
+  "chapterId": "madison",
+  "type": "DATE_FORMAT",
+  "label": "Newsletter dates",
+  "summary": "Newsletter dates are fiscal-quarter labels that cannot be read as calendar dates; no date was assumed.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "FY 2023 Q1",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-madison-3",
+  "week": "2026-11-09",
+  "chapterId": "madison",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Term: Jul 1, 2021 – Jun 30, 2023",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-madison-4",
+  "week": "2026-11-09",
+  "chapterId": "madison",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Madison CHAPTER",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-north-dakota-1",
+  "week": "2026-11-09",
+  "chapterId": "north-dakota",
+  "type": "NO_UPCOMING_EVENT",
+  "label": "No upcoming events",
+  "summary": "No upcoming event is listed on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "0, 2023 View all leadership Upcoming Events Event dates are not currently listed.",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-north-dakota-2",
+  "week": "2026-11-09",
+  "chapterId": "north-dakota",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "The North Dakota Scoop News from your chapter",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-north-dakota-3",
+  "week": "2026-11-09",
+  "chapterId": "north-dakota",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Term: Jul 1, 2021 – Jun 30, 2023",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-north-dakota-4",
+  "week": "2026-11-09",
+  "chapterId": "north-dakota",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · North Dakota CHAPTER",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-north-dakota-5",
+  "week": "2026-11-09",
+  "chapterId": "north-dakota",
+  "type": "MEMBERSHIP_RECOGNITION",
+  "label": "New members (proposed rule)",
+  "summary": "New members in the last 30 days are a large share of total membership.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Membership snapshot",
+    "quote": "98 members, 7 new in the last 30 days.",
+    "date": "2026-11-09",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-northern-vermont-1",
+  "week": "2026-11-09",
+  "chapterId": "northern-vermont",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "The Northern Vermont Scoop News from your chapter",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-northern-vermont-2",
+  "week": "2026-11-09",
+  "chapterId": "northern-vermont",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Term: Jul 1, 2021 – Jun 30, 2023",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-northern-vermont-3",
+  "week": "2026-11-09",
+  "chapterId": "northern-vermont",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Northern Vermont CHAPTER",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-greater-rochester-1",
+  "week": "2026-11-09",
+  "chapterId": "greater-rochester",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Published Sep 1, 2026",
+    "date": "2026-11-09",
+    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-northern-vermont-1",
+  "week": "2026-11-16",
+  "chapterId": "northern-vermont",
+  "type": "EVENT_LOW_PROMOTION",
+  "label": "Event could use promotion",
+  "summary": "The event \"Northern Vermont: Pricing the small batch\" is coming up and the page shows little or no related communication.",
+  "eventTitle": "Northern Vermont: Pricing the small batch",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Northern Vermont: Pricing the small batch",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-northern-vermont-2",
+  "week": "2026-11-16",
+  "chapterId": "northern-vermont",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "The Northern Vermont Scoop News from your chapter",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-northern-vermont-3",
+  "week": "2026-11-16",
+  "chapterId": "northern-vermont",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Term: Jul 1, 2021 – Jun 30, 2023",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-northern-vermont-4",
+  "week": "2026-11-16",
+  "chapterId": "northern-vermont",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Northern Vermont CHAPTER",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-greater-rochester-1",
+  "week": "2026-11-16",
+  "chapterId": "greater-rochester",
+  "type": "EVENT_LOW_PROMOTION",
+  "label": "Event could use promotion",
+  "summary": "The event \"Greater Rochester: Mentoring office hours\" is coming up and the page shows little or no related communication.",
+  "eventTitle": "Greater Rochester: Mentoring office hours",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Greater Rochester: Mentoring office hours",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-greater-rochester-2",
+  "week": "2026-11-16",
+  "chapterId": "greater-rochester",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Published Sep 1, 2026",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-buffalo-1",
+  "week": "2026-11-16",
+  "chapterId": "buffalo",
+  "type": "EVENT_CANCELLED_POSTPONED",
+  "label": "Event cancelled or postponed",
+  "summary": "The event \"Buffalo: Welcoming every guest — Postponed (new date to be announced)\" is labelled cancelled or postponed on the chapter page.",
+  "eventTitle": "Buffalo: Welcoming every guest — Postponed (new date to be announced)",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Buffalo: Welcoming every guest — Postponed (new date to be announced)",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-buffalo-2",
+  "week": "2026-11-16",
+  "chapterId": "buffalo",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: Open roles listed: Treasurer.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Treasurer Vacant position",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-wichita-1",
+  "week": "2026-11-16",
+  "chapterId": "wichita",
+  "type": "EVENT_CANCELLED_POSTPONED",
+  "label": "Event cancelled or postponed",
+  "summary": "The event \"Wichita: Packaging with purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
+  "eventTitle": "Wichita: Packaging with purpose — Cancelled",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Wichita: Packaging with purpose — Cancelled",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-wichita-2",
+  "week": "2026-11-16",
+  "chapterId": "wichita",
+  "type": "ACHIEVEMENT",
+  "label": "Something to celebrate",
+  "summary": "A recent chapter message mentions an award or milestone.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter message",
+    "quote": "Still smiling about our Chapter of Distinction award.",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-wichita-3",
+  "week": "2026-11-16",
+  "chapterId": "wichita",
+  "type": "ASSISTANCE_REQUEST",
+  "label": "Asked for help",
+  "summary": "A recent chapter message asks readers for help.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter message",
+    "quote": "Setup crew needed 4:45 p.m.",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-colorado-springs-1",
+  "week": "2026-11-16",
+  "chapterId": "colorado-springs",
+  "type": "NO_UPCOMING_EVENT",
+  "label": "No upcoming events",
+  "summary": "No upcoming event is listed on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "No upcoming events are currently listed.",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-colorado-springs-2",
+  "week": "2026-11-16",
+  "chapterId": "colorado-springs",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Published Jan 1, 2024",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-colorado-springs-3",
+  "week": "2026-11-16",
+  "chapterId": "colorado-springs",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: No named leaders on the roster.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Chapter Leadership Leadership information is not currently listed. Upcoming Events No upcoming events are currently li",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-colorado-springs-4",
+  "week": "2026-11-16",
+  "chapterId": "colorado-springs",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Colorado Springs CHAPTER",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-colorado-springs-5",
+  "week": "2026-11-16",
+  "chapterId": "colorado-springs",
+  "type": "MEMBERSHIP_SUPPORT",
+  "label": "Membership check-in (proposed rule)",
+  "summary": "Total membership is down and no new members joined in the last 30 days.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Membership snapshot",
+    "quote": "61 members, 0 new in the last 30 days.",
+    "date": "2026-11-16",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-madison-1",
+  "week": "2026-11-16",
+  "chapterId": "madison",
+  "type": "NO_UPCOMING_EVENT",
+  "label": "No upcoming events",
+  "summary": "No upcoming event is listed on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "No upcoming events are currently listed.",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-madison-2",
+  "week": "2026-11-16",
+  "chapterId": "madison",
+  "type": "DATE_FORMAT",
+  "label": "Newsletter dates",
+  "summary": "Newsletter dates are fiscal-quarter labels that cannot be read as calendar dates; no date was assumed.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "FY 2023 Q1",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-madison-3",
+  "week": "2026-11-16",
+  "chapterId": "madison",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Term: Jul 1, 2021 – Jun 30, 2023",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-madison-4",
+  "week": "2026-11-16",
+  "chapterId": "madison",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Madison CHAPTER",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-north-dakota-1",
+  "week": "2026-11-16",
+  "chapterId": "north-dakota",
+  "type": "NO_UPCOMING_EVENT",
+  "label": "No upcoming events",
+  "summary": "No upcoming event is listed on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "0, 2023 View all leadership Upcoming Events Event dates are not currently listed.",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-north-dakota-2",
+  "week": "2026-11-16",
+  "chapterId": "north-dakota",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "The North Dakota Scoop News from your chapter",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-north-dakota-3",
+  "week": "2026-11-16",
+  "chapterId": "north-dakota",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Term: Jul 1, 2021 – Jun 30, 2023",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-north-dakota-4",
+  "week": "2026-11-16",
+  "chapterId": "north-dakota",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · North Dakota CHAPTER",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-north-dakota-5",
+  "week": "2026-11-16",
+  "chapterId": "north-dakota",
+  "type": "MEMBERSHIP_RECOGNITION",
+  "label": "New members (proposed rule)",
+  "summary": "New members in the last 30 days are a large share of total membership.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Membership snapshot",
+    "quote": "101 members, 10 new in the last 30 days.",
+    "date": "2026-11-16",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-virginia-commonwealth-1",
+  "week": "2026-11-16",
+  "chapterId": "virginia-commonwealth",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Published Sep 1, 2026",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-virginia-commonwealth-2",
+  "week": "2026-11-16",
+  "chapterId": "virginia-commonwealth",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: No named leaders on the roster.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Chapter Leadership Chapter President Name not provided Additional leadership position Details not provided Upcoming Ev",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-virginia-commonwealth-3",
+  "week": "2026-11-16",
+  "chapterId": "virginia-commonwealth",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: A listed link does not load.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Virginia Commonwealth CHAPTER",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   },
+   {
+    "sourceType": "Link check",
+    "quote": "The chapter's LinkedIn link did not load.",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-duluth-1",
+  "week": "2026-11-16",
+  "chapterId": "duluth",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Published Oct 1, 2026",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-duluth-2",
+  "week": "2026-11-16",
+  "chapterId": "duluth",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: Open roles listed: Early Careers Coordinator, Education Co-chair, Outreach Coordinator.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "chair Vacant position",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-newark-1",
+  "week": "2026-11-16",
+  "chapterId": "newark",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Newark CHAPTER",
+    "date": "2026-11-16",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-newark-1",
+  "week": "2026-11-23",
+  "chapterId": "newark",
+  "type": "EVENT_LOW_PROMOTION",
+  "label": "Event could use promotion",
+  "summary": "The event \"Newark: Better market days\" is coming up and the page shows little or no related communication.",
+  "eventTitle": "Newark: Better market days",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Newark: Better market days",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-newark-2",
+  "week": "2026-11-23",
+  "chapterId": "newark",
+  "type": "EVENT_LOW_PROMOTION",
+  "label": "Event could use promotion",
+  "summary": "The event \"Newark: Community freezer pantry\" is coming up and the page shows little or no related communication.",
+  "eventTitle": "Newark: Community freezer pantry",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Newark: Community freezer pantry",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-newark-3",
+  "week": "2026-11-23",
+  "chapterId": "newark",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Newark CHAPTER",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-buffalo-1",
+  "week": "2026-11-23",
+  "chapterId": "buffalo",
+  "type": "EVENT_CANCELLED_POSTPONED",
+  "label": "Event cancelled or postponed",
+  "summary": "The event \"Buffalo: Welcoming every guest — Postponed (new date to be announced)\" is labelled cancelled or postponed on the chapter page.",
+  "eventTitle": "Buffalo: Welcoming every guest — Postponed (new date to be announced)",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Buffalo: Welcoming every guest — Postponed (new date to be announced)",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-buffalo-2",
+  "week": "2026-11-23",
+  "chapterId": "buffalo",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: Open roles listed: Treasurer.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Treasurer Vacant position",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-wichita-1",
+  "week": "2026-11-23",
+  "chapterId": "wichita",
+  "type": "EVENT_CANCELLED_POSTPONED",
+  "label": "Event cancelled or postponed",
+  "summary": "The event \"Wichita: Packaging with purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
+  "eventTitle": "Wichita: Packaging with purpose — Cancelled",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Wichita: Packaging with purpose — Cancelled",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-wichita-2",
+  "week": "2026-11-23",
+  "chapterId": "wichita",
+  "type": "ACHIEVEMENT",
+  "label": "Something to celebrate",
+  "summary": "A recent chapter message mentions an award or milestone.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter message",
+    "quote": "Still smiling about our Chapter of Distinction award.",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-wichita-3",
+  "week": "2026-11-23",
+  "chapterId": "wichita",
+  "type": "ASSISTANCE_REQUEST",
+  "label": "Asked for help",
+  "summary": "A recent chapter message asks readers for help.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter message",
+    "quote": "Setup crew needed 4:45 p.m.",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-madison-1",
+  "week": "2026-11-23",
+  "chapterId": "madison",
+  "type": "NO_UPCOMING_EVENT",
+  "label": "No upcoming events",
+  "summary": "No upcoming event is listed on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "No upcoming events are currently listed.",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-madison-2",
+  "week": "2026-11-23",
+  "chapterId": "madison",
+  "type": "DATE_FORMAT",
+  "label": "Newsletter dates",
+  "summary": "Newsletter dates are fiscal-quarter labels that cannot be read as calendar dates; no date was assumed.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "FY 2023 Q1",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-madison-3",
+  "week": "2026-11-23",
+  "chapterId": "madison",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Term: Jul 1, 2021 – Jun 30, 2023",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-madison-4",
+  "week": "2026-11-23",
+  "chapterId": "madison",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Madison CHAPTER",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-north-dakota-1",
+  "week": "2026-11-23",
+  "chapterId": "north-dakota",
+  "type": "NO_UPCOMING_EVENT",
+  "label": "No upcoming events",
+  "summary": "No upcoming event is listed on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "0, 2023 View all leadership Upcoming Events Event dates are not currently listed.",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-north-dakota-2",
+  "week": "2026-11-23",
+  "chapterId": "north-dakota",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "The North Dakota Scoop News from your chapter",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-north-dakota-3",
+  "week": "2026-11-23",
+  "chapterId": "north-dakota",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Term: Jul 1, 2021 – Jun 30, 2023",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-north-dakota-4",
+  "week": "2026-11-23",
+  "chapterId": "north-dakota",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · North Dakota CHAPTER",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-north-dakota-5",
+  "week": "2026-11-23",
+  "chapterId": "north-dakota",
+  "type": "MEMBERSHIP_RECOGNITION",
+  "label": "New members (proposed rule)",
+  "summary": "New members in the last 30 days are a large share of total membership.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Membership snapshot",
+    "quote": "105 members, 14 new in the last 30 days.",
+    "date": "2026-11-23",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-colorado-springs-1",
+  "week": "2026-11-23",
+  "chapterId": "colorado-springs",
+  "type": "NO_UPCOMING_EVENT",
+  "label": "No upcoming events",
+  "summary": "No upcoming event is listed on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "No upcoming events are currently listed.",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-colorado-springs-2",
+  "week": "2026-11-23",
+  "chapterId": "colorado-springs",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Published Jan 1, 2024",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-colorado-springs-3",
+  "week": "2026-11-23",
+  "chapterId": "colorado-springs",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: No named leaders on the roster.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Chapter Leadership Leadership information is not currently listed. Upcoming Events No upcoming events are currently li",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-colorado-springs-4",
+  "week": "2026-11-23",
+  "chapterId": "colorado-springs",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Colorado Springs CHAPTER",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-colorado-springs-5",
+  "week": "2026-11-23",
+  "chapterId": "colorado-springs",
+  "type": "MEMBERSHIP_SUPPORT",
+  "label": "Membership check-in (proposed rule)",
+  "summary": "Total membership is down and no new members joined in the last 30 days.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Membership snapshot",
+    "quote": "61 members, 0 new in the last 30 days.",
+    "date": "2026-11-23",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-greater-rochester-1",
+  "week": "2026-11-23",
+  "chapterId": "greater-rochester",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Published Sep 1, 2026",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-duluth-1",
+  "week": "2026-11-23",
+  "chapterId": "duluth",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: Open roles listed: Early Careers Coordinator, Education Co-chair, Outreach Coordinator.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "chair Vacant position",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-duluth-2",
+  "week": "2026-11-23",
+  "chapterId": "duluth",
+  "type": "ASSISTANCE_REQUEST",
+  "label": "Asked for help",
+  "summary": "A recent chapter message asks readers for help.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter message",
+    "quote": "Message the chapter desk if you can help.",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-northern-vermont-1",
+  "week": "2026-11-23",
+  "chapterId": "northern-vermont",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Term: Jul 1, 2021 – Jun 30, 2023",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-northern-vermont-2",
+  "week": "2026-11-23",
+  "chapterId": "northern-vermont",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Northern Vermont CHAPTER",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-virginia-commonwealth-1",
+  "week": "2026-11-23",
+  "chapterId": "virginia-commonwealth",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: No named leaders on the roster.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Chapter Leadership Chapter President Name not provided Additional leadership position Details not provided Upcoming Ev",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-virginia-commonwealth-2",
+  "week": "2026-11-23",
+  "chapterId": "virginia-commonwealth",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: A listed link does not load.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Virginia Commonwealth CHAPTER",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   },
+   {
+    "sourceType": "Link check",
+    "quote": "The chapter's LinkedIn link did not load.",
+    "date": "2026-11-23",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-wichita-1",
+  "week": "2026-11-30",
+  "chapterId": "wichita",
+  "type": "EVENT_LOW_PROMOTION",
+  "label": "Event could use promotion",
+  "summary": "The event \"Wichita: Winter shop roundtable\" is coming up and the page shows little or no related communication.",
+  "eventTitle": "Wichita: Winter shop roundtable",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Wichita: Winter shop roundtable",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-wichita-2",
+  "week": "2026-11-30",
+  "chapterId": "wichita",
+  "type": "EVENT_CANCELLED_POSTPONED",
+  "label": "Event cancelled or postponed",
+  "summary": "The event \"Wichita: Packaging with purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
+  "eventTitle": "Wichita: Packaging with purpose — Cancelled",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Wichita: Packaging with purpose — Cancelled",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-wichita-3",
+  "week": "2026-11-30",
+  "chapterId": "wichita",
+  "type": "ACHIEVEMENT",
+  "label": "Something to celebrate",
+  "summary": "A recent chapter message mentions an award or milestone.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter message",
+    "quote": "Still smiling about our Chapter of Distinction award.",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-wichita-4",
+  "week": "2026-11-30",
+  "chapterId": "wichita",
+  "type": "ASSISTANCE_REQUEST",
+  "label": "Asked for help",
+  "summary": "A recent chapter message asks readers for help.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter message",
+    "quote": "Setup crew needed 4:45 p.m.",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-virginia-commonwealth-1",
+  "week": "2026-11-30",
+  "chapterId": "virginia-commonwealth",
+  "type": "EVENT_LOW_PROMOTION",
+  "label": "Event could use promotion",
+  "summary": "The event \"Virginia Commonwealth: A thoughtful year ahead\" is coming up and the page shows little or no related communication.",
+  "eventTitle": "Virginia Commonwealth: A thoughtful year ahead",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Virginia Commonwealth: A thoughtful year ahead",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-virginia-commonwealth-2",
+  "week": "2026-11-30",
+  "chapterId": "virginia-commonwealth",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: No named leaders on the roster.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Chapter Leadership Chapter President Name not provided Additional leadership position Details not provided Upcoming Ev",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-virginia-commonwealth-3",
+  "week": "2026-11-30",
+  "chapterId": "virginia-commonwealth",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: A listed link does not load.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Virginia Commonwealth CHAPTER",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   },
+   {
+    "sourceType": "Link check",
+    "quote": "The chapter's LinkedIn link did not load.",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-newark-1",
+  "week": "2026-11-30",
+  "chapterId": "newark",
+  "type": "EVENT_LOW_PROMOTION",
+  "label": "Event could use promotion",
+  "summary": "The event \"Newark: A thoughtful year ahead\" is coming up and the page shows little or no related communication.",
+  "eventTitle": "Newark: A thoughtful year ahead",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Newark: A thoughtful year ahead",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-newark-2",
+  "week": "2026-11-30",
+  "chapterId": "newark",
+  "type": "EVENT_LOW_PROMOTION",
+  "label": "Event could use promotion",
+  "summary": "The event \"Newark: Better market days\" is coming up and the page shows little or no related communication.",
+  "eventTitle": "Newark: Better market days",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Newark: Better market days",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-newark-3",
+  "week": "2026-11-30",
+  "chapterId": "newark",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Newark CHAPTER",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-duluth-1",
+  "week": "2026-11-30",
+  "chapterId": "duluth",
+  "type": "EVENT_LOW_PROMOTION",
+  "label": "Event could use promotion",
+  "summary": "The event \"Duluth: Opening-day readiness\" is coming up and the page shows little or no related communication.",
+  "eventTitle": "Duluth: Opening-day readiness",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Duluth: Opening-day readiness",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-duluth-2",
+  "week": "2026-11-30",
+  "chapterId": "duluth",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: Open roles listed: Early Careers Coordinator, Education Co-chair, Outreach Coordinator.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "chair Vacant position",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-duluth-3",
+  "week": "2026-11-30",
+  "chapterId": "duluth",
+  "type": "ASSISTANCE_REQUEST",
+  "label": "Asked for help",
+  "summary": "A recent chapter message asks readers for help.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter message",
+    "quote": "Message the chapter desk if you can help.",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-greater-rochester-1",
+  "week": "2026-11-30",
+  "chapterId": "greater-rochester",
+  "type": "EVENT_LOW_PROMOTION",
+  "label": "Event could use promotion",
+  "summary": "The event \"Greater Rochester: The scoop on mentoring\" is coming up and the page shows little or no related communication.",
+  "eventTitle": "Greater Rochester: The scoop on mentoring",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Greater Rochester: The scoop on mentoring",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-greater-rochester-2",
+  "week": "2026-11-30",
+  "chapterId": "greater-rochester",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Published Sep 1, 2026",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-buffalo-1",
+  "week": "2026-11-30",
+  "chapterId": "buffalo",
+  "type": "EVENT_CANCELLED_POSTPONED",
+  "label": "Event cancelled or postponed",
+  "summary": "The event \"Buffalo: Welcoming every guest — Postponed (new date to be announced)\" is labelled cancelled or postponed on the chapter page.",
+  "eventTitle": "Buffalo: Welcoming every guest — Postponed (new date to be announced)",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Buffalo: Welcoming every guest — Postponed (new date to be announced)",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-buffalo-2",
+  "week": "2026-11-30",
+  "chapterId": "buffalo",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: Open roles listed: Treasurer.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Treasurer Vacant position",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-colorado-springs-1",
+  "week": "2026-11-30",
+  "chapterId": "colorado-springs",
+  "type": "NO_UPCOMING_EVENT",
+  "label": "No upcoming events",
+  "summary": "No upcoming event is listed on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "No upcoming events are currently listed.",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-colorado-springs-2",
+  "week": "2026-11-30",
+  "chapterId": "colorado-springs",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Published Jan 1, 2024",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-colorado-springs-3",
+  "week": "2026-11-30",
+  "chapterId": "colorado-springs",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: No named leaders on the roster.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Chapter Leadership Leadership information is not currently listed. Upcoming Events No upcoming events are currently li",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-colorado-springs-4",
+  "week": "2026-11-30",
+  "chapterId": "colorado-springs",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Colorado Springs CHAPTER",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-colorado-springs-5",
+  "week": "2026-11-30",
+  "chapterId": "colorado-springs",
+  "type": "MEMBERSHIP_SUPPORT",
+  "label": "Membership check-in (proposed rule)",
+  "summary": "Total membership is down and no new members joined in the last 30 days.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Membership snapshot",
+    "quote": "61 members, 0 new in the last 30 days.",
+    "date": "2026-11-30",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-madison-1",
+  "week": "2026-11-30",
+  "chapterId": "madison",
+  "type": "NO_UPCOMING_EVENT",
+  "label": "No upcoming events",
+  "summary": "No upcoming event is listed on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "No upcoming events are currently listed.",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-madison-2",
+  "week": "2026-11-30",
+  "chapterId": "madison",
+  "type": "DATE_FORMAT",
+  "label": "Newsletter dates",
+  "summary": "Newsletter dates are fiscal-quarter labels that cannot be read as calendar dates; no date was assumed.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "FY 2023 Q1",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-madison-3",
+  "week": "2026-11-30",
+  "chapterId": "madison",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Term: Jul 1, 2021 – Jun 30, 2023",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-madison-4",
+  "week": "2026-11-30",
+  "chapterId": "madison",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Madison CHAPTER",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-north-dakota-1",
+  "week": "2026-11-30",
+  "chapterId": "north-dakota",
+  "type": "NO_UPCOMING_EVENT",
+  "label": "No upcoming events",
+  "summary": "No upcoming event is listed on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "0, 2023 View all leadership Upcoming Events Event dates are not currently listed.",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-north-dakota-2",
+  "week": "2026-11-30",
+  "chapterId": "north-dakota",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "The North Dakota Scoop News from your chapter",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-north-dakota-3",
+  "week": "2026-11-30",
+  "chapterId": "north-dakota",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Term: Jul 1, 2021 – Jun 30, 2023",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-north-dakota-4",
+  "week": "2026-11-30",
+  "chapterId": "north-dakota",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · North Dakota CHAPTER",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-north-dakota-5",
+  "week": "2026-11-30",
+  "chapterId": "north-dakota",
+  "type": "MEMBERSHIP_RECOGNITION",
+  "label": "New members (proposed rule)",
+  "summary": "New members in the last 30 days are a large share of total membership.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Membership snapshot",
+    "quote": "108 members, 14 new in the last 30 days.",
+    "date": "2026-11-30",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-northern-vermont-1",
+  "week": "2026-11-30",
+  "chapterId": "northern-vermont",
+  "type": "NO_UPCOMING_EVENT",
+  "label": "No upcoming events",
+  "summary": "No upcoming event is listed on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "latest 'scoop'! Chapter contact Chapter contact details are not currently listed.",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-northern-vermont-2",
+  "week": "2026-11-30",
+  "chapterId": "northern-vermont",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Term: Jul 1, 2021 – Jun 30, 2023",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-northern-vermont-3",
+  "week": "2026-11-30",
+  "chapterId": "northern-vermont",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Northern Vermont CHAPTER",
+    "date": "2026-11-30",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-wichita-1",
+  "week": "2026-12-07",
+  "chapterId": "wichita",
+  "type": "EVENT_LOW_PROMOTION",
+  "label": "Event could use promotion",
+  "summary": "The event \"Wichita: Year-end gathering\" is coming up and the page shows little or no related communication.",
+  "eventTitle": "Wichita: Year-end gathering",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Wichita: Year-end gathering",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-wichita-2",
+  "week": "2026-12-07",
+  "chapterId": "wichita",
+  "type": "EVENT_CANCELLED_POSTPONED",
+  "label": "Event cancelled or postponed",
+  "summary": "The event \"Wichita: Packaging with purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
+  "eventTitle": "Wichita: Packaging with purpose — Cancelled",
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Wichita: Packaging with purpose — Cancelled",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-wichita-3",
+  "week": "2026-12-07",
+  "chapterId": "wichita",
+  "type": "ACHIEVEMENT",
+  "label": "Something to celebrate",
+  "summary": "A recent chapter message mentions an award or milestone.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter message",
+    "quote": "Still smiling about our Chapter of Distinction award.",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-wichita-4",
+  "week": "2026-12-07",
+  "chapterId": "wichita",
+  "type": "ASSISTANCE_REQUEST",
+  "label": "Asked for help",
+  "summary": "A recent chapter message asks readers for help.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter message",
+    "quote": "Setup crew needed 4:45 p.m.",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-colorado-springs-1",
+  "week": "2026-12-07",
+  "chapterId": "colorado-springs",
+  "type": "NO_UPCOMING_EVENT",
+  "label": "No upcoming events",
+  "summary": "No upcoming event is listed on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "No upcoming events are currently listed.",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-colorado-springs-2",
+  "week": "2026-12-07",
+  "chapterId": "colorado-springs",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Published Jan 1, 2024",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-colorado-springs-3",
+  "week": "2026-12-07",
+  "chapterId": "colorado-springs",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: No named leaders on the roster.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Chapter Leadership Leadership information is not currently listed. Upcoming Events No upcoming events are currently li",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-colorado-springs-4",
+  "week": "2026-12-07",
+  "chapterId": "colorado-springs",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Colorado Springs CHAPTER",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-colorado-springs-5",
+  "week": "2026-12-07",
+  "chapterId": "colorado-springs",
+  "type": "MEMBERSHIP_SUPPORT",
+  "label": "Membership check-in (proposed rule)",
+  "summary": "Total membership is down and no new members joined in the last 30 days.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Membership snapshot",
+    "quote": "60 members, 0 new in the last 30 days.",
+    "date": "2026-12-07",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-madison-1",
+  "week": "2026-12-07",
+  "chapterId": "madison",
+  "type": "NO_UPCOMING_EVENT",
+  "label": "No upcoming events",
+  "summary": "No upcoming event is listed on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "No upcoming events are currently listed.",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-madison-2",
+  "week": "2026-12-07",
+  "chapterId": "madison",
+  "type": "DATE_FORMAT",
+  "label": "Newsletter dates",
+  "summary": "Newsletter dates are fiscal-quarter labels that cannot be read as calendar dates; no date was assumed.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "FY 2023 Q1",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-madison-3",
+  "week": "2026-12-07",
+  "chapterId": "madison",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Term: Jul 1, 2021 – Jun 30, 2023",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-madison-4",
+  "week": "2026-12-07",
+  "chapterId": "madison",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Madison CHAPTER",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/madison"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-north-dakota-1",
+  "week": "2026-12-07",
+  "chapterId": "north-dakota",
+  "type": "NO_UPCOMING_EVENT",
+  "label": "No upcoming events",
+  "summary": "No upcoming event is listed on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "0, 2023 View all leadership Upcoming Events Event dates are not currently listed.",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-north-dakota-2",
+  "week": "2026-12-07",
+  "chapterId": "north-dakota",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "The North Dakota Scoop News from your chapter",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-north-dakota-3",
+  "week": "2026-12-07",
+  "chapterId": "north-dakota",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Term: Jul 1, 2021 – Jun 30, 2023",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-north-dakota-4",
+  "week": "2026-12-07",
+  "chapterId": "north-dakota",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · North Dakota CHAPTER",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-north-dakota-5",
+  "week": "2026-12-07",
+  "chapterId": "north-dakota",
+  "type": "MEMBERSHIP_RECOGNITION",
+  "label": "New members (proposed rule)",
+  "summary": "New members in the last 30 days are a large share of total membership.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Membership snapshot",
+    "quote": "111 members, 16 new in the last 30 days.",
+    "date": "2026-12-07",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-northern-vermont-1",
+  "week": "2026-12-07",
+  "chapterId": "northern-vermont",
+  "type": "NO_UPCOMING_EVENT",
+  "label": "No upcoming events",
+  "summary": "No upcoming event is listed on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "latest 'scoop'! Chapter contact Chapter contact details are not currently listed.",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-northern-vermont-2",
+  "week": "2026-12-07",
+  "chapterId": "northern-vermont",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Term: Jul 1, 2021 – Jun 30, 2023",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-northern-vermont-3",
+  "week": "2026-12-07",
+  "chapterId": "northern-vermont",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Northern Vermont CHAPTER",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-greater-rochester-1",
+  "week": "2026-12-07",
+  "chapterId": "greater-rochester",
+  "type": "NO_RECENT_COMMS",
+  "label": "No recent messages",
+  "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Published Sep 1, 2026",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-buffalo-1",
+  "week": "2026-12-07",
+  "chapterId": "buffalo",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: Open roles listed: Treasurer.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Treasurer Vacant position",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-duluth-1",
+  "week": "2026-12-07",
+  "chapterId": "duluth",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: Open roles listed: Education Co-chair, Outreach Coordinator.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "chair Vacant position",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-duluth-2",
+  "week": "2026-12-07",
+  "chapterId": "duluth",
+  "type": "ASSISTANCE_REQUEST",
+  "label": "Asked for help",
+  "summary": "A recent chapter message asks readers for help.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter message",
+    "quote": "Message the chapter desk if you can help.",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-virginia-commonwealth-1",
+  "week": "2026-12-07",
+  "chapterId": "virginia-commonwealth",
+  "type": "LEADERSHIP",
+  "label": "Leadership listing",
+  "summary": "The leadership listing needs a look: No named leaders on the roster.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "Chapter Leadership Chapter President Name not provided Additional leadership position Details not provided Upcoming Ev",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-virginia-commonwealth-2",
+  "week": "2026-12-07",
+  "chapterId": "virginia-commonwealth",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: A listed link does not load.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Virginia Commonwealth CHAPTER",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   },
+   {
+    "sourceType": "Link check",
+    "quote": "The chapter's LinkedIn link did not load.",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-newark-1",
+  "week": "2026-12-07",
+  "chapterId": "newark",
+  "type": "ONLINE_PRESENCE",
+  "label": "Contact details",
+  "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+  "eventTitle": null,
+  "evidence": [
+   {
+    "sourceType": "Chapter page",
+    "quote": "ICAA · Newark CHAPTER",
+    "date": "2026-12-07",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   }
+  ]
+ }
+]

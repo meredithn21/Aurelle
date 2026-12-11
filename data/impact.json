@@ -1,0 +1,127 @@
+{
+ "monthly": [
+  {
+   "month": 1,
+   "checkins": 12,
+   "reengaged": 0
+  },
+  {
+   "month": 2,
+   "checkins": 11,
+   "reengaged": 0
+  },
+  {
+   "month": 3,
+   "checkins": 9,
+   "reengaged": 0
+  },
+  {
+   "month": 4,
+   "checkins": 11,
+   "reengaged": 1
+  },
+  {
+   "month": 5,
+   "checkins": 11,
+   "reengaged": 1
+  },
+  {
+   "month": 6,
+   "checkins": 6,
+   "reengaged": 0
+  },
+  {
+   "month": 7,
+   "checkins": 8,
+   "reengaged": 1
+  },
+  {
+   "month": 8,
+   "checkins": 21,
+   "reengaged": 2
+  },
+  {
+   "month": 9,
+   "checkins": 14,
+   "reengaged": 0
+  },
+  {
+   "month": 10,
+   "checkins": 14,
+   "reengaged": 0
+  },
+  {
+   "month": 11,
+   "checkins": 23,
+   "reengaged": 3
+  },
+  {
+   "month": 12,
+   "checkins": 2,
+   "reengaged": 0
+  }
+ ],
+ "reengaged": [
+  {
+   "chapterId": "north-dakota",
+   "checkinDate": "2026-04-13",
+   "activityDate": "2026-04-15",
+   "quietSince": "2026-03-13"
+  },
+  {
+   "chapterId": "greater-rochester",
+   "checkinDate": "2026-05-04",
+   "activityDate": "2026-05-12",
+   "quietSince": "2026-04-07"
+  },
+  {
+   "chapterId": "virginia-commonwealth",
+   "checkinDate": "2026-06-30",
+   "activityDate": "2026-07-17",
+   "quietSince": "2026-05-24"
+  },
+  {
+   "chapterId": "greater-rochester",
+   "checkinDate": "2026-07-06",
+   "activityDate": "2026-08-01",
+   "quietSince": "2026-05-16"
+  },
+  {
+   "chapterId": "duluth",
+   "checkinDate": "2026-07-15",
+   "activityDate": "2026-08-03",
+   "quietSince": "2026-05-15"
+  },
+  {
+   "chapterId": "virginia-commonwealth",
+   "checkinDate": "2026-11-10",
+   "activityDate": "2026-11-15",
+   "quietSince": "2026-10-14"
+  },
+  {
+   "chapterId": "greater-rochester",
+   "checkinDate": "2026-11-17",
+   "activityDate": "2026-11-24",
+   "quietSince": "2026-10-09"
+  },
+  {
+   "chapterId": "duluth",
+   "checkinDate": "2026-11-17",
+   "activityDate": "2026-11-18",
+   "quietSince": "2026-10-20"
+  }
+ ],
+ "labels": {
+  "NO_RECENT_COMMS": "No recent messages",
+  "NO_UPCOMING_EVENT": "No upcoming events",
+  "EVENT_LOW_PROMOTION": "Event could use promotion",
+  "EVENT_CANCELLED_POSTPONED": "Event cancelled or postponed",
+  "LEADERSHIP": "Leadership listing",
+  "ONLINE_PRESENCE": "Contact details",
+  "ACHIEVEMENT": "Something to celebrate",
+  "ASSISTANCE_REQUEST": "Asked for help",
+  "MEMBERSHIP_RECOGNITION": "New members (proposed rule)",
+  "MEMBERSHIP_SUPPORT": "Membership check-in (proposed rule)",
+  "DATE_FORMAT": "Newsletter dates"
+ }
+}

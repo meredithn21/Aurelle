@@ -1,0 +1,357 @@
+[
+ {
+  "id": "buffalo",
+  "name": "Buffalo",
+  "email": "buffalo@icaa.org",
+  "pageUrl": "https://chapterintel.vercel.app/chapters/buffalo",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Dana Whitfield",
+    "termStart": "2025-07-01",
+    "termEnd": "2027-06-30",
+    "status": "current"
+   },
+   {
+    "role": "Vice President",
+    "name": "Luis Ortega",
+    "termStart": "2025-07-01",
+    "termEnd": "2027-06-30",
+    "status": "current"
+   },
+   {
+    "role": "Secretary",
+    "name": "Priya Raman",
+    "termStart": "2026-07-01",
+    "termEnd": "2028-06-30",
+    "status": "current"
+   },
+   {
+    "role": "Treasurer",
+    "name": null,
+    "termStart": null,
+    "termEnd": null,
+    "status": "vacant"
+   }
+  ],
+  "notes": [
+   {
+    "id": "n-buffalo-1",
+    "date": "2026-10-14",
+    "author": "Jordan",
+    "text": "Dana says the board is recruiting a treasurer at the January social."
+   }
+  ]
+ },
+ {
+  "id": "colorado-springs",
+  "name": "Colorado Springs",
+  "email": "colorado-springs@icaa.org",
+  "pageUrl": "https://chapterintel.vercel.app/chapters/colorado-springs",
+  "leaders": [
+   {
+    "role": "Secretary (signs the welcome note)",
+    "name": "Cora Linden",
+    "termStart": null,
+    "termEnd": null,
+    "status": "unlisted"
+   }
+  ],
+  "notes": [
+   {
+    "id": "n-colorado-springs-1",
+    "date": "2026-11-12",
+    "author": "Sam",
+    "text": "Left a voicemail for Cora. Will try email through the old contact list next."
+   }
+  ]
+ },
+ {
+  "id": "duluth",
+  "name": "Duluth",
+  "email": "duluth@icaa.org",
+  "pageUrl": "https://chapterintel.vercel.app/chapters/duluth",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Erik Halvorsen",
+    "termStart": "2025-07-01",
+    "termEnd": "2027-06-30",
+    "status": "current"
+   },
+   {
+    "role": "Early Careers Coordinator",
+    "name": "Marisol Tran",
+    "termStart": "2026-11-01",
+    "termEnd": "2028-06-30",
+    "status": "current"
+   },
+   {
+    "role": "Education Co-chair",
+    "name": null,
+    "termStart": null,
+    "termEnd": null,
+    "status": "vacant"
+   },
+   {
+    "role": "Outreach Coordinator",
+    "name": null,
+    "termStart": null,
+    "termEnd": null,
+    "status": "vacant"
+   }
+  ],
+  "notes": [
+   {
+    "id": "n-duluth-1",
+    "date": "2026-11-20",
+    "author": "Priya",
+    "text": "Erik is happy to share a call for volunteers if we draft it."
+   },
+   {
+    "id": "n-duluth-2",
+    "date": "2026-06-02",
+    "author": "Jordan",
+    "text": "Chapter takes a summer break most years and restarts in September."
+   }
+  ]
+ },
+ {
+  "id": "greater-rochester",
+  "name": "Greater Rochester",
+  "email": "greater-rochester@icaa.org",
+  "pageUrl": "https://chapterintel.vercel.app/chapters/greater-rochester",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Jada Brooks",
+    "termStart": "2026-07-01",
+    "termEnd": "2028-06-30",
+    "status": "current"
+   },
+   {
+    "role": "Vice President",
+    "name": "Tom Kessler",
+    "termStart": "2026-07-01",
+    "termEnd": "2028-06-30",
+    "status": "current"
+   },
+   {
+    "role": "Treasurer",
+    "name": "Wen Li",
+    "termStart": "2025-07-01",
+    "termEnd": "2027-06-30",
+    "status": "current"
+   }
+  ],
+  "notes": [
+   {
+    "id": "n-greater-rochester-1",
+    "date": "2026-09-10",
+    "author": "Jordan",
+    "text": "New board took over in July. Jada is the best first contact."
+   }
+  ]
+ },
+ {
+  "id": "madison",
+  "name": "Madison",
+  "email": "madison@icaa.org",
+  "pageUrl": "https://chapterintel.vercel.app/chapters/madison",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Hannah Voss",
+    "termStart": "2021-07-01",
+    "termEnd": "2023-06-30",
+    "status": "ended"
+   },
+   {
+    "role": "Vice President",
+    "name": "Carl Benning",
+    "termStart": "2022-07-01",
+    "termEnd": "2024-06-30",
+    "status": "ended"
+   },
+   {
+    "role": "Treasurer",
+    "name": "Rita Okafor",
+    "termStart": "2021-07-01",
+    "termEnd": "2023-06-30",
+    "status": "ended"
+   }
+  ],
+  "notes": [
+   {
+    "id": "n-madison-1",
+    "date": "2026-08-19",
+    "author": "Sam",
+    "text": "Newsletters use fiscal-quarter labels. Ask if they can add calendar dates."
+   }
+  ]
+ },
+ {
+  "id": "newark",
+  "name": "Newark",
+  "email": "newark@icaa.org",
+  "pageUrl": "https://chapterintel.vercel.app/chapters/newark",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Andre Celestin",
+    "termStart": "2025-07-01",
+    "termEnd": "2027-06-30",
+    "status": "current"
+   },
+   {
+    "role": "Secretary",
+    "name": "Mei Huang",
+    "termStart": "2025-07-01",
+    "termEnd": "2027-06-30",
+    "status": "current"
+   },
+   {
+    "role": "Treasurer",
+    "name": "Gabe Moreno",
+    "termStart": "2026-07-01",
+    "termEnd": "2028-06-30",
+    "status": "current"
+   }
+  ],
+  "notes": [
+   {
+    "id": "n-newark-1",
+    "date": "2026-10-02",
+    "author": "Priya",
+    "text": "Andre prefers phone over email for quick questions."
+   }
+  ]
+ },
+ {
+  "id": "north-dakota",
+  "name": "North Dakota",
+  "email": "north-dakota@icaa.org",
+  "pageUrl": "https://chapterintel.vercel.app/chapters/north-dakota",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Lars Nygaard",
+    "termStart": "2021-07-01",
+    "termEnd": "2023-06-30",
+    "status": "ended"
+   },
+   {
+    "role": "Secretary",
+    "name": "Beth Amundson",
+    "termStart": "2022-07-01",
+    "termEnd": "2024-06-30",
+    "status": "ended"
+   }
+  ],
+  "notes": [
+   {
+    "id": "n-north-dakota-1",
+    "date": "2026-11-17",
+    "author": "Priya",
+    "text": "Lovely growth in new members this fall. Worth a congratulations note."
+   }
+  ]
+ },
+ {
+  "id": "northern-vermont",
+  "name": "Northern Vermont",
+  "email": "northern-vermont@icaa.org",
+  "pageUrl": "https://chapterintel.vercel.app/chapters/northern-vermont",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Sophie Tremblay",
+    "termStart": "2021-07-01",
+    "termEnd": "2023-06-30",
+    "status": "ended"
+   },
+   {
+    "role": "Treasurer",
+    "name": "Owen Pratt",
+    "termStart": "2022-07-01",
+    "termEnd": "2024-06-30",
+    "status": "ended"
+   }
+  ],
+  "notes": [
+   {
+    "id": "n-northern-vermont-1",
+    "date": "2026-11-24",
+    "author": "Jordan",
+    "text": "Sophie replied after the check-in. They are planning a winter program."
+   }
+  ]
+ },
+ {
+  "id": "virginia-commonwealth",
+  "name": "Virginia Commonwealth",
+  "email": "virginia-commonwealth@icaa.org",
+  "pageUrl": "https://chapterintel.vercel.app/chapters/virginia-commonwealth",
+  "leaders": [
+   {
+    "role": "Chapter President",
+    "name": null,
+    "termStart": null,
+    "termEnd": null,
+    "status": "unlisted"
+   },
+   {
+    "role": "Secretary (signs the welcome note)",
+    "name": "Rowan Vale",
+    "termStart": null,
+    "termEnd": null,
+    "status": "unlisted"
+   }
+  ],
+  "notes": [
+   {
+    "id": "n-virginia-commonwealth-1",
+    "date": "2026-11-21",
+    "author": "Sam",
+    "text": "Rowan confirmed they are updating the leadership page this month."
+   }
+  ]
+ },
+ {
+  "id": "wichita",
+  "name": "Wichita",
+  "email": "wichita@icaa.org",
+  "pageUrl": "https://chapterintel.vercel.app/chapters/wichita",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Keisha Grant",
+    "termStart": "2025-07-01",
+    "termEnd": "2027-06-30",
+    "status": "current"
+   },
+   {
+    "role": "Vice President",
+    "name": "Paul Stroud",
+    "termStart": "2026-07-01",
+    "termEnd": "2028-06-30",
+    "status": "current"
+   },
+   {
+    "role": "Events Chair",
+    "name": "Nina Park",
+    "termStart": "2026-07-01",
+    "termEnd": "2027-06-30",
+    "status": "current"
+   }
+  ],
+  "notes": [
+   {
+    "id": "n-wichita-1",
+    "date": "2026-11-13",
+    "author": "Jordan",
+    "text": "Congratulated Keisha on the Chapter of Distinction award at the regional call."
+   }
+  ]
+ }
+]

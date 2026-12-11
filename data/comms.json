@@ -1,0 +1,1338 @@
+[
+ {
+  "id": "c2",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-01-06",
+  "quote": "Photos from our last social are posted on the chapter page."
+ },
+ {
+  "id": "c110",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-01-06",
+  "quote": "Thanks to everyone who came out last week. What a turnout!"
+ },
+ {
+  "id": "c92",
+  "chapterId": "northern-vermont",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-01-08",
+  "quote": "A quick reminder that dues renewals open this month."
+ },
+ {
+  "id": "c130",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-01-10",
+  "quote": "Photos from our last social are posted on the chapter page."
+ },
+ {
+  "id": "c58",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-01-14",
+  "quote": "Mark your calendars: our next program is coming up soon."
+ },
+ {
+  "id": "c128",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-01-16",
+  "quote": "Thanks to everyone who came out last week. What a turnout!"
+ },
+ {
+  "id": "c28",
+  "chapterId": "duluth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-01-17",
+  "quote": "A quick reminder that dues renewals open this month."
+ },
+ {
+  "id": "c91",
+  "chapterId": "northern-vermont",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-01-18",
+  "quote": "Mark your calendars: our next program is coming up soon."
+ },
+ {
+  "id": "c29",
+  "chapterId": "duluth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-01-21",
+  "quote": "Welcome to our newest members. Say hello at the next meeting!"
+ },
+ {
+  "id": "c109",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-01-22",
+  "quote": "We are looking for two volunteers to help with check-in."
+ },
+ {
+  "id": "c59",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-01-23",
+  "quote": "We are looking for two volunteers to help with check-in."
+ },
+ {
+  "id": "c129",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-01-23",
+  "quote": "Mark your calendars: our next program is coming up soon."
+ },
+ {
+  "id": "c1",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-01-24",
+  "quote": "Registration is open for our upcoming workshop."
+ },
+ {
+  "id": "c60",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-01-25",
+  "quote": "Our planning committee meets Thursday. All are welcome."
+ },
+ {
+  "id": "c46",
+  "chapterId": "greater-rochester",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-01-28",
+  "quote": "Our planning committee meets Thursday. All are welcome."
+ },
+ {
+  "id": "c62",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-02-01",
+  "quote": "Our planning committee meets Thursday. All are welcome."
+ },
+ {
+  "id": "c4",
+  "chapterId": "buffalo",
+  "kind": "Newsletter",
+  "title": "The Monthly Scoop, February edition",
+  "date": "2026-02-03",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c112",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-02-06",
+  "quote": "Registration is open for our upcoming workshop."
+ },
+ {
+  "id": "c131",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-02-06",
+  "quote": "Our planning committee meets Thursday. All are welcome."
+ },
+ {
+  "id": "c111",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-02-08",
+  "quote": "Registration is open for our upcoming workshop."
+ },
+ {
+  "id": "c48",
+  "chapterId": "greater-rochester",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-02-09",
+  "quote": "Our planning committee meets Thursday. All are welcome."
+ },
+ {
+  "id": "c88",
+  "chapterId": "north-dakota",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-02-15",
+  "quote": "Registration is open for our upcoming workshop."
+ },
+ {
+  "id": "c93",
+  "chapterId": "northern-vermont",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-02-17",
+  "quote": "Registration is open for our upcoming workshop."
+ },
+ {
+  "id": "c63",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-02-19",
+  "quote": "A quick reminder that dues renewals open this month."
+ },
+ {
+  "id": "c47",
+  "chapterId": "greater-rochester",
+  "kind": "Newsletter",
+  "title": "Sprinkles, February edition",
+  "date": "2026-02-20",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c94",
+  "chapterId": "northern-vermont",
+  "kind": "Newsletter",
+  "title": "Chapter Churn, February edition",
+  "date": "2026-02-20",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c132",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-02-21",
+  "quote": "A quick reminder that dues renewals open this month."
+ },
+ {
+  "id": "c3",
+  "chapterId": "buffalo",
+  "kind": "Newsletter",
+  "title": "The Monthly Scoop, February edition",
+  "date": "2026-02-23",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c31",
+  "chapterId": "duluth",
+  "kind": "Newsletter",
+  "title": "Chapter Churn, February edition",
+  "date": "2026-02-23",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c61",
+  "chapterId": "newark",
+  "kind": "Newsletter",
+  "title": "Sprinkles, February edition",
+  "date": "2026-02-23",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c30",
+  "chapterId": "duluth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-02-27",
+  "quote": "Thanks to everyone who came out last week. What a turnout!"
+ },
+ {
+  "id": "c33",
+  "chapterId": "duluth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-03-01",
+  "quote": "We are looking for two volunteers to help with check-in."
+ },
+ {
+  "id": "c96",
+  "chapterId": "northern-vermont",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-03-03",
+  "quote": "Thanks to everyone who came out last week. What a turnout!"
+ },
+ {
+  "id": "c133",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-03-03",
+  "quote": "A quick reminder that dues renewals open this month."
+ },
+ {
+  "id": "c50",
+  "chapterId": "greater-rochester",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-03-04",
+  "quote": "Welcome to our newest members. Say hello at the next meeting!"
+ },
+ {
+  "id": "c64",
+  "chapterId": "newark",
+  "kind": "Newsletter",
+  "title": "Chapter Churn, March edition",
+  "date": "2026-03-06",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c113",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-03-06",
+  "quote": "A quick reminder that dues renewals open this month."
+ },
+ {
+  "id": "c65",
+  "chapterId": "newark",
+  "kind": "Newsletter",
+  "title": "The Cone Report, March edition",
+  "date": "2026-03-08",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c7",
+  "chapterId": "buffalo",
+  "kind": "Newsletter",
+  "title": "The Monthly Scoop, March edition",
+  "date": "2026-03-09",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c115",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Newsletter",
+  "title": "The Monthly Scoop, March edition",
+  "date": "2026-03-11",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c6",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-03-12",
+  "quote": "Welcome to our newest members. Say hello at the next meeting!"
+ },
+ {
+  "id": "c49",
+  "chapterId": "greater-rochester",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-03-12",
+  "quote": "Mark your calendars: our next program is coming up soon."
+ },
+ {
+  "id": "c5",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-03-13",
+  "quote": "We are looking for two volunteers to help with check-in."
+ },
+ {
+  "id": "c66",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-03-13",
+  "quote": "Mark your calendars: our next program is coming up soon."
+ },
+ {
+  "id": "c89",
+  "chapterId": "north-dakota",
+  "kind": "Newsletter",
+  "title": "The Monthly Scoop, March edition",
+  "date": "2026-03-13",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c134",
+  "chapterId": "wichita",
+  "kind": "Newsletter",
+  "title": "Sprinkles, March edition",
+  "date": "2026-03-16",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c114",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Newsletter",
+  "title": "Chapter Churn, March edition",
+  "date": "2026-03-17",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c135",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-03-20",
+  "quote": "Thanks to everyone who came out last week. What a turnout!"
+ },
+ {
+  "id": "c95",
+  "chapterId": "northern-vermont",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-03-22",
+  "quote": "We are looking for two volunteers to help with check-in."
+ },
+ {
+  "id": "c97",
+  "chapterId": "northern-vermont",
+  "kind": "Newsletter",
+  "title": "The Monthly Scoop, March edition",
+  "date": "2026-03-26",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c32",
+  "chapterId": "duluth",
+  "kind": "Newsletter",
+  "title": "The Cone Report, March edition",
+  "date": "2026-03-27",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c52",
+  "chapterId": "greater-rochester",
+  "kind": "Newsletter",
+  "title": "The Monthly Scoop, April edition",
+  "date": "2026-04-01",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c100",
+  "chapterId": "northern-vermont",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-04-02",
+  "quote": "Welcome to our newest members. Say hello at the next meeting!"
+ },
+ {
+  "id": "c116",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-04-04",
+  "quote": "Mark your calendars: our next program is coming up soon."
+ },
+ {
+  "id": "c8",
+  "chapterId": "buffalo",
+  "kind": "Newsletter",
+  "title": "Chapter Churn, April edition",
+  "date": "2026-04-06",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c51",
+  "chapterId": "greater-rochester",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-04-07",
+  "quote": "Thanks to everyone who came out last week. What a turnout!"
+ },
+ {
+  "id": "c68",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-04-08",
+  "quote": "A quick reminder that dues renewals open this month."
+ },
+ {
+  "id": "c9",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-04-10",
+  "quote": "A quick reminder that dues renewals open this month."
+ },
+ {
+  "id": "c99",
+  "chapterId": "northern-vermont",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-04-10",
+  "quote": "A quick reminder that dues renewals open this month."
+ },
+ {
+  "id": "c67",
+  "chapterId": "newark",
+  "kind": "Newsletter",
+  "title": "The Monthly Scoop, April edition",
+  "date": "2026-04-12",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c136",
+  "chapterId": "wichita",
+  "kind": "Newsletter",
+  "title": "The Monthly Scoop, April edition",
+  "date": "2026-04-12",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c90",
+  "chapterId": "north-dakota",
+  "kind": "Newsletter",
+  "title": "The Cone Report, April edition",
+  "date": "2026-04-19",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c98",
+  "chapterId": "northern-vermont",
+  "kind": "Newsletter",
+  "title": "Sprinkles, April edition",
+  "date": "2026-04-19",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c117",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-04-19",
+  "quote": "A quick reminder that dues renewals open this month."
+ },
+ {
+  "id": "c34",
+  "chapterId": "duluth",
+  "kind": "Newsletter",
+  "title": "Chapter Churn, April edition",
+  "date": "2026-04-25",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c137",
+  "chapterId": "wichita",
+  "kind": "Newsletter",
+  "title": "Sprinkles, April edition",
+  "date": "2026-04-25",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c35",
+  "chapterId": "duluth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-04-27",
+  "quote": "Welcome to our newest members. Say hello at the next meeting!"
+ },
+ {
+  "id": "c11",
+  "chapterId": "buffalo",
+  "kind": "Newsletter",
+  "title": "Chapter Churn, May edition",
+  "date": "2026-05-06",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c69",
+  "chapterId": "newark",
+  "kind": "Newsletter",
+  "title": "Sprinkles, May edition",
+  "date": "2026-05-07",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c139",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-05-09",
+  "quote": "Mark your calendars: our next program is coming up soon."
+ },
+ {
+  "id": "c53",
+  "chapterId": "greater-rochester",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-05-12",
+  "quote": "A quick reminder that dues renewals open this month."
+ },
+ {
+  "id": "c36",
+  "chapterId": "duluth",
+  "kind": "Newsletter",
+  "title": "The Cone Report, May edition",
+  "date": "2026-05-15",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c118",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-05-17",
+  "quote": "Our planning committee meets Thursday. All are welcome."
+ },
+ {
+  "id": "c101",
+  "chapterId": "northern-vermont",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-05-22",
+  "quote": "Our planning committee meets Thursday. All are welcome."
+ },
+ {
+  "id": "c10",
+  "chapterId": "buffalo",
+  "kind": "Newsletter",
+  "title": "The Monthly Scoop, May edition",
+  "date": "2026-05-24",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c70",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-05-24",
+  "quote": "Photos from our last social are posted on the chapter page."
+ },
+ {
+  "id": "c138",
+  "chapterId": "wichita",
+  "kind": "Newsletter",
+  "title": "The Monthly Scoop, May edition",
+  "date": "2026-05-24",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c12",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-06-04",
+  "quote": "Photos from our last social are posted on the chapter page."
+ },
+ {
+  "id": "c140",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-06-07",
+  "quote": "Registration is open for our upcoming workshop."
+ },
+ {
+  "id": "c71",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-06-11",
+  "quote": "Mark your calendars: our next program is coming up soon."
+ },
+ {
+  "id": "c72",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-06-19",
+  "quote": "Photos from our last social are posted on the chapter page."
+ },
+ {
+  "id": "c141",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-06-22",
+  "quote": "A quick reminder that dues renewals open this month."
+ },
+ {
+  "id": "c13",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-06-25",
+  "quote": "Mark your calendars: our next program is coming up soon."
+ },
+ {
+  "id": "c143",
+  "chapterId": "wichita",
+  "kind": "Newsletter",
+  "title": "Sprinkles, July edition",
+  "date": "2026-07-01",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c74",
+  "chapterId": "newark",
+  "kind": "Newsletter",
+  "title": "Chapter Churn, July edition",
+  "date": "2026-07-02",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c73",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-07-14",
+  "quote": "Welcome to our newest members. Say hello at the next meeting!"
+ },
+ {
+  "id": "c14",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-07-17",
+  "quote": "Our planning committee meets Thursday. All are welcome."
+ },
+ {
+  "id": "c119",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-07-17",
+  "quote": "Photos from our last social are posted on the chapter page."
+ },
+ {
+  "id": "c15",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-07-26",
+  "quote": "Our planning committee meets Thursday. All are welcome."
+ },
+ {
+  "id": "c142",
+  "chapterId": "wichita",
+  "kind": "Newsletter",
+  "title": "Sprinkles, July edition",
+  "date": "2026-07-27",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c16",
+  "chapterId": "buffalo",
+  "kind": "Newsletter",
+  "title": "Sprinkles, August edition",
+  "date": "2026-08-01",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c54",
+  "chapterId": "greater-rochester",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-08-01",
+  "quote": "Mark your calendars: our next program is coming up soon."
+ },
+ {
+  "id": "c123",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-08-01",
+  "quote": "Photos from our last social are posted on the chapter page."
+ },
+ {
+  "id": "c105",
+  "chapterId": "northern-vermont",
+  "kind": "Newsletter",
+  "title": "The Monthly Scoop, August edition",
+  "date": "2026-08-03",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c121",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Newsletter",
+  "title": "The Cone Report, August edition",
+  "date": "2026-08-03",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c18",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-08-04",
+  "quote": "Welcome to our newest members. Say hello at the next meeting!"
+ },
+ {
+  "id": "c40",
+  "chapterId": "duluth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-08-04",
+  "quote": "Photos from our last social are posted on the chapter page."
+ },
+ {
+  "id": "c57",
+  "chapterId": "greater-rochester",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-08-04",
+  "quote": "Welcome to our newest members. Say hello at the next meeting!"
+ },
+ {
+  "id": "c39",
+  "chapterId": "duluth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-08-05",
+  "quote": "Registration is open for our upcoming workshop."
+ },
+ {
+  "id": "c55",
+  "chapterId": "greater-rochester",
+  "kind": "Newsletter",
+  "title": "The Cone Report, August edition",
+  "date": "2026-08-05",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c122",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-08-07",
+  "quote": "Welcome to our newest members. Say hello at the next meeting!"
+ },
+ {
+  "id": "c147",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-08-07",
+  "quote": "We are looking for two volunteers to help with check-in."
+ },
+ {
+  "id": "c76",
+  "chapterId": "newark",
+  "kind": "Newsletter",
+  "title": "Chapter Churn, August edition",
+  "date": "2026-08-09",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c104",
+  "chapterId": "northern-vermont",
+  "kind": "Newsletter",
+  "title": "Sprinkles, August edition",
+  "date": "2026-08-09",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c37",
+  "chapterId": "duluth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-08-11",
+  "quote": "Photos from our last social are posted on the chapter page."
+ },
+ {
+  "id": "c77",
+  "chapterId": "newark",
+  "kind": "Newsletter",
+  "title": "The Cone Report, August edition",
+  "date": "2026-08-16",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c103",
+  "chapterId": "northern-vermont",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-08-18",
+  "quote": "Thanks to everyone who came out last week. What a turnout!"
+ },
+ {
+  "id": "c17",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-08-22",
+  "quote": "A quick reminder that dues renewals open this month."
+ },
+ {
+  "id": "c144",
+  "chapterId": "wichita",
+  "kind": "Newsletter",
+  "title": "The Cone Report, August edition",
+  "date": "2026-08-22",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c38",
+  "chapterId": "duluth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-08-23",
+  "quote": "We are looking for two volunteers to help with check-in."
+ },
+ {
+  "id": "c102",
+  "chapterId": "northern-vermont",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-08-24",
+  "quote": "Our planning committee meets Thursday. All are welcome."
+ },
+ {
+  "id": "c146",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-08-24",
+  "quote": "Registration is open for our upcoming workshop."
+ },
+ {
+  "id": "c56",
+  "chapterId": "greater-rochester",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-08-25",
+  "quote": "We are looking for two volunteers to help with check-in."
+ },
+ {
+  "id": "c75",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-08-26",
+  "quote": "Mark your calendars: our next program is coming up soon."
+ },
+ {
+  "id": "c120",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Newsletter",
+  "title": "The Cone Report, August edition",
+  "date": "2026-08-27",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c145",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-08-27",
+  "quote": "Mark your calendars: our next program is coming up soon."
+ },
+ {
+  "id": "c20",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-09-01",
+  "quote": "Thanks to everyone who came out last week. What a turnout!"
+ },
+ {
+  "id": "c126",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-09-01",
+  "quote": "Photos from our last social are posted on the chapter page."
+ },
+ {
+  "id": "c127",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-09-01",
+  "quote": "Registration is open for our upcoming workshop."
+ },
+ {
+  "id": "c158",
+  "chapterId": "greater-rochester",
+  "kind": "Newsletter",
+  "title": "The Monthly Scoop, September edition",
+  "date": "2026-09-01",
+  "quote": "Our fall kickoff is coming, and we cannot wait to see you there."
+ },
+ {
+  "id": "c41",
+  "chapterId": "duluth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-09-04",
+  "quote": "Thanks to everyone who came out last week. What a turnout!"
+ },
+ {
+  "id": "c42",
+  "chapterId": "duluth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-09-05",
+  "quote": "Mark your calendars: our next program is coming up soon."
+ },
+ {
+  "id": "c107",
+  "chapterId": "northern-vermont",
+  "kind": "Newsletter",
+  "title": "The Monthly Scoop, September edition",
+  "date": "2026-09-06",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c125",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-09-06",
+  "quote": "Welcome to our newest members. Say hello at the next meeting!"
+ },
+ {
+  "id": "c108",
+  "chapterId": "northern-vermont",
+  "kind": "Newsletter",
+  "title": "The Cone Report, September edition",
+  "date": "2026-09-07",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c79",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-09-08",
+  "quote": "We are looking for two volunteers to help with check-in."
+ },
+ {
+  "id": "c149",
+  "chapterId": "wichita",
+  "kind": "Newsletter",
+  "title": "The Cone Report, September edition",
+  "date": "2026-09-08",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c21",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-09-09",
+  "quote": "Mark your calendars: our next program is coming up soon."
+ },
+ {
+  "id": "c106",
+  "chapterId": "northern-vermont",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-09-10",
+  "quote": "We are looking for two volunteers to help with check-in."
+ },
+ {
+  "id": "c148",
+  "chapterId": "wichita",
+  "kind": "Newsletter",
+  "title": "The Cone Report, September edition",
+  "date": "2026-09-10",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c150",
+  "chapterId": "wichita",
+  "kind": "Newsletter",
+  "title": "The Cone Report, September edition",
+  "date": "2026-09-10",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c124",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Newsletter",
+  "title": "The Cone Report, September edition",
+  "date": "2026-09-11",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c151",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-09-15",
+  "quote": "Welcome to our newest members. Say hello at the next meeting!"
+ },
+ {
+  "id": "c44",
+  "chapterId": "duluth",
+  "kind": "Newsletter",
+  "title": "The Monthly Scoop, September edition",
+  "date": "2026-09-16",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c45",
+  "chapterId": "duluth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-09-17",
+  "quote": "Thanks to everyone who came out last week. What a turnout!"
+ },
+ {
+  "id": "c78",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-09-18",
+  "quote": "Welcome to our newest members. Say hello at the next meeting!"
+ },
+ {
+  "id": "c80",
+  "chapterId": "newark",
+  "kind": "Newsletter",
+  "title": "The Monthly Scoop, September edition",
+  "date": "2026-09-19",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c43",
+  "chapterId": "duluth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-09-23",
+  "quote": "Our planning committee meets Thursday. All are welcome."
+ },
+ {
+  "id": "c19",
+  "chapterId": "buffalo",
+  "kind": "Newsletter",
+  "title": "The Monthly Scoop, September edition",
+  "date": "2026-09-24",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c159",
+  "chapterId": "duluth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-09-27",
+  "quote": "Thanks for a great summer. Fall planning starts now."
+ },
+ {
+  "id": "c24",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-10-04",
+  "quote": "Thanks to everyone who came out last week. What a turnout!"
+ },
+ {
+  "id": "c152",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-10-06",
+  "quote": "Photos from our last social are posted on the chapter page."
+ },
+ {
+  "id": "c22",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-10-14",
+  "quote": "Welcome to our newest members. Say hello at the next meeting!"
+ },
+ {
+  "id": "c23",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-10-16",
+  "quote": "Thanks to everyone who came out last week. What a turnout!"
+ },
+ {
+  "id": "c154",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-10-16",
+  "quote": "Our planning committee meets Thursday. All are welcome."
+ },
+ {
+  "id": "c81",
+  "chapterId": "newark",
+  "kind": "Newsletter",
+  "title": "Chapter Churn, October edition",
+  "date": "2026-10-19",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c82",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-10-21",
+  "quote": "Registration is open for our upcoming workshop."
+ },
+ {
+  "id": "c83",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-10-24",
+  "quote": "Thanks to everyone who came out last week. What a turnout!"
+ },
+ {
+  "id": "c153",
+  "chapterId": "wichita",
+  "kind": "Newsletter",
+  "title": "Chapter Churn, October edition",
+  "date": "2026-10-27",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c155",
+  "chapterId": "wichita",
+  "kind": "Newsletter",
+  "title": "Chapter Churn, November edition",
+  "date": "2026-11-07",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c26",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-11-08",
+  "quote": "Mark your calendars: our next program is coming up soon."
+ },
+ {
+  "id": "c25",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-11-09",
+  "quote": "Photos from our last social are posted on the chapter page."
+ },
+ {
+  "id": "c85",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-11-09",
+  "quote": "Mark your calendars: our next program is coming up soon."
+ },
+ {
+  "id": "c27",
+  "chapterId": "buffalo",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-11-10",
+  "quote": "Welcome to our newest members. Say hello at the next meeting!"
+ },
+ {
+  "id": "c165",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-11-12",
+  "quote": "Still smiling about our Chapter of Distinction award."
+ },
+ {
+  "id": "c157",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-11-14",
+  "quote": "A quick reminder that dues renewals open this month."
+ },
+ {
+  "id": "c156",
+  "chapterId": "wichita",
+  "kind": "Newsletter",
+  "title": "The Cone Report, November edition",
+  "date": "2026-11-17",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c160",
+  "chapterId": "duluth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-11-18",
+  "quote": "Message the chapter desk if you can help."
+ },
+ {
+  "id": "c86",
+  "chapterId": "newark",
+  "kind": "Newsletter",
+  "title": "Sprinkles, November edition",
+  "date": "2026-11-19",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c162",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-11-19",
+  "quote": "Thank you for a lovely market day. More to come this winter."
+ },
+ {
+  "id": "c164",
+  "chapterId": "northern-vermont",
+  "kind": "Newsletter",
+  "title": "The Cone Report, November edition",
+  "date": "2026-11-19",
+  "quote": "Catch up on the latest 'scoop'!"
+ },
+ {
+  "id": "c84",
+  "chapterId": "newark",
+  "kind": "Newsletter",
+  "title": "The Cone Report, November edition",
+  "date": "2026-11-24",
+  "quote": "News from your chapter, upcoming programs and member spotlights."
+ },
+ {
+  "id": "c166",
+  "chapterId": "wichita",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-12-01",
+  "quote": "Setup crew needed 4:45 p.m."
+ },
+ {
+  "id": "c167",
+  "chapterId": "newark",
+  "kind": "Newsletter",
+  "title": "Chapter Churn, December edition",
+  "date": "2026-12-01",
+  "quote": "Holiday pint swap on Dec 19. Bring a pint, take a pint."
+ },
+ {
+  "id": "c163",
+  "chapterId": "virginia-commonwealth",
+  "kind": "Newsletter",
+  "title": "Sprinkles, December edition",
+  "date": "2026-12-02",
+  "quote": "Join us for the Holiday pint swap on Dec 15."
+ },
+ {
+  "id": "c161",
+  "chapterId": "duluth",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-12-03",
+  "quote": "Opening-day readiness is next week. Bring a friend!"
+ },
+ {
+  "id": "c87",
+  "chapterId": "newark",
+  "kind": "Chapter message",
+  "title": "Message to members",
+  "date": "2026-12-04",
+  "quote": "Thanks to everyone who came out last week. What a turnout!"
+ }
+]

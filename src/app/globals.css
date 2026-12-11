@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@import "@fontsource-variable/fraunces/opsz.css";
+
+/* Brand palette from the Aurelle brand handoff. Yellow is fill only, never text. */
+@theme {
+  --color-cream: #fff3c2;
+  --color-yellow: #ffd500;
+  --color-coral: #ff8470;
+  --color-orchid: #c4456f;
+  --color-orchid-dark: #a6335b;
+  --color-plum: #561840;
+  --color-ink: #2a1626;
+  --color-muted: #6b5566;
+  --color-coral-dark: #a8392a;
+  --color-teal: #17695f;
+  --color-paper: #faf7f2;
+  --color-line: #e8dfe3;
+
+  --font-display: "Fraunces Variable", Georgia, "Times New Roman", serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* Nothing in this app renders under 16px, so the small sizes are pinned to 16px. */
+  --text-xs: 1rem;
+  --text-xs--line-height: 1.5rem;
+  --text-sm: 1rem;
+  --text-sm--line-height: 1.5rem;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+  font-variation-settings: "opsz" 144;
+  color: var(--color-plum);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-orchid-dark);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.sr-only-table {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+  .print-page {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    max-width: none !important;
+  }
+  @page {
+    margin: 16mm;
+  }
+}

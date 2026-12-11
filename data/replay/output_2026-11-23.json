@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "as_of_date": "2026-11-23",
+ "run_id": 3,
+ "chapters": [
+  {
+   "chapter_id": "newark",
+   "flags": [
+    {
+     "flag_type": "EVENT_LOW_PROMOTION",
+     "summary": "The event \"Newark: Better market days\" is coming up and the page shows little or no related communication.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/newark",
+       "quote": "Newark: Better market days"
+      }
+     ],
+     "event_title": "Newark: Better market days"
+    },
+    {
+     "flag_type": "EVENT_LOW_PROMOTION",
+     "summary": "The event \"Newark: Community freezer pantry\" is coming up and the page shows little or no related communication.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/newark",
+       "quote": "Newark: Community freezer pantry"
+      }
+     ],
+     "event_title": "Newark: Community freezer pantry"
+    },
+    {
+     "flag_type": "ONLINE_PRESENCE",
+     "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/newark",
+       "quote": "ICAA · Newark CHAPTER"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter_id": "buffalo",
+   "flags": [
+    {
+     "flag_type": "EVENT_CANCELLED_POSTPONED",
+     "summary": "The event \"Buffalo: Welcoming every guest — Postponed (new date to be announced)\" is labelled cancelled or postponed on the chapter page.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/buffalo",
+       "quote": "Buffalo: Welcoming every guest — Postponed (new date to be announced)"
+      }
+     ],
+     "event_title": "Buffalo: Welcoming every guest — Postponed (new date to be announced)"
+    },
+    {
+     "flag_type": "LEADERSHIP",
+     "summary": "The leadership listing needs a look: Open roles listed: Treasurer.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/buffalo",
+       "quote": " Treasurer Vacant position"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter_id": "wichita",
+   "flags": [
+    {
+     "flag_type": "EVENT_CANCELLED_POSTPONED",
+     "summary": "The event \"Wichita: Packaging with purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/wichita",
+       "quote": "Wichita: Packaging with purpose — Cancelled"
+      }
+     ],
+     "event_title": "Wichita: Packaging with purpose — Cancelled"
+    },
+    {
+     "flag_type": "ACHIEVEMENT",
+     "summary": "A recent chapter message mentions an award or milestone.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/wichita",
+       "quote": "Still smiling about our Chapter of Distinction award."
+      }
+     ]
+    },
+    {
+     "flag_type": "ASSISTANCE_REQUEST",
+     "summary": "A recent chapter message asks readers for help.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/wichita",
+       "quote": "Setup crew needed 4:45 p.m."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter_id": "madison",
+   "flags": [
+    {
+     "flag_type": "NO_UPCOMING_EVENT",
+     "summary": "No upcoming event is listed on the chapter page.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/madison",
+       "quote": "No upcoming events are currently listed."
+      }
+     ]
+    },
+    {
+     "flag_type": "DATE_FORMAT",
+     "summary": "Newsletter dates are fiscal-quarter labels that cannot be read as calendar dates; no date was assumed.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/madison",
+       "quote": "FY 2023 Q1"
+      }
+     ]
+    },
+    {
+     "flag_type": "LEADERSHIP",
+     "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/madison",
+       "quote": "Term: Jul 1, 2021 – Jun 30, 2023"
+      }
+     ]
+    },
+    {
+     "flag_type": "ONLINE_PRESENCE",
+     "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/madison",
+       "quote": "ICAA · Madison CHAPTER"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter_id": "north-dakota",
+   "flags": [
+    {
+     "flag_type": "NO_UPCOMING_EVENT",
+     "summary": "No upcoming event is listed on the chapter page.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/north-dakota",
+       "quote": "0, 2023 View all leadership Upcoming Events Event dates are not currently listed."
+      }
+     ]
+    },
+    {
+     "flag_type": "NO_RECENT_COMMS",
+     "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/north-dakota",
+       "quote": "The North Dakota Scoop News from your chapter"
+      }
+     ]
+    },
+    {
+     "flag_type": "LEADERSHIP",
+     "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/north-dakota",
+       "quote": "Term: Jul 1, 2021 – Jun 30, 2023"
+      }
+     ]
+    },
+    {
+     "flag_type": "ONLINE_PRESENCE",
+     "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/north-dakota",
+       "quote": "ICAA · North Dakota CHAPTER"
+      }
+     ]
+    },
+    {
+     "flag_type": "MEMBERSHIP_RECOGNITION",
+     "summary": "New members in the last 30 days are a large share of total membership.",
+     "evidence": [
+      {
+       "type": "membership",
+       "snapshot_date": "2026-11-23",
+       "total_membership": 105,
+       "new_members_30d": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter_id": "colorado-springs",
+   "flags": [
+    {
+     "flag_type": "NO_UPCOMING_EVENT",
+     "summary": "No upcoming event is listed on the chapter page.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/colorado-springs",
+       "quote": "No upcoming events are currently listed."
+      }
+     ]
+    },
+    {
+     "flag_type": "NO_RECENT_COMMS",
+     "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/colorado-springs",
+       "quote": "Published Jan 1, 2024"
+      }
+     ]
+    },
+    {
+     "flag_type": "LEADERSHIP",
+     "summary": "The leadership listing needs a look: No named leaders on the roster.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/colorado-springs",
+       "quote": "Chapter Leadership Leadership information is not currently listed. Upcoming Events No upcoming events are currently li"
+      }
+     ]
+    },
+    {
+     "flag_type": "ONLINE_PRESENCE",
+     "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/colorado-springs",
+       "quote": "ICAA · Colorado Springs CHAPTER"
+      }
+     ]
+    },
+    {
+     "flag_type": "MEMBERSHIP_SUPPORT",
+     "summary": "Total membership is down and no new members joined in the last 30 days.",
+     "evidence": [
+      {
+       "type": "membership",
+       "snapshot_date": "2026-11-23",
+       "total_membership": 61,
+       "new_members_30d": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter_id": "greater-rochester",
+   "flags": [
+    {
+     "flag_type": "NO_RECENT_COMMS",
+     "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/greater-rochester",
+       "quote": "Published Sep 1, 2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter_id": "duluth",
+   "flags": [
+    {
+     "flag_type": "LEADERSHIP",
+     "summary": "The leadership listing needs a look: Open roles listed: Early Careers Coordinator, Education Co-chair, Outreach Coordinator.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/duluth",
+       "quote": "chair Vacant position"
+      }
+     ]
+    },
+    {
+     "flag_type": "ASSISTANCE_REQUEST",
+     "summary": "A recent chapter message asks readers for help.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/duluth",
+       "quote": "Message the chapter desk if you can help."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter_id": "northern-vermont",
+   "flags": [
+    {
+     "flag_type": "LEADERSHIP",
+     "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/northern-vermont",
+       "quote": "Term: Jul 1, 2021 – Jun 30, 2023"
+      }
+     ]
+    },
+    {
+     "flag_type": "ONLINE_PRESENCE",
+     "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/northern-vermont",
+       "quote": "ICAA · Northern Vermont CHAPTER"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter_id": "virginia-commonwealth",
+   "flags": [
+    {
+     "flag_type": "LEADERSHIP",
+     "summary": "The leadership listing needs a look: No named leaders on the roster.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/virginia-commonwealth",
+       "quote": "Chapter Leadership Chapter President Name not provided Additional leadership position Details not provided Upcoming Ev"
+      }
+     ]
+    },
+    {
+     "flag_type": "ONLINE_PRESENCE",
+     "summary": "The chapter page does not show a working way to reach the chapter online: A listed link does not load.",
+     "evidence": [
+      {
+       "type": "quote",
+       "url": "http://127.0.0.1:3100/chapters/virginia-commonwealth",
+       "quote": "ICAA · Virginia Commonwealth CHAPTER"
+      },
+      {
+       "type": "link_check",
+       "kind": "linkedin",
+       "value": "/social/virginia-commonwealth-linkedin",
+       "is_working": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "drafts": [
+  {
+   "chapter_id": "buffalo",
+   "flag_type": "LEADERSHIP",
+   "recipient": "chapter-buffalo@example.org",
+   "subject": "Buffalo: Treasurer role",
+   "body": "DRAFT FOR ICAA STAFF REVIEW - NOT SENT\n\nHello Buffalo team,\n\nYour leadership listing shows the Treasurer position as vacant. Is there anything national can do to help you find a volunteer, such as a short call for volunteers we could share? Thank you for everything your team does.\n\nWarmly,\nICAA chapter services",
+   "status": "Pending Review"
+  },
+  {
+   "chapter_id": "duluth",
+   "flag_type": "ASSISTANCE_REQUEST",
+   "recipient": "chapter-duluth@example.org",
+   "subject": "Duluth: your message asking for help",
+   "body": "DRAFT FOR ICAA STAFF REVIEW - NOT SENT\n\nHello Duluth team,\n\nWe saw your message that says, \"Message the chapter desk if you can help.\" We would be glad to help you spread the word or find volunteers. What would be most useful right now?\n\nWarmly,\nICAA chapter services",
+   "status": "Pending Review"
+  },
+  {
+   "chapter_id": "wichita",
+   "flag_type": "EVENT_CANCELLED_POSTPONED",
+   "recipient": "chapter-wichita@example.org",
+   "subject": "Wichita: Packaging with purpose",
+   "body": "DRAFT FOR ICAA STAFF REVIEW - NOT SENT\n\nHello Wichita team,\n\nWe noticed \"Wichita: Packaging with purpose — Cancelled\" is still on your calendar for Dec 10. If it is cancelled, would you like us to help you update or remove the listing?\n\nWarmly,\nICAA chapter services",
+   "status": "Pending Review"
+  },
+  {
+   "chapter_id": "newark",
+   "flag_type": "EVENT_LOW_PROMOTION",
+   "recipient": "staff@example.org",
+   "subject": "Newark: help promoting Community freezer pantry",
+   "body": "DRAFT FOR ICAA STAFF REVIEW - NOT SENT\n\nStaff note, not for the chapter.\n\nThe event \"Newark: Community freezer pantry\" is coming up, and no recent message or newsletter on the page mentions it. The only newsletter on this topic is from November 2025. The Newark page shows no contact email. Please look up a current Newark volunteer contact in our own records before offering to share the event.\n\nMESSAGE TO COPY (add the greeting and recipient):\n\nWe saw \"Newark: Community freezer pantry\" on your calendar and would love to help it reach more members. Would a short note in a national channel be useful?\n\nWarmly,\nICAA chapter services",
+   "status": "Pending Review"
+  }
+ ],
+ "exceptions": [
+  {
+   "chapter_id": "madison",
+   "note": "Newsletter dates are fiscal-quarter labels (for example FY 2022 Q1); dates were not guessed."
+  }
+ ]
+}
