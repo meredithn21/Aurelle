@@ -27,7 +27,7 @@ export default function ReviewClient({ id }: { id: string }) {
 
   if (!flag || !draft) {
     return (
-      <Card title="We couldn't find that draft">
+      <Card title="We Couldn't Find That Draft">
         <Link href="/" className={btn.primary}>
           Back to Home
         </Link>
@@ -114,7 +114,7 @@ export default function ReviewClient({ id }: { id: string }) {
         </Card>
 
         <div className="space-y-6">
-          <Card title="Why this was flagged">
+          <Card title="Why This Was Flagged">
             <p>{WHY[flag.type] ?? flag.summary}</p>
           </Card>
           <Card title="Evidence">
@@ -134,7 +134,7 @@ export default function ReviewClient({ id }: { id: string }) {
           </Card>
           {draft.staffNote && (
             <section className="rounded-2xl border border-line bg-[#f1eef0] p-6">
-              <h2 className="mb-2 text-xl font-semibold">For staff</h2>
+              <h2 className="mb-2 text-xl font-semibold">For Staff</h2>
               <p className="text-ink">{draft.staffNote}</p>
               <p className="mt-2 text-muted">Not part of the email.</p>
             </section>
@@ -144,7 +144,7 @@ export default function ReviewClient({ id }: { id: string }) {
 
       <SourceViewer evidence={source} onClose={() => setSource(null)} />
 
-      <Modal open={dialog === "inaccurate"} onClose={() => setDialog(null)} title="Flag as inaccurate">
+      <Modal open={dialog === "inaccurate"} onClose={() => setDialog(null)} title="Flag as Inaccurate">
         {reported ? (
           <div className="space-y-4">
             <p className="text-lg">Thank you for reporting this! Aurelle staff will review it.</p>
@@ -177,7 +177,7 @@ export default function ReviewClient({ id }: { id: string }) {
         )}
       </Modal>
 
-      <Modal open={dialog === "dismiss"} onClose={() => setDialog(null)} title="Dismiss this item?">
+      <Modal open={dialog === "dismiss"} onClose={() => setDialog(null)} title="Dismiss This Item?">
         <form
           className="space-y-4"
           onSubmit={(e) => {

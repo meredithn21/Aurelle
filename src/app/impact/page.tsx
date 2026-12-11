@@ -17,13 +17,13 @@ export default function ImpactPage() {
         </Link>
       </div>
       <Tiles data={data} />
-      <Card title="Check-ins sent by month">
+      <Card title="Check-Ins Sent by Month">
         <CheckinsChart monthly={data.monthly} />
       </Card>
-      <Card title="Chapters with a check-in">
+      <Card title="Chapters with a Check-In">
         <ChaptersChart monthly={data.monthly} />
       </Card>
-      <Card title="Re-engaged chapters">
+      <Card title="Re-Engaged Chapters">
         <p className="-mt-2 mb-3 text-muted">After a check-in, these chapters had new activity within the following 30 days.</p>
         <div className="max-h-[420px] overflow-y-auto pr-2">
           <ReengagedList data={data} />

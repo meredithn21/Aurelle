@@ -62,7 +62,7 @@ function OpenItems({ id }: { id: string }) {
   const open = openItems.filter((f) => f.chapterId === id);
   const snoozed = snoozedItems.filter((f) => f.chapterId === id);
   return (
-    <Card title="Open items" className="lg:sticky lg:top-6">
+    <Card title="Open Items" className="lg:sticky lg:top-6">
       {open.length === 0 ? (
         <Empty>No open items. All caught up here!</Empty>
       ) : (
@@ -162,7 +162,7 @@ function Leaders({ id }: { id: string }) {
     return { text: "Current term", tone: "teal" as const };
   };
   return (
-    <Card title="Leaders and terms">
+    <Card title="Leaders and Terms">
       <table className="w-full text-left">
         <thead className="border-b-2 border-line">
           <tr>
@@ -205,7 +205,7 @@ function Events({ id }: { id: string }) {
 
   return (
     <div className="grid gap-6 2xl:grid-cols-[1.4fr_1fr]">
-      <Card title="Upcoming events">
+      <Card title="Upcoming Events">
         {upcoming.length === 0 ? (
           <Empty>No upcoming events are listed right now. A good excuse to ask what&apos;s next!</Empty>
         ) : (
@@ -226,7 +226,7 @@ function Events({ id }: { id: string }) {
                       </span>
                     </summary>
                     <div className="border-t border-line p-4">
-                      <h3 className="mb-2 text-xl font-semibold">Event mentions</h3>
+                      <h3 className="mb-2 text-xl font-semibold">Event Mentions</h3>
                       {mentions.length === 0 ? (
                         <Empty>No recent mentions yet. A little promotion could help!</Empty>
                       ) : (
@@ -252,7 +252,7 @@ function Events({ id }: { id: string }) {
           </ul>
         )}
       </Card>
-      <Card title="Past events">
+      <Card title="Past Events">
         {past.length === 0 ? (
           <Empty>No past events on record this year.</Empty>
         ) : (
@@ -285,7 +285,7 @@ function AddEvidence({ onSave }: { onSave: (m: Omit<Mention, "id">) => void }) {
         setQuote("");
       }}
     >
-      <h4 className="font-semibold text-plum">Add evidence</h4>
+      <h4 className="font-semibold text-plum">Add Evidence</h4>
       <div className="grid gap-3 md:grid-cols-2">
         <Field label="Source type">
           <select className={inputCls} value={sourceType} onChange={(e) => setSourceType(e.target.value)}>
@@ -318,7 +318,7 @@ function Notes({ id }: { id: string }) {
 
   return (
     <div className="grid gap-6 2xl:grid-cols-[1.4fr_1fr]">
-      <Card title="Staff notes">
+      <Card title="Staff Notes">
         {notes.length === 0 ? (
           <Empty>No notes yet. Jot down anything future-you will thank you for.</Empty>
         ) : (
@@ -370,7 +370,7 @@ function Notes({ id }: { id: string }) {
           </ul>
         )}
       </Card>
-      <Card title="Add a note">
+      <Card title="Add a Note">
         <form
           className="space-y-3"
           onSubmit={(e) => {

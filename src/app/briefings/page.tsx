@@ -37,7 +37,7 @@ export default function BriefingsPage() {
       <Tabs
         tabs={[
           { id: "briefings", label: "Briefings" },
-          { id: "log", label: "Contact log" },
+          { id: "log", label: "Contact Log" },
         ]}
         active={tab}
         onChange={setTab}
@@ -95,12 +95,12 @@ function BriefingsTab() {
   return (
     <div className="space-y-6">
       <div className="grid gap-6 lg:grid-cols-2">
-        <Card title="Accuracy over time">
+        <Card title="Accuracy Over Time">
           <p className="-mt-2 mb-3 text-muted">Share of suggestions not flagged as inaccurate. If a week drops under 90%, we pause and check the rules.</p>
           <Sparkline values={[...rows].reverse().map((r) => r.accuracy)} dates={[...rows].reverse().map((r) => r.b.date)} />
         </Card>
         <Card
-          title="Flags by type"
+          title="Flags by Type"
           action={
             <label className="flex items-center gap-2">
               <span className="text-muted">Range</span>
@@ -126,19 +126,19 @@ function BriefingsTab() {
         </Card>
       </div>
 
-      <Card title="Every Monday briefing">
+      <Card title="Every Monday Briefing">
         <p className="-mt-2 mb-4 text-muted">Suggestions made = actions taken + dismissed + snoozed + still open. Select a Monday to open its email.</p>
         <div className="overflow-x-auto">
           <table className="w-full text-left">
             <thead className="border-b-2 border-line">
               <tr>
                 <th className="px-3 py-2">Monday</th>
-                <th className="px-3 py-2">Suggestions made</th>
-                <th className="px-3 py-2">Actions taken</th>
+                <th className="px-3 py-2">Suggestions Made</th>
+                <th className="px-3 py-2">Actions Taken</th>
                 <th className="px-3 py-2">Dismissed</th>
                 <th className="px-3 py-2">Snoozed</th>
-                <th className="px-3 py-2">Still open</th>
-                <th className="px-3 py-2">Flagged inaccurate</th>
+                <th className="px-3 py-2">Still Open</th>
+                <th className="px-3 py-2">Flagged Inaccurate</th>
                 <th className="px-3 py-2">Accuracy</th>
               </tr>
             </thead>
@@ -189,18 +189,18 @@ function Sparkline({ values, dates }: { values: number[]; dates: string[] }) {
         <text x={W - 16} y={y(90) + 20} textAnchor="end" fontSize="16" fill="#a8392a">
           90% pause line
         </text>
-        <text x="34" y={y(100) + 6} textAnchor="end" fontSize="16" fill="#6b5566">
+        <text x="34" y={y(100) + 6} textAnchor="end" fontSize="16" fill="#7a6574">
           100
         </text>
-        <text x="34" y={y(80) + 6} textAnchor="end" fontSize="16" fill="#6b5566">
+        <text x="34" y={y(80) + 6} textAnchor="end" fontSize="16" fill="#7a6574">
           80
         </text>
         <polyline points={pts} fill="none" stroke="#561840" strokeWidth="3" />
         <circle cx={x(values.length - 1)} cy={y(Math.max(lo, latest))} r="5" fill="#561840" />
-        <text x="40" y={H - 4} fontSize="16" fill="#6b5566">
+        <text x="40" y={H - 4} fontSize="16" fill="#7a6574">
           {fmtDate(dates[0])}
         </text>
-        <text x={W - 16} y={H - 4} textAnchor="end" fontSize="16" fill="#6b5566">
+        <text x={W - 16} y={H - 4} textAnchor="end" fontSize="16" fill="#7a6574">
           {fmtDate(dates[dates.length - 1])}
         </text>
       </svg>
@@ -245,7 +245,7 @@ function BriefingEmail({ row }: { row: Row }) {
           ))}
         </div>
         <section>
-          <h3 className="mb-2 text-xl font-semibold">Coming up</h3>
+          <h3 className="mb-2 text-xl font-semibold">Coming Up</h3>
           {comingUp.length === 0 ? (
             <p className="text-muted">No chapter events in the next two weeks.</p>
           ) : (
@@ -287,7 +287,7 @@ function BriefingEmail({ row }: { row: Row }) {
         </section>
         {noted.length > 0 && (
           <section className="border-t border-line pt-4">
-            <h3 className="mb-2 text-xl font-semibold">Noted, not acted on</h3>
+            <h3 className="mb-2 text-xl font-semibold">Noted, Not Acted On</h3>
             <ul className="space-y-1">
               {noted.map((n, i) => (
                 <li key={i}>
@@ -311,7 +311,7 @@ function ContactLog() {
   const list = contacts.filter((c) => filter === "all" || c.chapterId === filter);
   return (
     <Card
-      title="Contact log"
+      title="Contact Log"
       action={
         <div className="flex flex-wrap items-center gap-3">
           <label className="flex items-center gap-2">

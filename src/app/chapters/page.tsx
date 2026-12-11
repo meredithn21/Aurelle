@@ -61,9 +61,9 @@ export default function ChaptersPage() {
             <thead className="border-b-2 border-line">
               <tr>
                 {header("name", "Chapter")}
-                {header("open", "Open items")}
-                {header("contacted", "Last contacted")}
-                {header("activity", "Activity, last 90 days")}
+                {header("open", "Open Items")}
+                {header("contacted", "Last Contacted")}
+                {header("activity", "Activity, Last 90 Days")}
               </tr>
             </thead>
             <tbody className="divide-y divide-line">

@@ -2,7 +2,7 @@
  {
   "id": "e227",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Scoop shop tour",
+  "title": "Virginia Commonwealth: Scoop Shop Tour",
   "date": "2026-01-08",
   "status": "scheduled",
   "lowPromotion": false,
@@ -26,7 +26,7 @@
  {
   "id": "e214",
   "chapterId": "north-dakota",
-  "title": "North Dakota: Waffle cone workshop",
+  "title": "North Dakota: Waffle Cone Workshop",
   "date": "2026-01-09",
   "status": "scheduled",
   "lowPromotion": false,
@@ -57,7 +57,7 @@
  {
   "id": "e197",
   "chapterId": "newark",
-  "title": "Newark: Scoop shop tour",
+  "title": "Newark: Scoop Shop Tour",
   "date": "2026-01-16",
   "status": "scheduled",
   "lowPromotion": false,
@@ -81,7 +81,7 @@
  {
   "id": "e184",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Flavor pairing night",
+  "title": "Greater Rochester: Flavor Pairing Night",
   "date": "2026-01-18",
   "status": "scheduled",
   "lowPromotion": false,
@@ -112,7 +112,7 @@
  {
   "id": "e239",
   "chapterId": "wichita",
-  "title": "Wichita: Kickoff mixer",
+  "title": "Wichita: Kickoff Mixer",
   "date": "2026-01-20",
   "status": "scheduled",
   "lowPromotion": false,
@@ -136,7 +136,7 @@
  {
   "id": "e169",
   "chapterId": "duluth",
-  "title": "Duluth: Sundae science night",
+  "title": "Duluth: Sundae Science Night",
   "date": "2026-01-21",
   "status": "scheduled",
   "lowPromotion": false,
@@ -160,7 +160,7 @@
  {
   "id": "e764",
   "chapterId": "wichita",
-  "title": "Wichita: Scoop social",
+  "title": "Wichita: Scoop Social",
   "date": "2026-01-21",
   "status": "scheduled",
   "lowPromotion": false,
@@ -169,7 +169,7 @@
  {
   "id": "e760",
   "chapterId": "wichita",
-  "title": "Wichita: Scoop social",
+  "title": "Wichita: Scoop Social",
   "date": "2026-01-23",
   "status": "scheduled",
   "lowPromotion": false,
@@ -178,7 +178,7 @@
  {
   "id": "e153",
   "chapterId": "buffalo",
-  "title": "Buffalo: Dairy farm field day",
+  "title": "Buffalo: Dairy Farm Field Day",
   "date": "2026-01-24",
   "status": "scheduled",
   "lowPromotion": false,
@@ -202,7 +202,7 @@
  {
   "id": "e759",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Board check-in call",
+  "title": "Greater Rochester: Board Check-In Call",
   "date": "2026-01-24",
   "status": "scheduled",
   "lowPromotion": false,
@@ -211,7 +211,7 @@
  {
   "id": "e761",
   "chapterId": "wichita",
-  "title": "Wichita: Scoop social",
+  "title": "Wichita: Scoop Social",
   "date": "2026-01-24",
   "status": "scheduled",
   "lowPromotion": false,
@@ -220,7 +220,7 @@
  {
   "id": "e763",
   "chapterId": "newark",
-  "title": "Newark: Scoop social",
+  "title": "Newark: Scoop Social",
   "date": "2026-01-30",
   "status": "scheduled",
   "lowPromotion": false,
@@ -229,7 +229,7 @@
  {
   "id": "e762",
   "chapterId": "madison",
-  "title": "Madison: Coffee and catch-up",
+  "title": "Madison: Coffee and Catch-Up",
   "date": "2026-02-02",
   "status": "scheduled",
   "lowPromotion": false,
@@ -238,7 +238,7 @@
  {
   "id": "e216",
   "chapterId": "northern-vermont",
-  "title": "Northern Vermont: New member coffee",
+  "title": "Northern Vermont: New Member Coffee",
   "date": "2026-02-03",
   "status": "scheduled",
   "lowPromotion": false,
@@ -262,7 +262,7 @@
  {
   "id": "e170",
   "chapterId": "duluth",
-  "title": "Duluth: Kickoff mixer",
+  "title": "Duluth: Kickoff Mixer",
   "date": "2026-02-04",
   "status": "scheduled",
   "lowPromotion": false,
@@ -293,7 +293,7 @@
  {
   "id": "e228",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Holiday pint swap",
+  "title": "Virginia Commonwealth: Holiday Pint Swap",
   "date": "2026-02-05",
   "status": "scheduled",
   "lowPromotion": false,
@@ -324,7 +324,7 @@
  {
   "id": "e185",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: New member coffee",
+  "title": "Greater Rochester: New Member Coffee",
   "date": "2026-02-06",
   "status": "scheduled",
   "lowPromotion": false,
@@ -355,7 +355,7 @@
  {
   "id": "e199",
   "chapterId": "newark",
-  "title": "Newark: Scoop shop tour",
+  "title": "Newark: Scoop Shop Tour",
   "date": "2026-02-06",
   "status": "scheduled",
   "lowPromotion": false,
@@ -379,7 +379,7 @@
  {
   "id": "e171",
   "chapterId": "duluth",
-  "title": "Duluth: New member coffee",
+  "title": "Duluth: New Member Coffee",
   "date": "2026-02-07",
   "status": "scheduled",
   "lowPromotion": false,
@@ -410,7 +410,7 @@
  {
   "id": "e765",
   "chapterId": "madison",
-  "title": "Madison: Scoop social",
+  "title": "Madison: Scoop Social",
   "date": "2026-02-10",
   "status": "scheduled",
   "lowPromotion": false,
@@ -419,7 +419,7 @@
  {
   "id": "e766",
   "chapterId": "madison",
-  "title": "Madison: Board check-in call",
+  "title": "Madison: Board Check-In Call",
   "date": "2026-02-13",
   "status": "scheduled",
   "lowPromotion": false,
@@ -428,7 +428,7 @@
  {
   "id": "e198",
   "chapterId": "newark",
-  "title": "Newark: Back-to-school scoop social",
+  "title": "Newark: Back-to-School Scoop Social",
   "date": "2026-02-15",
   "status": "scheduled",
   "lowPromotion": false,
@@ -459,7 +459,7 @@
  {
   "id": "e240",
   "chapterId": "wichita",
-  "title": "Wichita: Kickoff mixer",
+  "title": "Wichita: Kickoff Mixer",
   "date": "2026-02-17",
   "status": "scheduled",
   "lowPromotion": false,
@@ -490,7 +490,7 @@
  {
   "id": "e767",
   "chapterId": "duluth",
-  "title": "Duluth: Scoop social",
+  "title": "Duluth: Scoop Social",
   "date": "2026-02-22",
   "status": "scheduled",
   "lowPromotion": false,
@@ -499,7 +499,7 @@
  {
   "id": "e154",
   "chapterId": "buffalo",
-  "title": "Buffalo: Flavor pairing night",
+  "title": "Buffalo: Flavor Pairing Night",
   "date": "2026-02-23",
   "status": "scheduled",
   "lowPromotion": false,
@@ -516,7 +516,7 @@
  {
   "id": "e241",
   "chapterId": "wichita",
-  "title": "Wichita: Spring churn social",
+  "title": "Wichita: Spring Churn Social",
   "date": "2026-02-23",
   "status": "scheduled",
   "lowPromotion": false,
@@ -533,7 +533,7 @@
  {
   "id": "e195",
   "chapterId": "madison",
-  "title": "Madison: Kickoff mixer",
+  "title": "Madison: Kickoff Mixer",
   "date": "2026-02-25",
   "status": "scheduled",
   "lowPromotion": false,
@@ -564,7 +564,7 @@
  {
   "id": "e768",
   "chapterId": "buffalo",
-  "title": "Buffalo: Scoop social",
+  "title": "Buffalo: Scoop Social",
   "date": "2026-02-26",
   "status": "scheduled",
   "lowPromotion": false,
@@ -573,7 +573,7 @@
  {
   "id": "e770",
   "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Board check-in call",
+  "title": "Northern Vermont: Board Check-In Call",
   "date": "2026-03-01",
   "status": "scheduled",
   "lowPromotion": false,
@@ -582,7 +582,7 @@
  {
   "id": "e769",
   "chapterId": "duluth",
-  "title": "Duluth: Member welcome social",
+  "title": "Duluth: Member Welcome Social",
   "date": "2026-03-03",
   "status": "scheduled",
   "lowPromotion": false,
@@ -591,7 +591,7 @@
  {
   "id": "e187",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Dairy farm field day",
+  "title": "Greater Rochester: Dairy Farm Field Day",
   "date": "2026-03-12",
   "status": "scheduled",
   "lowPromotion": false,
@@ -622,7 +622,7 @@
  {
   "id": "e217",
   "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Spring churn social",
+  "title": "Northern Vermont: Spring Churn Social",
   "date": "2026-03-12",
   "status": "scheduled",
   "lowPromotion": false,
@@ -646,7 +646,7 @@
  {
   "id": "e172",
   "chapterId": "duluth",
-  "title": "Duluth: Summer cone crawl",
+  "title": "Duluth: Summer Cone Crawl",
   "date": "2026-03-15",
   "status": "scheduled",
   "lowPromotion": false,
@@ -670,7 +670,7 @@
  {
   "id": "e196",
   "chapterId": "madison",
-  "title": "Madison: Scoop shop tour",
+  "title": "Madison: Scoop Shop Tour",
   "date": "2026-03-15",
   "status": "scheduled",
   "lowPromotion": false,
@@ -694,7 +694,7 @@
  {
   "id": "e186",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Spring churn social",
+  "title": "Greater Rochester: Spring Churn Social",
   "date": "2026-03-17",
   "status": "scheduled",
   "lowPromotion": false,
@@ -725,7 +725,7 @@
  {
   "id": "e155",
   "chapterId": "buffalo",
-  "title": "Buffalo: Small business clinic",
+  "title": "Buffalo: Small Business Clinic",
   "date": "2026-03-21",
   "status": "scheduled",
   "lowPromotion": false,
@@ -749,7 +749,7 @@
  {
   "id": "e200",
   "chapterId": "newark",
-  "title": "Newark: Back-to-school scoop social",
+  "title": "Newark: Back-to-School Scoop Social",
   "date": "2026-03-21",
   "status": "scheduled",
   "lowPromotion": false,
@@ -780,7 +780,7 @@
  {
   "id": "e229",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Spring churn social",
+  "title": "Virginia Commonwealth: Spring Churn Social",
   "date": "2026-03-21",
   "status": "scheduled",
   "lowPromotion": false,
@@ -811,7 +811,7 @@
  {
   "id": "e215",
   "chapterId": "north-dakota",
-  "title": "North Dakota: Food safety refresher",
+  "title": "North Dakota: Food Safety Refresher",
   "date": "2026-03-24",
   "status": "scheduled",
   "lowPromotion": false,
@@ -835,7 +835,7 @@
  {
   "id": "e242",
   "chapterId": "wichita",
-  "title": "Wichita: Food safety refresher",
+  "title": "Wichita: Food Safety Refresher",
   "date": "2026-03-24",
   "status": "scheduled",
   "lowPromotion": false,
@@ -859,7 +859,7 @@
  {
   "id": "e201",
   "chapterId": "newark",
-  "title": "Newark: Holiday pint swap",
+  "title": "Newark: Holiday Pint Swap",
   "date": "2026-03-25",
   "status": "scheduled",
   "lowPromotion": false,
@@ -876,7 +876,7 @@
  {
   "id": "e173",
   "chapterId": "duluth",
-  "title": "Duluth: Scoop shop tour",
+  "title": "Duluth: Scoop Shop Tour",
   "date": "2026-03-26",
   "status": "scheduled",
   "lowPromotion": false,
@@ -907,7 +907,7 @@
  {
   "id": "e243",
   "chapterId": "wichita",
-  "title": "Wichita: New member coffee",
+  "title": "Wichita: New Member Coffee",
   "date": "2026-03-26",
   "status": "scheduled",
   "lowPromotion": false,
@@ -931,7 +931,7 @@
  {
   "id": "e772",
   "chapterId": "colorado-springs",
-  "title": "Colorado Springs: Board check-in call",
+  "title": "Colorado Springs: Board Check-In Call",
   "date": "2026-04-03",
   "status": "scheduled",
   "lowPromotion": false,
@@ -940,7 +940,7 @@
  {
   "id": "e231",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Spring churn social",
+  "title": "Virginia Commonwealth: Spring Churn Social",
   "date": "2026-04-04",
   "status": "scheduled",
   "lowPromotion": false,
@@ -964,7 +964,7 @@
  {
   "id": "e771",
   "chapterId": "duluth",
-  "title": "Duluth: Member welcome social",
+  "title": "Duluth: Member Welcome Social",
   "date": "2026-04-04",
   "status": "scheduled",
   "lowPromotion": false,
@@ -973,7 +973,7 @@
  {
   "id": "e202",
   "chapterId": "newark",
-  "title": "Newark: New member coffee",
+  "title": "Newark: New Member Coffee",
   "date": "2026-04-06",
   "status": "scheduled",
   "lowPromotion": false,
@@ -990,7 +990,7 @@
  {
   "id": "e157",
   "chapterId": "buffalo",
-  "title": "Buffalo: Back-to-school scoop social",
+  "title": "Buffalo: Back-to-School Scoop Social",
   "date": "2026-04-07",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1021,7 +1021,7 @@
  {
   "id": "e203",
   "chapterId": "newark",
-  "title": "Newark: Frozen custard 101",
+  "title": "Newark: Frozen Custard 101",
   "date": "2026-04-08",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1038,7 +1038,7 @@
  {
   "id": "e174",
   "chapterId": "duluth",
-  "title": "Duluth: Frozen custard 101",
+  "title": "Duluth: Frozen Custard 101",
   "date": "2026-04-11",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1055,7 +1055,7 @@
  {
   "id": "e188",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Frozen custard 101",
+  "title": "Greater Rochester: Frozen Custard 101",
   "date": "2026-04-15",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1086,7 +1086,7 @@
  {
   "id": "e156",
   "chapterId": "buffalo",
-  "title": "Buffalo: Sundae science night",
+  "title": "Buffalo: Sundae Science Night",
   "date": "2026-04-17",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1117,7 +1117,7 @@
  {
   "id": "e230",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Kickoff mixer",
+  "title": "Virginia Commonwealth: Kickoff Mixer",
   "date": "2026-04-18",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1141,7 +1141,7 @@
  {
   "id": "e774",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Scoop social",
+  "title": "Virginia Commonwealth: Scoop Social",
   "date": "2026-04-19",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1150,7 +1150,7 @@
  {
   "id": "e773",
   "chapterId": "duluth",
-  "title": "Duluth: Board check-in call",
+  "title": "Duluth: Board Check-In Call",
   "date": "2026-04-20",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1159,7 +1159,7 @@
  {
   "id": "e218",
   "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Back-to-school scoop social",
+  "title": "Northern Vermont: Back-to-School Scoop Social",
   "date": "2026-04-21",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1176,7 +1176,7 @@
  {
   "id": "e244",
   "chapterId": "wichita",
-  "title": "Wichita: Scoop shop tour",
+  "title": "Wichita: Scoop Shop Tour",
   "date": "2026-04-23",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1207,7 +1207,7 @@
  {
   "id": "e776",
   "chapterId": "colorado-springs",
-  "title": "Colorado Springs: Coffee and catch-up",
+  "title": "Colorado Springs: Coffee and Catch-Up",
   "date": "2026-05-05",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1216,7 +1216,7 @@
  {
   "id": "e246",
   "chapterId": "wichita",
-  "title": "Wichita: Dairy farm field day",
+  "title": "Wichita: Dairy Farm Field Day",
   "date": "2026-05-13",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1233,7 +1233,7 @@
  {
   "id": "e175",
   "chapterId": "duluth",
-  "title": "Duluth: Back-to-school scoop social",
+  "title": "Duluth: Back-to-School Scoop Social",
   "date": "2026-05-14",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1257,7 +1257,7 @@
  {
   "id": "e219",
   "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Small business clinic",
+  "title": "Northern Vermont: Small Business Clinic",
   "date": "2026-05-14",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1281,7 +1281,7 @@
  {
   "id": "e204",
   "chapterId": "newark",
-  "title": "Newark: Dairy farm field day",
+  "title": "Newark: Dairy Farm Field Day",
   "date": "2026-05-16",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1312,7 +1312,7 @@
  {
   "id": "e245",
   "chapterId": "wichita",
-  "title": "Wichita: Small business clinic",
+  "title": "Wichita: Small Business Clinic",
   "date": "2026-05-17",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1329,7 +1329,7 @@
  {
   "id": "e775",
   "chapterId": "wichita",
-  "title": "Wichita: Volunteer planning huddle",
+  "title": "Wichita: Volunteer Planning Huddle",
   "date": "2026-05-18",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1338,7 +1338,7 @@
  {
   "id": "e778",
   "chapterId": "madison",
-  "title": "Madison: Member welcome social",
+  "title": "Madison: Member Welcome Social",
   "date": "2026-05-18",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1347,7 +1347,7 @@
  {
   "id": "e158",
   "chapterId": "buffalo",
-  "title": "Buffalo: Spring churn social",
+  "title": "Buffalo: Spring Churn Social",
   "date": "2026-05-25",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1378,7 +1378,7 @@
  {
   "id": "e232",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Small business clinic",
+  "title": "Virginia Commonwealth: Small Business Clinic",
   "date": "2026-05-25",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1402,7 +1402,7 @@
  {
   "id": "e777",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Board check-in call",
+  "title": "Virginia Commonwealth: Board Check-In Call",
   "date": "2026-05-26",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1411,7 +1411,7 @@
  {
   "id": "e779",
   "chapterId": "wichita",
-  "title": "Wichita: Coffee and catch-up",
+  "title": "Wichita: Coffee and Catch-Up",
   "date": "2026-05-30",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1420,7 +1420,7 @@
  {
   "id": "e780",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Coffee and catch-up",
+  "title": "Greater Rochester: Coffee and Catch-Up",
   "date": "2026-06-05",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1429,7 +1429,7 @@
  {
   "id": "e247",
   "chapterId": "wichita",
-  "title": "Wichita: Food safety refresher",
+  "title": "Wichita: Food Safety Refresher",
   "date": "2026-06-11",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1446,7 +1446,7 @@
  {
   "id": "e205",
   "chapterId": "newark",
-  "title": "Newark: Dairy farm field day",
+  "title": "Newark: Dairy Farm Field Day",
   "date": "2026-06-15",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1470,7 +1470,7 @@
  {
   "id": "e159",
   "chapterId": "buffalo",
-  "title": "Buffalo: Back-to-school scoop social",
+  "title": "Buffalo: Back-to-School Scoop Social",
   "date": "2026-06-16",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1487,7 +1487,7 @@
  {
   "id": "e161",
   "chapterId": "buffalo",
-  "title": "Buffalo: Scoop shop tour",
+  "title": "Buffalo: Scoop Shop Tour",
   "date": "2026-07-04",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1518,7 +1518,7 @@
  {
   "id": "e781",
   "chapterId": "newark",
-  "title": "Newark: Volunteer planning huddle",
+  "title": "Newark: Volunteer Planning Huddle",
   "date": "2026-07-08",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1527,7 +1527,7 @@
  {
   "id": "e248",
   "chapterId": "wichita",
-  "title": "Wichita: Waffle cone workshop",
+  "title": "Wichita: Waffle Cone Workshop",
   "date": "2026-07-14",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1551,7 +1551,7 @@
  {
   "id": "e206",
   "chapterId": "newark",
-  "title": "Newark: Sundae science night",
+  "title": "Newark: Sundae Science Night",
   "date": "2026-07-18",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1582,7 +1582,7 @@
  {
   "id": "e782",
   "chapterId": "colorado-springs",
-  "title": "Colorado Springs: Board check-in call",
+  "title": "Colorado Springs: Board Check-In Call",
   "date": "2026-07-25",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1591,7 +1591,7 @@
  {
   "id": "e160",
   "chapterId": "buffalo",
-  "title": "Buffalo: Kickoff mixer",
+  "title": "Buffalo: Kickoff Mixer",
   "date": "2026-07-26",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1608,7 +1608,7 @@
  {
   "id": "e162",
   "chapterId": "buffalo",
-  "title": "Buffalo: Waffle cone workshop",
+  "title": "Buffalo: Waffle Cone Workshop",
   "date": "2026-08-03",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1639,7 +1639,7 @@
  {
   "id": "e207",
   "chapterId": "newark",
-  "title": "Newark: Frozen custard 101",
+  "title": "Newark: Frozen Custard 101",
   "date": "2026-08-03",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1656,7 +1656,7 @@
  {
   "id": "e208",
   "chapterId": "newark",
-  "title": "Newark: Sundae science night",
+  "title": "Newark: Sundae Science Night",
   "date": "2026-08-07",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1680,7 +1680,7 @@
  {
   "id": "e783",
   "chapterId": "newark",
-  "title": "Newark: Coffee and catch-up",
+  "title": "Newark: Coffee and Catch-Up",
   "date": "2026-08-08",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1689,7 +1689,7 @@
  {
   "id": "e177",
   "chapterId": "duluth",
-  "title": "Duluth: Small business clinic",
+  "title": "Duluth: Small Business Clinic",
   "date": "2026-08-11",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1706,7 +1706,7 @@
  {
   "id": "e178",
   "chapterId": "duluth",
-  "title": "Duluth: Back-to-school scoop social",
+  "title": "Duluth: Back-to-School Scoop Social",
   "date": "2026-08-11",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1737,7 +1737,7 @@
  {
   "id": "e163",
   "chapterId": "buffalo",
-  "title": "Buffalo: Scoop shop tour",
+  "title": "Buffalo: Scoop Shop Tour",
   "date": "2026-08-14",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1754,7 +1754,7 @@
  {
   "id": "e250",
   "chapterId": "wichita",
-  "title": "Wichita: Sundae science night",
+  "title": "Wichita: Sundae Science Night",
   "date": "2026-08-15",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1771,7 +1771,7 @@
  {
   "id": "e233",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Small business clinic",
+  "title": "Virginia Commonwealth: Small Business Clinic",
   "date": "2026-08-19",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1788,7 +1788,7 @@
  {
   "id": "e787",
   "chapterId": "duluth",
-  "title": "Duluth: Coffee and catch-up",
+  "title": "Duluth: Coffee and Catch-Up",
   "date": "2026-08-19",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1797,7 +1797,7 @@
  {
   "id": "e785",
   "chapterId": "north-dakota",
-  "title": "North Dakota: Board check-in call",
+  "title": "North Dakota: Board Check-In Call",
   "date": "2026-08-20",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1806,7 +1806,7 @@
  {
   "id": "e189",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Holiday pint swap",
+  "title": "Greater Rochester: Holiday Pint Swap",
   "date": "2026-08-21",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1823,7 +1823,7 @@
  {
   "id": "e788",
   "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Member welcome social",
+  "title": "Northern Vermont: Member Welcome Social",
   "date": "2026-08-21",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1832,7 +1832,7 @@
  {
   "id": "e221",
   "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Summer cone crawl",
+  "title": "Northern Vermont: Summer Cone Crawl",
   "date": "2026-08-22",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1849,7 +1849,7 @@
  {
   "id": "e234",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Sundae science night",
+  "title": "Virginia Commonwealth: Sundae Science Night",
   "date": "2026-08-23",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1873,7 +1873,7 @@
  {
   "id": "e249",
   "chapterId": "wichita",
-  "title": "Wichita: Spring churn social",
+  "title": "Wichita: Spring Churn Social",
   "date": "2026-08-23",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1890,7 +1890,7 @@
  {
   "id": "e220",
   "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Scoop shop tour",
+  "title": "Northern Vermont: Scoop Shop Tour",
   "date": "2026-08-24",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1914,7 +1914,7 @@
  {
   "id": "e784",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Coffee and catch-up",
+  "title": "Greater Rochester: Coffee and Catch-Up",
   "date": "2026-08-25",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1923,7 +1923,7 @@
  {
   "id": "e786",
   "chapterId": "buffalo",
-  "title": "Buffalo: Volunteer planning huddle",
+  "title": "Buffalo: Volunteer Planning Huddle",
   "date": "2026-08-25",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1932,7 +1932,7 @@
  {
   "id": "e791",
   "chapterId": "duluth",
-  "title": "Duluth: Scoop social",
+  "title": "Duluth: Scoop Social",
   "date": "2026-08-25",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1941,7 +1941,7 @@
  {
   "id": "e176",
   "chapterId": "duluth",
-  "title": "Duluth: Kickoff mixer",
+  "title": "Duluth: Kickoff Mixer",
   "date": "2026-08-26",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1958,7 +1958,7 @@
  {
   "id": "e790",
   "chapterId": "colorado-springs",
-  "title": "Colorado Springs: Scoop social",
+  "title": "Colorado Springs: Scoop Social",
   "date": "2026-09-02",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1967,7 +1967,7 @@
  {
   "id": "e222",
   "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Spring churn social",
+  "title": "Northern Vermont: Spring Churn Social",
   "date": "2026-09-03",
   "status": "scheduled",
   "lowPromotion": false,
@@ -1991,7 +1991,7 @@
  {
   "id": "e209",
   "chapterId": "newark",
-  "title": "Newark: Board meet and greet",
+  "title": "Newark: Board Meet and Greet",
   "date": "2026-09-04",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2022,7 +2022,7 @@
  {
   "id": "e164",
   "chapterId": "buffalo",
-  "title": "Buffalo: Flavor pairing night",
+  "title": "Buffalo: Flavor Pairing Night",
   "date": "2026-09-05",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2053,7 +2053,7 @@
  {
   "id": "e789",
   "chapterId": "newark",
-  "title": "Newark: Volunteer planning huddle",
+  "title": "Newark: Volunteer Planning Huddle",
   "date": "2026-09-05",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2062,7 +2062,7 @@
  {
   "id": "e792",
   "chapterId": "north-dakota",
-  "title": "North Dakota: Member welcome social",
+  "title": "North Dakota: Member Welcome Social",
   "date": "2026-09-06",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2071,7 +2071,7 @@
  {
   "id": "e793",
   "chapterId": "colorado-springs",
-  "title": "Colorado Springs: Board check-in call",
+  "title": "Colorado Springs: Board Check-In Call",
   "date": "2026-09-06",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2080,7 +2080,7 @@
  {
   "id": "e235",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Frozen custard 101",
+  "title": "Virginia Commonwealth: Frozen Custard 101",
   "date": "2026-09-07",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2111,7 +2111,7 @@
  {
   "id": "e236",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Dairy farm field day",
+  "title": "Virginia Commonwealth: Dairy Farm Field Day",
   "date": "2026-09-07",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2135,7 +2135,7 @@
  {
   "id": "e794",
   "chapterId": "wichita",
-  "title": "Wichita: Board check-in call",
+  "title": "Wichita: Board Check-In Call",
   "date": "2026-09-10",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2144,7 +2144,7 @@
  {
   "id": "e795",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Board check-in call",
+  "title": "Virginia Commonwealth: Board Check-In Call",
   "date": "2026-09-10",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2153,7 +2153,7 @@
  {
   "id": "e796",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Scoop social",
+  "title": "Greater Rochester: Scoop Social",
   "date": "2026-09-12",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2162,7 +2162,7 @@
  {
   "id": "e190",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Spring churn social",
+  "title": "Greater Rochester: Spring Churn Social",
   "date": "2026-09-14",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2193,7 +2193,7 @@
  {
   "id": "e210",
   "chapterId": "newark",
-  "title": "Newark: Sundae science night",
+  "title": "Newark: Sundae Science Night",
   "date": "2026-09-15",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2210,7 +2210,7 @@
  {
   "id": "e180",
   "chapterId": "duluth",
-  "title": "Duluth: Flavor pairing night",
+  "title": "Duluth: Flavor Pairing Night",
   "date": "2026-09-19",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2241,7 +2241,7 @@
  {
   "id": "e191",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Summer cone crawl",
+  "title": "Greater Rochester: Summer Cone Crawl",
   "date": "2026-09-20",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2265,7 +2265,7 @@
  {
   "id": "e179",
   "chapterId": "duluth",
-  "title": "Duluth: Spring churn social",
+  "title": "Duluth: Spring Churn Social",
   "date": "2026-09-21",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2289,7 +2289,7 @@
  {
   "id": "e181",
   "chapterId": "duluth",
-  "title": "Duluth: Scoop shop tour",
+  "title": "Duluth: Scoop Shop Tour",
   "date": "2026-09-22",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2306,7 +2306,7 @@
  {
   "id": "e223",
   "chapterId": "northern-vermont",
-  "title": "Northern Vermont: New member coffee",
+  "title": "Northern Vermont: New Member Coffee",
   "date": "2026-09-22",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2330,7 +2330,7 @@
  {
   "id": "e252",
   "chapterId": "wichita",
-  "title": "Wichita: Dairy farm field day",
+  "title": "Wichita: Dairy Farm Field Day",
   "date": "2026-09-22",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2354,7 +2354,7 @@
  {
   "id": "e165",
   "chapterId": "buffalo",
-  "title": "Buffalo: Food safety refresher",
+  "title": "Buffalo: Food Safety Refresher",
   "date": "2026-09-23",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2378,7 +2378,7 @@
  {
   "id": "e192",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Back-to-school scoop social",
+  "title": "Greater Rochester: Back-to-School Scoop Social",
   "date": "2026-09-23",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2395,7 +2395,7 @@
  {
   "id": "e251",
   "chapterId": "wichita",
-  "title": "Wichita: Scoop shop tour",
+  "title": "Wichita: Scoop Shop Tour",
   "date": "2026-09-23",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2419,7 +2419,7 @@
  {
   "id": "e224",
   "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Holiday pint swap",
+  "title": "Northern Vermont: Holiday Pint Swap",
   "date": "2026-09-25",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2450,7 +2450,7 @@
  {
   "id": "e797",
   "chapterId": "buffalo",
-  "title": "Buffalo: Coffee and catch-up",
+  "title": "Buffalo: Coffee and Catch-Up",
   "date": "2026-09-28",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2459,7 +2459,7 @@
  {
   "id": "e799",
   "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Board check-in call",
+  "title": "Northern Vermont: Board Check-In Call",
   "date": "2026-09-28",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2468,7 +2468,7 @@
  {
   "id": "e798",
   "chapterId": "buffalo",
-  "title": "Buffalo: Coffee and catch-up",
+  "title": "Buffalo: Coffee and Catch-Up",
   "date": "2026-10-01",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2477,7 +2477,7 @@
  {
   "id": "e183",
   "chapterId": "duluth",
-  "title": "Duluth: Spring churn social",
+  "title": "Duluth: Spring Churn Social",
   "date": "2026-10-04",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2494,7 +2494,7 @@
  {
   "id": "e193",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: New member coffee",
+  "title": "Greater Rochester: New Member Coffee",
   "date": "2026-10-05",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2518,7 +2518,7 @@
  {
   "id": "e211",
   "chapterId": "newark",
-  "title": "Newark: Back-to-school scoop social",
+  "title": "Newark: Back-to-School Scoop Social",
   "date": "2026-10-05",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2542,7 +2542,7 @@
  {
   "id": "e254",
   "chapterId": "wichita",
-  "title": "Wichita: Kickoff mixer",
+  "title": "Wichita: Kickoff Mixer",
   "date": "2026-10-07",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2559,7 +2559,7 @@
  {
   "id": "e237",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Flavor pairing night",
+  "title": "Virginia Commonwealth: Flavor Pairing Night",
   "date": "2026-10-09",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2590,7 +2590,7 @@
  {
   "id": "e253",
   "chapterId": "wichita",
-  "title": "Wichita: Board meet and greet",
+  "title": "Wichita: Board Meet and Greet",
   "date": "2026-10-10",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2621,7 +2621,7 @@
  {
   "id": "e238",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Waffle cone workshop",
+  "title": "Virginia Commonwealth: Waffle Cone Workshop",
   "date": "2026-10-13",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2645,7 +2645,7 @@
  {
   "id": "e166",
   "chapterId": "buffalo",
-  "title": "Buffalo: Summer cone crawl",
+  "title": "Buffalo: Summer Cone Crawl",
   "date": "2026-10-15",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2669,7 +2669,7 @@
  {
   "id": "e225",
   "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Spring churn social",
+  "title": "Northern Vermont: Spring Churn Social",
   "date": "2026-10-16",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2693,7 +2693,7 @@
  {
   "id": "e182",
   "chapterId": "duluth",
-  "title": "Duluth: Frozen custard 101",
+  "title": "Duluth: Frozen Custard 101",
   "date": "2026-10-20",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2717,7 +2717,7 @@
  {
   "id": "e194",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Small business clinic",
+  "title": "Greater Rochester: Small Business Clinic",
   "date": "2026-10-20",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2748,7 +2748,7 @@
  {
   "id": "e212",
   "chapterId": "newark",
-  "title": "Newark: Kickoff mixer",
+  "title": "Newark: Kickoff Mixer",
   "date": "2026-10-22",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2779,7 +2779,7 @@
  {
   "id": "e800",
   "chapterId": "wichita",
-  "title": "Wichita: Board check-in call",
+  "title": "Wichita: Board Check-In Call",
   "date": "2026-10-23",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2788,7 +2788,7 @@
  {
   "id": "e801",
   "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Scoop social",
+  "title": "Northern Vermont: Scoop Social",
   "date": "2026-10-25",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2797,7 +2797,7 @@
  {
   "id": "e226",
   "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Waffle cone workshop",
+  "title": "Northern Vermont: Waffle Cone Workshop",
   "date": "2026-10-26",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2814,7 +2814,7 @@
  {
   "id": "e802",
   "chapterId": "duluth",
-  "title": "Duluth: Scoop social",
+  "title": "Duluth: Scoop Social",
   "date": "2026-10-30",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2823,7 +2823,7 @@
  {
   "id": "e213",
   "chapterId": "newark",
-  "title": "Newark: Frozen custard 101",
+  "title": "Newark: Frozen Custard 101",
   "date": "2026-11-03",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2840,7 +2840,7 @@
  {
   "id": "e255",
   "chapterId": "wichita",
-  "title": "Wichita: Small business clinic",
+  "title": "Wichita: Small Business Clinic",
   "date": "2026-11-03",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2871,7 +2871,7 @@
  {
   "id": "e267",
   "chapterId": "wichita",
-  "title": "Wichita: Welcoming every guest",
+  "title": "Wichita: Welcoming Every Guest",
   "date": "2026-11-13",
   "status": "scheduled",
   "lowPromotion": true,
@@ -2880,7 +2880,7 @@
  {
   "id": "e256",
   "chapterId": "newark",
-  "title": "Newark: Seasonal flavor lab",
+  "title": "Newark: Seasonal Flavor Lab",
   "date": "2026-11-14",
   "status": "scheduled",
   "lowPromotion": true,
@@ -2889,7 +2889,7 @@
  {
   "id": "e264",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Better market days",
+  "title": "Virginia Commonwealth: Better Market Days",
   "date": "2026-11-15",
   "status": "scheduled",
   "lowPromotion": true,
@@ -2898,7 +2898,7 @@
  {
   "id": "e257",
   "chapterId": "newark",
-  "title": "Newark: The scoop on mentoring",
+  "title": "Newark: The Scoop on Mentoring",
   "date": "2026-11-18",
   "status": "scheduled",
   "lowPromotion": true,
@@ -2907,7 +2907,7 @@
  {
   "id": "e262",
   "chapterId": "duluth",
-  "title": "Duluth: A thoughtful year ahead",
+  "title": "Duluth: A Thoughtful Year Ahead",
   "date": "2026-11-18",
   "status": "scheduled",
   "lowPromotion": true,
@@ -2916,7 +2916,7 @@
  {
   "id": "e168",
   "chapterId": "buffalo",
-  "title": "Buffalo: Food safety refresher",
+  "title": "Buffalo: Food Safety Refresher",
   "date": "2026-11-21",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2940,7 +2940,7 @@
  {
   "id": "e275",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Mentoring office hours",
+  "title": "Greater Rochester: Mentoring Office Hours",
   "date": "2026-11-24",
   "status": "scheduled",
   "lowPromotion": true,
@@ -2949,7 +2949,7 @@
  {
   "id": "e167",
   "chapterId": "buffalo",
-  "title": "Buffalo: Kickoff mixer",
+  "title": "Buffalo: Kickoff Mixer",
   "date": "2026-11-26",
   "status": "scheduled",
   "lowPromotion": false,
@@ -2966,7 +2966,7 @@
  {
   "id": "e274",
   "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Pricing the small batch",
+  "title": "Northern Vermont: Pricing the Small Batch",
   "date": "2026-11-26",
   "status": "scheduled",
   "lowPromotion": true,
@@ -2975,7 +2975,7 @@
  {
   "id": "e258",
   "chapterId": "newark",
-  "title": "Newark: Community freezer pantry",
+  "title": "Newark: Community Freezer Pantry",
   "date": "2026-11-28",
   "status": "scheduled",
   "lowPromotion": true,
@@ -2984,7 +2984,7 @@
  {
   "id": "e259",
   "chapterId": "newark",
-  "title": "Newark: Better market days",
+  "title": "Newark: Better Market Days",
   "date": "2026-12-03",
   "status": "scheduled",
   "lowPromotion": true,
@@ -2993,7 +2993,7 @@
  {
   "id": "e260",
   "chapterId": "newark",
-  "title": "Newark: A thoughtful year ahead",
+  "title": "Newark: A Thoughtful Year Ahead",
   "date": "2026-12-05",
   "status": "scheduled",
   "lowPromotion": true,
@@ -3002,7 +3002,7 @@
  {
   "id": "e265",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: A thoughtful year ahead",
+  "title": "Virginia Commonwealth: A Thoughtful Year Ahead",
   "date": "2026-12-05",
   "status": "scheduled",
   "lowPromotion": true,
@@ -3011,7 +3011,7 @@
  {
   "id": "e268",
   "chapterId": "wichita",
-  "title": "Wichita: Winter shop roundtable",
+  "title": "Wichita: Winter Shop Roundtable",
   "date": "2026-12-05",
   "status": "scheduled",
   "lowPromotion": true,
@@ -3020,7 +3020,7 @@
  {
   "id": "e276",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: The scoop on mentoring",
+  "title": "Greater Rochester: The Scoop on Mentoring",
   "date": "2026-12-09",
   "status": "scheduled",
   "lowPromotion": true,
@@ -3029,7 +3029,7 @@
  {
   "id": "e269",
   "chapterId": "wichita",
-  "title": "Wichita: Packaging with purpose",
+  "title": "Wichita: Packaging with Purpose",
   "date": "2026-12-10",
   "status": "cancelled",
   "lowPromotion": false,
@@ -3038,7 +3038,7 @@
  {
   "id": "e263",
   "chapterId": "duluth",
-  "title": "Duluth: Opening-day readiness",
+  "title": "Duluth: Opening-Day Readiness",
   "date": "2026-12-12",
   "status": "scheduled",
   "lowPromotion": false,
@@ -3055,7 +3055,7 @@
  {
   "id": "e273",
   "chapterId": "buffalo",
-  "title": "Buffalo: Winter scoop social",
+  "title": "Buffalo: Winter Scoop Social",
   "date": "2026-12-14",
   "status": "scheduled",
   "lowPromotion": false,
@@ -3079,7 +3079,7 @@
  {
   "id": "e266",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Holiday pint swap",
+  "title": "Virginia Commonwealth: Holiday Pint Swap",
   "date": "2026-12-15",
   "status": "scheduled",
   "lowPromotion": false,
@@ -3096,7 +3096,7 @@
  {
   "id": "e270",
   "chapterId": "wichita",
-  "title": "Wichita: Year-end gathering",
+  "title": "Wichita: Year-End Gathering",
   "date": "2026-12-16",
   "status": "scheduled",
   "lowPromotion": true,
@@ -3105,7 +3105,7 @@
  {
   "id": "e261",
   "chapterId": "newark",
-  "title": "Newark: Holiday pint swap",
+  "title": "Newark: Holiday Pint Swap",
   "date": "2026-12-19",
   "status": "scheduled",
   "lowPromotion": false,
@@ -3136,7 +3136,7 @@
  {
   "id": "e272",
   "chapterId": "buffalo",
-  "title": "Buffalo: Welcoming every guest (rescheduled)",
+  "title": "Buffalo: Welcoming Every Guest (Rescheduled)",
   "date": "2027-01-12",
   "status": "scheduled",
   "lowPromotion": false,
@@ -3160,7 +3160,7 @@
  {
   "id": "e271",
   "chapterId": "buffalo",
-  "title": "Buffalo: Welcoming every guest",
+  "title": "Buffalo: Welcoming Every Guest",
   "date": null,
   "status": "postponed",
   "lowPromotion": false,

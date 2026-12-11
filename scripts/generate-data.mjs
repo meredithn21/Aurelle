@@ -319,7 +319,7 @@ function templateDraft(flag) {
       }
       return { subject: `${name}: best way to reach the chapter`, staffNote: "The page shows no contact email and no social links. Please look up a current contact in our own records.", body: `${hello}We want to be sure we can reach your chapter easily. What is the best email address for chapter news?${SIGN}` };
     case "ACHIEVEMENT":
-      return { subject: `${name}: congratulations!`, staffNote: noContact, body: `${hello}We saw your recent message celebrating a milestone, and we are cheering from here. Would you be open to us sharing the news with other chapters?${SIGN}` };
+      return { subject: `${name}: congratulations!`, staffNote: noContact, body: `${hello}We saw your recent message, "${firstQuote}" We are cheering from here! Would you be open to us sharing the news with other chapters?${SIGN}` };
     case "ASSISTANCE_REQUEST":
       return { subject: `${name}: your message asking for help`, staffNote: noContact, body: `${hello}We saw your message that says, "${firstQuote}" We would be glad to help you spread the word or find volunteers. What would be most useful right now?${SIGN}` };
     case "MEMBERSHIP_RECOGNITION": {
@@ -376,6 +376,32 @@ for (const f of replayFiles) {
   for (const dr of data.drafts) if (!PROPOSED_TYPES.has(dr.flag_type)) rawDrafts.push({ week, ...dr });
   for (const ex of data.exceptions) exceptions.push({ week, chapterId: ex.chapter_id, note: ex.note });
 }
+
+// Two demo-only items added to this week's briefing (not from the replay runs).
+// Madison: the newest newsletter is labeled FY 2023 Q1, so it is well past 45 days even without an exact date.
+// Newark: a recent chapter message celebrates a big turnout. This one starts out snoozed.
+flags.push(
+  {
+    id: `${TODAY}-madison-5`,
+    week: TODAY,
+    chapterId: "madison",
+    type: "NO_RECENT_COMMS",
+    label: LABELS.NO_RECENT_COMMS,
+    summary: "The newest newsletter on the chapter page is labeled FY 2023 Q1, well over 45 days ago.",
+    eventTitle: null,
+    evidence: [{ sourceType: "Chapter page", quote: "FY 2023 Q1", date: TODAY, url: pageUrl("madison") }],
+  },
+  {
+    id: `${TODAY}-newark-2`,
+    week: TODAY,
+    chapterId: "newark",
+    type: "ACHIEVEMENT",
+    label: LABELS.ACHIEVEMENT,
+    summary: "A recent chapter message celebrates a big turnout at last week's event.",
+    eventTitle: null,
+    evidence: [{ sourceType: "Chapter message", quote: "Thanks to everyone who came out last week. What a turnout!", date: "2026-11-24", url: pageUrl("newark") }],
+  },
+);
 
 // First flagged: the earliest Monday in the unbroken run of weekly briefings that raised the same
 // flag (same chapter and type, and same event for event flags) up to and including this week.
@@ -594,6 +620,8 @@ for (const week of mondays) {
     busy.add(`${it.chapterId}|${day}`);
   }
   console.log({ handledByDay: load });
+  const newark = live.items.find((it) => it.id === `${TODAY}-newark-2`);
+  newark.initial = { status: "snoozed", snoozeUntil: addDays(TODAY, 7), date: TODAY };
   console.log({ carriedOver: carried.length, sent: carried.length - rest, snoozed: snoozedN, dismissed: dismissedN });
 }
 
@@ -686,6 +714,55 @@ const chaptersOut = CHAPTERS.map((c) => ({
 }));
 
 const write = (name, obj) => fs.writeFileSync(path.join(OUT, name), JSON.stringify(obj, null, 1) + "\n");
+// ---------- title case for event names and flag labels ----------
+// Event names and labels are shown in title case. Quotes from chapter pages stay exactly as written.
+const SMALL = new Set(["a", "an", "the", "and", "but", "or", "nor", "for", "as", "at", "by", "in", "of", "on", "to", "vs", "via", "per", "with"]);
+function titleCase(str) {
+  const words = str.split(" ");
+  return words
+    .map((w, i) => {
+      const afterColon = i > 0 && words[i - 1].endsWith(":");
+      const edge = i === 0 || i === words.length - 1 || afterColon;
+      return w
+        .split("-")
+        .map((part, j, parts) => {
+          const m = part.match(/^([("“]*)(.*)$/);
+          const [, lead, core] = m;
+          const lower = core.toLowerCase();
+          if (SMALL.has(lower.replace(/[^a-z]/g, "")) && !(edge && j === 0) && !(j === parts.length - 1 && parts.length > 1) && !(i === words.length - 1)) return lead + core;
+          return lead + core.charAt(0).toUpperCase() + core.slice(1);
+        })
+        .join("-");
+    })
+    .join(" ");
+}
+{
+  const rename = new Map();
+  for (const ev of events) {
+    const t = titleCase(ev.title);
+    rename.set(ev.title, t);
+    const [, short] = ev.title.split(": ");
+    if (short) rename.set(short.split(" — ")[0], t.split(": ")[1].split(" — ")[0]);
+    ev.title = t;
+  }
+  for (const f of flags) if (f.eventTitle && !rename.has(f.eventTitle)) rename.set(f.eventTitle, titleCase(f.eventTitle));
+  // Longest names first, so a full title is replaced before its shorter part.
+  const pairs = [...rename].filter(([a, b]) => a !== b).sort((x, y) => y[0].length - x[0].length);
+  const fix = (text) => (text ? pairs.reduce((t, [a, b]) => t.split(a).join(b), text) : text);
+  for (const f of flags) {
+    if (f.eventTitle) f.eventTitle = rename.get(f.eventTitle) ?? titleCase(f.eventTitle);
+    f.summary = fix(f.summary);
+    f.label = titleCase(f.label);
+  }
+  for (const d of drafts) {
+    d.subject = fix(d.subject);
+    d.body = fix(d.body);
+    d.staffNote = fix(d.staffNote);
+  }
+  for (const b of briefings) for (const it of b.items) it.summary = fix(it.summary);
+  for (const k of Object.keys(LABELS)) LABELS[k] = titleCase(LABELS[k]);
+}
+
 write("chapters.json", chaptersOut);
 write("flags.json", flags);
 write("drafts.json", drafts);

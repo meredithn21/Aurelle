@@ -23,14 +23,14 @@ export default function SettingsPage() {
     <div className="space-y-8">
       <h1 className="text-5xl font-semibold">Settings</h1>
 
-      <Card title="Staff approve everything">
+      <Card title="Staff Approve Everything">
         <p className="text-lg">
           Aurelle only drafts. Nothing reaches a chapter until a staff member reads it and presses Send. Aurelle also never ranks chapters by urgency or health.
         </p>
       </Card>
 
       <section id="rules" className="scroll-mt-8">
-        <Card title="Rules Aurelle uses">
+        <Card title="Rules Aurelle Uses">
           <ul className="divide-y divide-line">
             <li className="grid gap-2 py-3 md:grid-cols-[16rem_1fr_auto] md:items-center">
               <span className="font-semibold">Recent communication</span>
@@ -77,7 +77,7 @@ export default function SettingsPage() {
         </Card>
       </section>
 
-      <Card title="Accuracy meter">
+      <Card title="Accuracy Meter">
         <p className="mb-4">
           {Math.round(pct * 10) / 10}% of drafts this year were not flagged as inaccurate ({accuracy.total - accuracy.inaccurate} of {accuracy.total}). If it drops under 90%, we pause and fix the
           rules before the next Monday.

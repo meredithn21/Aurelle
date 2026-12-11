@@ -24,28 +24,28 @@ export default function ReportPage() {
         <header className="flex flex-wrap items-end justify-between gap-4 border-b-4 border-yellow pb-6">
           <div>
             <Logo className="h-12" />
-            <h1 className="mt-4 text-4xl font-semibold">Year-to-date report</h1>
+            <h1 className="mt-4 text-4xl font-semibold">Year-to-Date Report</h1>
             <p className="text-lg text-muted">Jan 1 to Dec 7, 2026 · Prepared for ICAA leadership</p>
           </div>
         </header>
         <Tiles data={data} />
         <section className="break-inside-avoid">
-          <h2 className="mb-3 text-2xl font-semibold">Check-ins sent by month</h2>
+          <h2 className="mb-3 text-2xl font-semibold">Check-Ins Sent by Month</h2>
           <CheckinsChart monthly={data.monthly} width={760} showValues />
         </section>
         <section className="break-inside-avoid">
-          <h2 className="mb-3 text-2xl font-semibold">Chapters with a check-in</h2>
+          <h2 className="mb-3 text-2xl font-semibold">Chapters with a Check-In</h2>
           <ChaptersChart monthly={data.monthly} width={760} showValues />
         </section>
         <section className="break-inside-avoid">
-          <h2 className="mb-3 text-2xl font-semibold">Check-ins by chapter</h2>
+          <h2 className="mb-3 text-2xl font-semibold">Check-Ins by Chapter</h2>
           <p className="mb-3 text-muted">The number of check-ins is not a direct reflection of a chapter&apos;s health.</p>
           <div className="max-w-2xl">
             <ChapterCheckins data={data} />
           </div>
         </section>
         <section className="break-inside-avoid">
-          <h2 className="mb-3 text-2xl font-semibold">How we counted</h2>
+          <h2 className="mb-3 text-2xl font-semibold">How We Counted</h2>
           <ul className="list-disc space-y-1 pl-6">
             <li>Time saved is estimated at 7.5 to 10 minutes per chapter reviewed.</li>
             <li>Check-ins include messages sent in Aurelle and contacts staff logged themselves, such as calls and meetings.</li>

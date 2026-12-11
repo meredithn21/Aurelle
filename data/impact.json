@@ -732,14 +732,14 @@
   }
  },
  "labels": {
-  "NO_RECENT_COMMS": "No recent messages",
-  "NO_UPCOMING_EVENT": "No upcoming events",
-  "EVENT_LOW_PROMOTION": "Event could use promotion",
-  "EVENT_CANCELLED_POSTPONED": "Event cancelled or postponed",
-  "LEADERSHIP": "Leadership listing",
-  "ONLINE_PRESENCE": "Contact details",
-  "ACHIEVEMENT": "Something to celebrate",
-  "ASSISTANCE_REQUEST": "Asked for help",
-  "DATE_FORMAT": "Newsletter dates"
+  "NO_RECENT_COMMS": "No Recent Messages",
+  "NO_UPCOMING_EVENT": "No Upcoming Events",
+  "EVENT_LOW_PROMOTION": "Event Could Use Promotion",
+  "EVENT_CANCELLED_POSTPONED": "Event Cancelled or Postponed",
+  "LEADERSHIP": "Leadership Listing",
+  "ONLINE_PRESENCE": "Contact Details",
+  "ACHIEVEMENT": "Something to Celebrate",
+  "ASSISTANCE_REQUEST": "Asked for Help",
+  "DATE_FORMAT": "Newsletter Dates"
  }
 }

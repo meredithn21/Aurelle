@@ -112,7 +112,7 @@ function BarChart({
         {ticks.map((t) => (
           <g key={t}>
             <line x1={pad.l} x2={W - pad.r} y1={y(t)} y2={y(t)} stroke="#e8dfe3" />
-            <text x={pad.l - 8} y={y(t) + 6} textAnchor="end" fontSize="16" fill="#6b5566">
+            <text x={pad.l - 8} y={y(t) + 6} textAnchor="end" fontSize="16" fill="#7a6574">
               {t}
             </text>
           </g>
@@ -194,7 +194,7 @@ export function CheckinsChart({ monthly, width, showValues }: { monthly: Month[]
   return (
     <BarChart
       id="checkins"
-      title="Check-ins by month, 2026, sent in Aurelle and logged by staff"
+      title="Check-Ins by Month, 2026, Sent in Aurelle and Logged by Staff"
       desc="Stacked bars. Check-ins dip from May through July and rise in August and September."
       monthly={monthly}
       stacked
@@ -212,7 +212,7 @@ export function ChaptersChart({ monthly, width, showValues }: { monthly: Month[]
   return (
     <BarChart
       id="chapters"
-      title="Chapters with a check-in, and chapters re-engaged, by month, 2026"
+      title="Chapters with a Check-In, and Chapters Re-Engaged, by Month, 2026"
       desc="Out of 10 chapters. Re-engaged chapters are counted in the month of their check-in."
       monthly={monthly}
       series={[
@@ -234,8 +234,8 @@ export function ChapterCheckins({ data }: { data: ReturnType<typeof useImpact> }
         <tr>
           <th className="py-2 pr-4">Chapter</th>
           <th className="py-2 pr-4 text-right">Sent in Aurelle</th>
-          <th className="py-2 pr-4 text-right">Logged by staff</th>
-          <th className="py-2 text-right">Total check-ins</th>
+          <th className="py-2 pr-4 text-right">Logged by Staff</th>
+          <th className="py-2 text-right">Total Check-Ins</th>
         </tr>
       </thead>
       <tbody className="divide-y divide-line">

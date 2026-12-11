@@ -25,7 +25,7 @@ export default function LoginPage() {
       <main className="mx-auto grid w-full max-w-6xl flex-1 items-center gap-12 px-6 py-16 md:grid-cols-[1.2fr_1fr]">
         <div>
           <div className="mb-6 h-3 w-24 rounded-full bg-yellow" aria-hidden />
-          <h1 className="text-5xl font-semibold leading-tight md:text-6xl">Know which chapters need a hello this week.</h1>
+          <h1 className="text-5xl font-semibold leading-tight md:text-6xl">Know Which Chapters Need a Hello This Week.</h1>
           <p className="mt-6 max-w-xl text-xl text-muted">
             Every Monday, Aurelle reads public chapter pages and drafts friendly check-ins, so you can spend your time on the conversations instead of the
             spreadsheet.
@@ -40,7 +40,7 @@ export default function LoginPage() {
             router.push("/");
           }}
         >
-          <h2 className="mb-6 text-3xl font-semibold">Sign in</h2>
+          <h2 className="mb-6 text-3xl font-semibold">Sign In</h2>
           <div className="space-y-4">
             <label className="block">
               <span className="mb-1 block font-semibold">Email</span>

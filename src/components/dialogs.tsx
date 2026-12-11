@@ -40,7 +40,7 @@ export function LogContactDialog({ open, onClose, chapterId }: { open: boolean; 
   const set = (k: keyof typeof form, v: string) => setForm((f) => ({ ...f, [k]: v }));
 
   return (
-    <Modal open={open} onClose={onClose} title="Log a contact">
+    <Modal open={open} onClose={onClose} title="Log a Contact">
       <form
         className="space-y-4"
         onSubmit={(e) => {

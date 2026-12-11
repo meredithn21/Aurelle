@@ -2809,7 +2809,7 @@
     "id": "2026-11-09-newark-1",
     "chapterId": "newark",
     "type": "EVENT_LOW_PROMOTION",
-    "summary": "The event \"Newark: The scoop on mentoring\" is coming up and the page shows little or no related communication.",
+    "summary": "The event \"Newark: The Scoop on Mentoring\" is coming up and the page shows little or no related communication.",
     "outcome": "sent",
     "outcomeDate": "2026-11-10",
     "inaccurate": false
@@ -2818,7 +2818,7 @@
     "id": "2026-11-09-newark-2",
     "chapterId": "newark",
     "type": "EVENT_LOW_PROMOTION",
-    "summary": "The event \"Newark: Seasonal flavor lab\" is coming up and the page shows little or no related communication.",
+    "summary": "The event \"Newark: Seasonal Flavor Lab\" is coming up and the page shows little or no related communication.",
     "outcome": "contact_logged",
     "outcomeDate": "2026-11-11",
     "inaccurate": false
@@ -2836,7 +2836,7 @@
     "id": "2026-11-09-duluth-1",
     "chapterId": "duluth",
     "type": "EVENT_LOW_PROMOTION",
-    "summary": "The event \"Duluth: A thoughtful year ahead\" is coming up and the page shows little or no related communication.",
+    "summary": "The event \"Duluth: A Thoughtful Year Ahead\" is coming up and the page shows little or no related communication.",
     "outcome": "sent",
     "outcomeDate": "2026-11-11",
     "inaccurate": false
@@ -2863,7 +2863,7 @@
     "id": "2026-11-09-virginia-commonwealth-1",
     "chapterId": "virginia-commonwealth",
     "type": "EVENT_LOW_PROMOTION",
-    "summary": "The event \"Virginia Commonwealth: Better market days\" is coming up and the page shows little or no related communication.",
+    "summary": "The event \"Virginia Commonwealth: Better Market Days\" is coming up and the page shows little or no related communication.",
     "outcome": "dismissed",
     "outcomeDate": "2026-11-11",
     "inaccurate": false
@@ -2899,7 +2899,7 @@
     "id": "2026-11-09-wichita-1",
     "chapterId": "wichita",
     "type": "EVENT_LOW_PROMOTION",
-    "summary": "The event \"Wichita: Welcoming every guest\" is coming up and the page shows little or no related communication.",
+    "summary": "The event \"Wichita: Welcoming Every Guest\" is coming up and the page shows little or no related communication.",
     "outcome": "snoozed",
     "outcomeDate": "2026-11-16",
     "inaccurate": false
@@ -2908,7 +2908,7 @@
     "id": "2026-11-09-wichita-2",
     "chapterId": "wichita",
     "type": "EVENT_CANCELLED_POSTPONED",
-    "summary": "The event \"Wichita: Packaging with purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
+    "summary": "The event \"Wichita: Packaging with Purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
     "outcome": "sent",
     "outcomeDate": "2026-11-10",
     "inaccurate": false
@@ -2926,7 +2926,7 @@
     "id": "2026-11-09-buffalo-1",
     "chapterId": "buffalo",
     "type": "EVENT_CANCELLED_POSTPONED",
-    "summary": "The event \"Buffalo: Welcoming every guest — Postponed (new date to be announced)\" is labelled cancelled or postponed on the chapter page.",
+    "summary": "The event \"Buffalo: Welcoming Every Guest — Postponed (New Date to Be Announced)\" is labelled cancelled or postponed on the chapter page.",
     "outcome": "dismissed",
     "outcomeDate": "2026-11-11",
     "inaccurate": false
@@ -3086,7 +3086,7 @@
     "id": "2026-11-16-northern-vermont-1",
     "chapterId": "northern-vermont",
     "type": "EVENT_LOW_PROMOTION",
-    "summary": "The event \"Northern Vermont: Pricing the small batch\" is coming up and the page shows little or no related communication.",
+    "summary": "The event \"Northern Vermont: Pricing the Small Batch\" is coming up and the page shows little or no related communication.",
     "outcome": "sent",
     "outcomeDate": "2026-11-17",
     "inaccurate": false
@@ -3122,7 +3122,7 @@
     "id": "2026-11-16-greater-rochester-1",
     "chapterId": "greater-rochester",
     "type": "EVENT_LOW_PROMOTION",
-    "summary": "The event \"Greater Rochester: Mentoring office hours\" is coming up and the page shows little or no related communication.",
+    "summary": "The event \"Greater Rochester: Mentoring Office Hours\" is coming up and the page shows little or no related communication.",
     "outcome": "dismissed",
     "outcomeDate": "2026-11-17",
     "inaccurate": false
@@ -3140,7 +3140,7 @@
     "id": "2026-11-16-buffalo-1",
     "chapterId": "buffalo",
     "type": "EVENT_CANCELLED_POSTPONED",
-    "summary": "The event \"Buffalo: Welcoming every guest — Postponed (new date to be announced)\" is labelled cancelled or postponed on the chapter page.",
+    "summary": "The event \"Buffalo: Welcoming Every Guest — Postponed (New Date to Be Announced)\" is labelled cancelled or postponed on the chapter page.",
     "outcome": "dismissed",
     "outcomeDate": "2026-11-18",
     "inaccurate": false
@@ -3158,7 +3158,7 @@
     "id": "2026-11-16-wichita-1",
     "chapterId": "wichita",
     "type": "EVENT_CANCELLED_POSTPONED",
-    "summary": "The event \"Wichita: Packaging with purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
+    "summary": "The event \"Wichita: Packaging with Purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
     "outcome": "sent",
     "outcomeDate": "2026-11-17",
     "inaccurate": false
@@ -3354,7 +3354,7 @@
     "id": "2026-11-23-newark-1",
     "chapterId": "newark",
     "type": "EVENT_LOW_PROMOTION",
-    "summary": "The event \"Newark: Better market days\" is coming up and the page shows little or no related communication.",
+    "summary": "The event \"Newark: Better Market Days\" is coming up and the page shows little or no related communication.",
     "outcome": "dismissed",
     "outcomeDate": "2026-11-25",
     "inaccurate": false
@@ -3363,7 +3363,7 @@
     "id": "2026-11-23-newark-2",
     "chapterId": "newark",
     "type": "EVENT_LOW_PROMOTION",
-    "summary": "The event \"Newark: Community freezer pantry\" is coming up and the page shows little or no related communication.",
+    "summary": "The event \"Newark: Community Freezer Pantry\" is coming up and the page shows little or no related communication.",
     "outcome": "sent",
     "outcomeDate": "2026-11-23",
     "inaccurate": false
@@ -3381,7 +3381,7 @@
     "id": "2026-11-23-buffalo-1",
     "chapterId": "buffalo",
     "type": "EVENT_CANCELLED_POSTPONED",
-    "summary": "The event \"Buffalo: Welcoming every guest — Postponed (new date to be announced)\" is labelled cancelled or postponed on the chapter page.",
+    "summary": "The event \"Buffalo: Welcoming Every Guest — Postponed (New Date to Be Announced)\" is labelled cancelled or postponed on the chapter page.",
     "outcome": "snoozed",
     "outcomeDate": "2026-11-30",
     "inaccurate": false
@@ -3399,7 +3399,7 @@
     "id": "2026-11-23-wichita-1",
     "chapterId": "wichita",
     "type": "EVENT_CANCELLED_POSTPONED",
-    "summary": "The event \"Wichita: Packaging with purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
+    "summary": "The event \"Wichita: Packaging with Purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
     "outcome": "snoozed",
     "outcomeDate": "2026-11-30",
     "inaccurate": false
@@ -3604,7 +3604,7 @@
     "id": "2026-11-30-wichita-1",
     "chapterId": "wichita",
     "type": "EVENT_LOW_PROMOTION",
-    "summary": "The event \"Wichita: Winter shop roundtable\" is coming up and the page shows little or no related communication.",
+    "summary": "The event \"Wichita: Winter Shop Roundtable\" is coming up and the page shows little or no related communication.",
     "outcome": "contact_logged",
     "outcomeDate": "2026-12-01",
     "inaccurate": false
@@ -3613,7 +3613,7 @@
     "id": "2026-11-30-wichita-2",
     "chapterId": "wichita",
     "type": "EVENT_CANCELLED_POSTPONED",
-    "summary": "The event \"Wichita: Packaging with purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
+    "summary": "The event \"Wichita: Packaging with Purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
     "outcome": "snoozed",
     "outcomeDate": "2026-12-07",
     "inaccurate": false
@@ -3640,7 +3640,7 @@
     "id": "2026-11-30-virginia-commonwealth-1",
     "chapterId": "virginia-commonwealth",
     "type": "EVENT_LOW_PROMOTION",
-    "summary": "The event \"Virginia Commonwealth: A thoughtful year ahead\" is coming up and the page shows little or no related communication.",
+    "summary": "The event \"Virginia Commonwealth: A Thoughtful Year Ahead\" is coming up and the page shows little or no related communication.",
     "outcome": "dismissed",
     "outcomeDate": "2026-12-02",
     "inaccurate": false
@@ -3667,7 +3667,7 @@
     "id": "2026-11-30-newark-1",
     "chapterId": "newark",
     "type": "EVENT_LOW_PROMOTION",
-    "summary": "The event \"Newark: A thoughtful year ahead\" is coming up and the page shows little or no related communication.",
+    "summary": "The event \"Newark: A Thoughtful Year Ahead\" is coming up and the page shows little or no related communication.",
     "outcome": "dismissed",
     "outcomeDate": "2026-11-30",
     "inaccurate": false
@@ -3676,7 +3676,7 @@
     "id": "2026-11-30-newark-2",
     "chapterId": "newark",
     "type": "EVENT_LOW_PROMOTION",
-    "summary": "The event \"Newark: Better market days\" is coming up and the page shows little or no related communication.",
+    "summary": "The event \"Newark: Better Market Days\" is coming up and the page shows little or no related communication.",
     "outcome": "dismissed",
     "outcomeDate": "2026-11-30",
     "inaccurate": false
@@ -3694,7 +3694,7 @@
     "id": "2026-11-30-duluth-1",
     "chapterId": "duluth",
     "type": "EVENT_LOW_PROMOTION",
-    "summary": "The event \"Duluth: Opening-day readiness\" is coming up and the page shows little or no related communication.",
+    "summary": "The event \"Duluth: Opening-Day Readiness\" is coming up and the page shows little or no related communication.",
     "outcome": "dismissed",
     "outcomeDate": "2026-12-02",
     "inaccurate": false
@@ -3721,7 +3721,7 @@
     "id": "2026-11-30-greater-rochester-1",
     "chapterId": "greater-rochester",
     "type": "EVENT_LOW_PROMOTION",
-    "summary": "The event \"Greater Rochester: The scoop on mentoring\" is coming up and the page shows little or no related communication.",
+    "summary": "The event \"Greater Rochester: The Scoop on Mentoring\" is coming up and the page shows little or no related communication.",
     "outcome": "snoozed",
     "outcomeDate": "2026-12-07",
     "inaccurate": false
@@ -3739,7 +3739,7 @@
     "id": "2026-11-30-buffalo-1",
     "chapterId": "buffalo",
     "type": "EVENT_CANCELLED_POSTPONED",
-    "summary": "The event \"Buffalo: Welcoming every guest — Postponed (new date to be announced)\" is labelled cancelled or postponed on the chapter page.",
+    "summary": "The event \"Buffalo: Welcoming Every Guest — Postponed (New Date to Be Announced)\" is labelled cancelled or postponed on the chapter page.",
     "outcome": "contact_logged",
     "outcomeDate": "2026-12-02",
     "inaccurate": false
@@ -3899,13 +3899,13 @@
     "id": "2026-12-07-wichita-1",
     "chapterId": "wichita",
     "type": "EVENT_LOW_PROMOTION",
-    "summary": "The event \"Wichita: Year-end gathering\" is coming up and the page shows little or no related communication."
+    "summary": "The event \"Wichita: Year-End Gathering\" is coming up and the page shows little or no related communication."
    },
    {
     "id": "2026-12-07-wichita-2",
     "chapterId": "wichita",
     "type": "EVENT_CANCELLED_POSTPONED",
-    "summary": "The event \"Wichita: Packaging with purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
+    "summary": "The event \"Wichita: Packaging with Purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
     "initial": {
      "status": "snoozed",
      "snoozeUntil": "2026-12-14",
@@ -4151,6 +4151,23 @@
     "initial": {
      "status": "sent",
      "date": "2026-12-04"
+    }
+   },
+   {
+    "id": "2026-12-07-madison-5",
+    "chapterId": "madison",
+    "type": "NO_RECENT_COMMS",
+    "summary": "The newest newsletter on the chapter page is labeled FY 2023 Q1, well over 45 days ago."
+   },
+   {
+    "id": "2026-12-07-newark-2",
+    "chapterId": "newark",
+    "type": "ACHIEVEMENT",
+    "summary": "A recent chapter message celebrates a big turnout at last week's event.",
+    "initial": {
+     "status": "snoozed",
+     "snoozeUntil": "2026-12-14",
+     "date": "2026-12-07"
     }
    }
   ]

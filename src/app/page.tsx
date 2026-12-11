@@ -17,12 +17,12 @@ export default function HomePage() {
     <div className="space-y-8">
       <div>
         <p className="text-lg text-muted">{fmtDate(TODAY, { weekday: true, year: true })}</p>
-        <h1 className="text-5xl font-semibold">Good morning! Here&apos;s your week.</h1>
+        <h1 className="text-5xl font-semibold">Good Morning! Here&apos;s Your Week.</h1>
       </div>
 
       <div className="grid items-start gap-8 lg:grid-cols-[2fr_1fr]">
         <div className="space-y-8">
-          <Card title="Open action items">
+          <Card title="Open Action Items">
             {openItems.length === 0 ? (
               <Empty>All caught up! Go get a scoop of something nice.</Empty>
             ) : (
@@ -44,7 +44,7 @@ export default function HomePage() {
             )}
           </Card>
 
-          <Card title="Recent actions" action={<Link href="/briefings?tab=log" className="text-plum underline underline-offset-4">Full log</Link>}>
+          <Card title="Recent Actions" action={<Link href="/briefings?tab=log" className="text-plum underline underline-offset-4">Full log</Link>}>
             {last5.length === 0 ? (
               <Empty>Nothing yet. Your first action will show up here.</Empty>
             ) : (
@@ -63,8 +63,8 @@ export default function HomePage() {
           </Card>
         </div>
 
-        <Card title="Upcoming events">
-          <p className="-mt-2 mb-3 text-muted">Next 14 days, all chapters</p>
+        <Card title="Upcoming Events">
+          <p className="-mt-2 mb-3 text-muted">Next 14 days</p>
           {upcoming.length === 0 ? (
             <Empty>No events in the next two weeks.</Empty>
           ) : (

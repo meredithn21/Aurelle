@@ -29,7 +29,7 @@ export default function AboutPage() {
           <p>Everything here is simulated: the Ice Cream Association of America, its chapters, people and data are made up, and nothing is ever sent.</p>
         </div>
       </Card>
-      <Card title="What's next for Aurelle">
+      <Card title="What's Next for Aurelle">
         <ul className="grid gap-x-8 gap-y-3 md:grid-cols-2">
           {NEXT.map((n) => (
             <li key={n.name}>
