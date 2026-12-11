@@ -480,7 +480,7 @@ const SOCIAL_NAME: Record<Social, string> = { linkedin: "LinkedIn", instagram: "
 
 function ContactCard({ website, email, social }: { website: string; email: string; social: Social[] }) {
   return (
-    <div className="rounded-2xl border-2 border-coral bg-white px-5 py-3 text-lg">
+    <div className="rounded-2xl border-2 border-[#BA4F6E] bg-white px-5 py-3 text-lg">
       <p className="flex items-center gap-2 text-muted">
         <GlobeIcon /> {website}
       </p>
@@ -488,7 +488,7 @@ function ContactCard({ website, email, social }: { website: string; email: strin
         <MailIcon /> {email}
       </p>
       {social.length > 0 && (
-        <div className="mt-2 flex gap-3 text-coral">
+        <div className="mt-2 flex gap-3 text-[#BA4F6E]">
           {social.map((k) => (
             <SocialIcon key={k} kind={k} />
           ))}
@@ -502,7 +502,7 @@ const iconProps = { width: 20, height: 20, viewBox: "0 0 24 24", fill: "none", s
 
 function GlobeIcon() {
   return (
-    <svg {...iconProps} className="shrink-0 text-coral" aria-hidden>
+    <svg {...iconProps} className="shrink-0 text-[#BA4F6E]" aria-hidden>
       <circle cx="12" cy="12" r="9" />
       <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
     </svg>
@@ -511,7 +511,7 @@ function GlobeIcon() {
 
 function MailIcon() {
   return (
-    <svg {...iconProps} className="shrink-0 text-coral" aria-hidden>
+    <svg {...iconProps} className="shrink-0 text-[#BA4F6E]" aria-hidden>
       <rect x="3" y="5" width="18" height="14" rx="2" />
       <path d="m3 7 9 6 9-6" />
     </svg>
