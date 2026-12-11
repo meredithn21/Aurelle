@@ -49,7 +49,7 @@ export default function LoginPage() {
         </form>
       </main>
       <footer className="bg-plum text-cream">
-        <div className="mx-auto flex max-w-6xl items-center gap-8 px-6 py-5">
+        <div className="mx-auto flex max-w-6xl items-baseline gap-8 px-6 py-5">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/brand/aurelle-logo-cream-footer.svg" alt="Aurelle" className="h-8 w-auto" />
           <nav aria-label="Footer" className="flex flex-1 gap-6">
