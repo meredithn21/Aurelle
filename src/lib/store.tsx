@@ -2,7 +2,7 @@
 
 // Demo state. Everything lives in React state and localStorage. Nothing here makes a network request.
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
-import { baseContacts, briefings, chapterById, latestFlags, label, TODAY, type Contact, type Mention, type Note } from "./data";
+import { addDays, baseContacts, briefings, chapterById, latestFlags, label, TODAY, type Contact, type Mention, type Note } from "./data";
 
 export type ItemStatus = "open" | "sent" | "dismissed" | "snoozed";
 export type ItemState = {
@@ -19,7 +19,7 @@ export type ActionKind = "Sent" | "Dismissed" | "Snoozed" | "Contact logged" | "
 export type Action = { id: string; date: string; kind: ActionKind; chapterId: string; text: string; itemId?: string };
 
 type State = {
-  v: 5;
+  v: 8;
   signedIn: boolean;
   items: Record<string, ItemState>;
   contacts: Contact[];
@@ -45,16 +45,25 @@ function seedActions(): Action[] {
   const kindFor: Record<string, ActionKind> = { sent: "Sent", dismissed: "Dismissed", snoozed: "Snoozed", contact_logged: "Contact logged" };
   const thisWeek = (liveBriefing?.items ?? [])
     .filter((i) => i.initial)
-    .map((i) => ({ date: TODAY, kind: kindFor[i.initial!.status], chapterId: i.chapterId, text: label(i.type), itemId: i.id }));
+    .map((i) => ({ date: i.initial!.date, kind: kindFor[i.initial!.status], chapterId: i.chapterId, text: label(i.type), itemId: i.id }));
   const nov30 = (briefings.find((b) => b.date === "2026-11-30")?.items ?? [])
     .filter((i) => i.outcome && kindFor[i.outcome])
-    .map((i) => ({ date: i.outcomeDate ?? "2026-11-30", kind: kindFor[i.outcome!], chapterId: i.chapterId, text: label(i.type), itemId: i.id }))
+    // A snoozed item's outcome date is when it comes back, so the snooze itself is dated early in that week (Mon to Wed).
+    .map((i, n) => ({
+      date: i.outcome === "snoozed" ? addDays("2026-11-30", n % 3) : (i.outcomeDate ?? "2026-11-30"),
+      kind: kindFor[i.outcome!],
+      chapterId: i.chapterId,
+      text: label(i.type),
+      itemId: i.id,
+    }))
     .sort((a, b) => b.date.localeCompare(a.date));
-  return [...thisWeek, ...nov30].slice(0, 50).map((a, n) => ({ ...a, id: `seed-${n}` }));
+  // Newest first; on the same day, mix chapters rather than grouping them.
+  const all = [...thisWeek, ...nov30].sort((a, b) => b.date.localeCompare(a.date) || (a.itemId.split("-").at(-1) ?? "").localeCompare(b.itemId.split("-").at(-1) ?? "") || a.chapterId.localeCompare(b.chapterId));
+  return all.slice(0, 50).map((a, n) => ({ ...a, id: `seed-${n}` }));
 }
 
 function initialState(): State {
-  return { v: 5, signedIn: false, items: seedItems(), contacts: [], addedNotes: [], noteEdits: {}, mentions: {}, actions: seedActions() };
+  return { v: 8, signedIn: false, items: seedItems(), contacts: [], addedNotes: [], noteEdits: {}, mentions: {}, actions: seedActions() };
 }
 
 type Toast = { id: number; text: string };
@@ -102,7 +111,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         const parsed = JSON.parse(raw);
         // Loading saved demo state once on mount; it can't be read during the server render.
         // eslint-disable-next-line react-hooks/set-state-in-effect
-        if (parsed && parsed.v === 5) setState(parsed);
+        if (parsed && parsed.v === 8) setState(parsed);
       }
     } catch {
       // Storage unavailable or corrupt: start fresh.

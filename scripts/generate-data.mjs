@@ -564,6 +564,36 @@ for (const week of mondays) {
     else if (snoozePick.includes(it)) it.initial = { status: "snoozed", snoozeUntil: addDays(TODAY, 7), date: TODAY };
     else it.initial = { status: "sent", date: TODAY };
   }
+  // Staff worked through carried-over items over the weekdays before the briefing (Tue Dec 1 to Mon Dec 7).
+  // Each chapter hears from us at most once a day, and never on the same day as another contact.
+  const nov30 = briefings.find((b) => b.date === "2026-11-30");
+  const keyOf = (it) => `${it.chapterId}|${it.type}|${flagOf[it.id].eventTitle ?? ""}`;
+  const prevOf = Object.fromEntries(nov30.items.map((p) => [keyOf(p), p]));
+  // If the Nov 30 version was already sent or logged, staff had set it aside that week instead, so no one is contacted twice about the same thing.
+  for (const it of carried) {
+    const p = prevOf[keyOf(it)];
+    if (p && it.initial.status === "sent" && (p.outcome === "sent" || p.outcome === "contact_logged")) {
+      p.outcome = "dismissed";
+      p.outcomeDate = nov30.date;
+    }
+  }
+  const DAYS = ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", TODAY];
+  const busy = new Set(
+    briefings.flatMap((b) => b.items.filter((x) => x.outcomeDate && ["sent", "contact_logged"].includes(x.outcome)).map((x) => `${x.chapterId}|${x.outcomeDate}`)),
+  );
+  ["buffalo|2026-12-03", "virginia-commonwealth|2026-12-02", "madison|2026-12-04"].forEach((k) => busy.add(k));
+  const load = Object.fromEntries(DAYS.map((d) => [d, 0]));
+  for (const it of [...carried].sort((x, y) => x.id.localeCompare(y.id))) {
+    const after = prevOf[keyOf(it)]?.outcome === "snoozed" ? "0000" : prevOf[keyOf(it)]?.outcomeDate ?? "0000";
+    const ok = DAYS.filter((d) => d > after && !busy.has(`${it.chapterId}|${d}`));
+    // Most of the work happened Tue to Fri; Monday morning only has a couple left.
+    const share = (d) => load[d] / (d === TODAY ? 2 : 6);
+    const day = (ok.length ? ok : [TODAY]).reduce((a, b) => (share(b) < share(a) ? b : a));
+    it.initial.date = day;
+    load[day]++;
+    busy.add(`${it.chapterId}|${day}`);
+  }
+  console.log({ handledByDay: load });
   console.log({ carriedOver: carried.length, sent: carried.length - rest, snoozed: snoozedN, dismissed: dismissedN });
 }
 
@@ -581,7 +611,7 @@ for (const b of briefings) {
 }
 for (const it of briefings.find((b) => b.live).items) {
   if (it.initial?.status === "sent") {
-    contacts.push({ id: nid("k"), date: TODAY, chapterId: it.chapterId, channel: "Aurelle email", staff: pick(STAFF), note: `Check-in sent: ${(LABELS[it.type] || it.type).toLowerCase()}.`, itemId: it.id });
+    contacts.push({ id: nid("k"), date: it.initial.date, chapterId: it.chapterId, channel: "Aurelle email", staff: pick(STAFF), note: `Check-in sent: ${(LABELS[it.type] || it.type).toLowerCase()}.`, itemId: it.id });
   }
 }
 // Recent contacts staff logged themselves, outside Aurelle, for a third of the chapters.

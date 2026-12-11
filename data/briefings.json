@@ -3758,8 +3758,8 @@
     "chapterId": "colorado-springs",
     "type": "NO_UPCOMING_EVENT",
     "summary": "No upcoming event is listed on the chapter page.",
-    "outcome": "contact_logged",
-    "outcomeDate": "2026-12-01",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-11-30",
     "inaccurate": false
    },
    {
@@ -3812,8 +3812,8 @@
     "chapterId": "madison",
     "type": "LEADERSHIP",
     "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
-    "outcome": "contact_logged",
-    "outcomeDate": "2026-12-02",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-11-30",
     "inaccurate": false
    },
    {
@@ -3848,8 +3848,8 @@
     "chapterId": "north-dakota",
     "type": "LEADERSHIP",
     "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
-    "outcome": "contact_logged",
-    "outcomeDate": "2026-12-02",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-11-30",
     "inaccurate": false
    },
    {
@@ -3866,8 +3866,8 @@
     "chapterId": "northern-vermont",
     "type": "NO_UPCOMING_EVENT",
     "summary": "No upcoming event is listed on the chapter page.",
-    "outcome": "sent",
-    "outcomeDate": "2026-12-01",
+    "outcome": "dismissed",
+    "outcomeDate": "2026-11-30",
     "inaccurate": false
    },
    {
@@ -3909,7 +3909,7 @@
     "initial": {
      "status": "snoozed",
      "snoozeUntil": "2026-12-14",
-     "date": "2026-12-07"
+     "date": "2026-12-02"
     }
    },
    {
@@ -3919,7 +3919,7 @@
     "summary": "A recent chapter message mentions an award or milestone.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-03"
     }
    },
    {
@@ -3929,7 +3929,7 @@
     "summary": "A recent chapter message asks readers for help.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-04"
     }
    },
    {
@@ -3939,7 +3939,7 @@
     "summary": "No upcoming event is listed on the chapter page.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-01"
     }
    },
    {
@@ -3949,7 +3949,7 @@
     "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-02"
     }
    },
    {
@@ -3959,7 +3959,7 @@
     "summary": "The leadership listing needs a look: No named leaders on the roster.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-03"
     }
    },
    {
@@ -3979,7 +3979,7 @@
     "summary": "No upcoming event is listed on the chapter page.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-01"
     }
    },
    {
@@ -3989,7 +3989,7 @@
     "summary": "Newsletter dates are fiscal-quarter labels that cannot be read as calendar dates; no date was assumed.",
     "initial": {
      "status": "dismissed",
-     "date": "2026-12-07"
+     "date": "2026-12-03"
     }
    },
    {
@@ -3999,7 +3999,7 @@
     "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-02"
     }
    },
    {
@@ -4019,7 +4019,7 @@
     "summary": "No upcoming event is listed on the chapter page.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-04"
     }
    },
    {
@@ -4029,7 +4029,7 @@
     "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-01"
     }
    },
    {
@@ -4039,7 +4039,7 @@
     "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-02"
     }
    },
    {
@@ -4049,7 +4049,7 @@
     "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-03"
     }
    },
    {
@@ -4059,7 +4059,7 @@
     "summary": "No upcoming event is listed on the chapter page.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-04"
     }
    },
    {
@@ -4069,7 +4069,7 @@
     "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-01"
     }
    },
    {
@@ -4079,7 +4079,7 @@
     "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-03"
     }
    },
    {
@@ -4089,7 +4089,7 @@
     "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-03"
     }
    },
    {
@@ -4100,7 +4100,7 @@
     "initial": {
      "status": "snoozed",
      "snoozeUntil": "2026-12-14",
-     "date": "2026-12-07"
+     "date": "2026-12-04"
     }
    },
    {
@@ -4110,7 +4110,7 @@
     "summary": "The leadership listing needs a look: Open roles listed: Education Co-chair, Outreach Coordinator.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-01"
     }
    },
    {
@@ -4120,7 +4120,7 @@
     "summary": "A recent chapter message asks readers for help.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-02"
     }
    },
    {
@@ -4130,7 +4130,7 @@
     "summary": "The leadership listing needs a look: No named leaders on the roster.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-04"
     }
    },
    {
@@ -4140,7 +4140,7 @@
     "summary": "The chapter page does not show a working way to reach the chapter online: A listed link does not load.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-01"
     }
    },
    {
@@ -4150,7 +4150,7 @@
     "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
     "initial": {
      "status": "sent",
-     "date": "2026-12-07"
+     "date": "2026-12-04"
     }
    }
   ]
