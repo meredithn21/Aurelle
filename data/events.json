@@ -1,1034 +1,1214 @@
 [
  {
-  "id": "e215",
-  "chapterId": "newark",
-  "title": "Newark: Waffle cone workshop",
-  "date": "2026-01-09",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m402",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Waffle cone workshop. Bring a friend!",
-    "date": "2025-12-25",
-    "url": "https://chapterintel.vercel.app/chapters/newark"
-   }
-  ]
- },
- {
-  "id": "e216",
-  "chapterId": "newark",
-  "title": "Newark: Board meet and greet",
-  "date": "2026-01-11",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m404",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Board meet and greet. Bring a friend!",
-    "date": "2026-01-01",
-    "url": "https://chapterintel.vercel.app/chapters/newark"
-   },
-   {
-    "id": "m403",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Board meet and greet. Bring a friend!",
-    "date": "2025-12-21",
-    "url": "https://chapterintel.vercel.app/chapters/newark"
-   }
-  ]
- },
- {
-  "id": "e236",
-  "chapterId": "northern-vermont",
-  "title": "Northern Vermont: New member coffee",
-  "date": "2026-01-13",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m445",
-    "sourceType": "Chapter page",
-    "quote": "Join us for New member coffee. Bring a friend!",
-    "date": "2025-12-25",
-    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
-   },
-   {
-    "id": "m444",
-    "sourceType": "Chapter message",
-    "quote": "Join us for New member coffee. Bring a friend!",
-    "date": "2025-12-22",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e251",
+  "id": "e227",
   "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Waffle cone workshop",
-  "date": "2026-01-13",
+  "title": "Virginia Commonwealth: Scoop shop tour",
+  "date": "2026-01-08",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m475",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Waffle cone workshop.",
+    "id": "m432",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Scoop shop tour. Bring a friend!",
+    "date": "2026-01-04",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   },
+   {
+    "id": "m431",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Scoop shop tour. Bring a friend!",
     "date": "2025-12-28",
     "url": null
    }
   ]
  },
  {
-  "id": "e268",
-  "chapterId": "wichita",
-  "title": "Wichita: Scoop shop tour",
-  "date": "2026-01-13",
+  "id": "e214",
+  "chapterId": "north-dakota",
+  "title": "North Dakota: Waffle cone workshop",
+  "date": "2026-01-09",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m503",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Scoop shop tour. Bring a friend!",
+    "id": "m408",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Waffle cone workshop.",
     "date": "2026-01-05",
     "url": null
    },
    {
-    "id": "m505",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Scoop shop tour. Bring a friend!",
-    "date": "2026-01-02",
-    "url": null
+    "id": "m406",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Waffle cone workshop. Bring a friend!",
+    "date": "2025-12-24",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
    },
    {
-    "id": "m504",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Scoop shop tour. Bring a friend!",
-    "date": "2025-12-22",
-    "url": null
+    "id": "m407",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Waffle cone workshop. Bring a friend!",
+    "date": "2025-12-19",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
    }
   ]
  },
  {
-  "id": "e252",
-  "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Small business clinic",
-  "date": "2026-01-17",
+  "id": "e197",
+  "chapterId": "newark",
+  "title": "Newark: Scoop shop tour",
+  "date": "2026-01-16",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m476",
+    "id": "m373",
     "sourceType": "Chapter message",
-    "quote": "Join us for Small business clinic. Bring a friend!",
+    "quote": "Join us for Scoop shop tour. Bring a friend!",
     "date": "2026-01-06",
+    "url": null
+   },
+   {
+    "id": "m372",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Scoop shop tour. Bring a friend!",
+    "date": "2025-12-31",
     "url": null
    }
   ]
  },
  {
-  "id": "e168",
-  "chapterId": "buffalo",
-  "title": "Buffalo: Holiday pint swap",
+  "id": "e184",
+  "chapterId": "greater-rochester",
+  "title": "Greater Rochester: Flavor pairing night",
+  "date": "2026-01-18",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m342",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Flavor pairing night. Bring a friend!",
+    "date": "2026-01-15",
+    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
+   },
+   {
+    "id": "m340",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Flavor pairing night. Bring a friend!",
+    "date": "2026-01-07",
+    "url": null
+   },
+   {
+    "id": "m341",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Flavor pairing night.",
+    "date": "2026-01-04",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e239",
+  "chapterId": "wichita",
+  "title": "Wichita: Kickoff mixer",
   "date": "2026-01-20",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m304",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Holiday pint swap. Bring a friend!",
-    "date": "2026-01-15",
-    "url": "https://chapterintel.vercel.app/chapters/buffalo"
-   },
-   {
-    "id": "m303",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Holiday pint swap.",
-    "date": "2026-01-02",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e199",
-  "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Sundae science night",
-  "date": "2026-01-23",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m368",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Sundae science night. Bring a friend!",
-    "date": "2026-01-15",
-    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
-   },
-   {
-    "id": "m367",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Sundae science night.",
-    "date": "2026-01-03",
-    "url": null
-   },
-   {
-    "id": "m369",
+    "id": "m458",
     "sourceType": "Chapter message",
-    "quote": "Join us for Sundae science night. Bring a friend!",
-    "date": "2026-01-02",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e267",
-  "chapterId": "wichita",
-  "title": "Wichita: Back-to-school scoop social",
-  "date": "2026-01-24",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m502",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Back-to-school scoop social.",
-    "date": "2026-01-18",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e233",
-  "chapterId": "north-dakota",
-  "title": "North Dakota: Holiday pint swap",
-  "date": "2026-01-25",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m438",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Holiday pint swap. Bring a friend!",
-    "date": "2026-01-16",
-    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
-   },
-   {
-    "id": "m437",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Holiday pint swap.",
-    "date": "2026-01-13",
+    "quote": "Join us for Kickoff mixer. Bring a friend!",
+    "date": "2026-01-07",
     "url": null
    },
    {
-    "id": "m436",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Holiday pint swap. Bring a friend!",
-    "date": "2026-01-10",
-    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
-   }
-  ]
- },
- {
-  "id": "e237",
-  "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Spring churn social",
-  "date": "2026-02-04",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m446",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Spring churn social. Bring a friend!",
-    "date": "2026-01-18",
-    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
-   },
-   {
-    "id": "m447",
+    "id": "m459",
     "sourceType": "Chapter message",
-    "quote": "Join us for Spring churn social. Bring a friend!",
-    "date": "2026-01-13",
+    "quote": "Join us for Kickoff mixer. Bring a friend!",
+    "date": "2025-12-31",
     "url": null
-   }
-  ]
- },
- {
-  "id": "e217",
-  "chapterId": "newark",
-  "title": "Newark: Back-to-school scoop social",
-  "date": "2026-02-05",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m407",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
-    "date": "2026-02-02",
-    "url": "https://chapterintel.vercel.app/chapters/newark"
-   },
-   {
-    "id": "m405",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
-    "date": "2026-01-28",
-    "url": "https://chapterintel.vercel.app/chapters/newark"
-   },
-   {
-    "id": "m406",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
-    "date": "2026-01-22",
-    "url": "https://chapterintel.vercel.app/chapters/newark"
-   }
-  ]
- },
- {
-  "id": "e214",
-  "chapterId": "madison",
-  "title": "Madison: Sundae science night",
-  "date": "2026-02-07",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m399",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Sundae science night. Bring a friend!",
-    "date": "2026-02-04",
-    "url": "https://chapterintel.vercel.app/chapters/madison"
-   },
-   {
-    "id": "m400",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Sundae science night. Bring a friend!",
-    "date": "2026-02-04",
-    "url": null
-   },
-   {
-    "id": "m401",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Sundae science night. Bring a friend!",
-    "date": "2026-01-20",
-    "url": "https://chapterintel.vercel.app/chapters/madison"
    }
   ]
  },
  {
   "id": "e169",
-  "chapterId": "buffalo",
-  "title": "Buffalo: Summer cone crawl",
-  "date": "2026-02-08",
+  "chapterId": "duluth",
+  "title": "Duluth: Sundae science night",
+  "date": "2026-01-21",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m305",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Summer cone crawl. Bring a friend!",
-    "date": "2026-01-31",
-    "url": "https://chapterintel.vercel.app/chapters/buffalo"
+    "id": "m311",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Sundae science night. Bring a friend!",
+    "date": "2026-01-08",
+    "url": null
    },
    {
-    "id": "m306",
+    "id": "m310",
     "sourceType": "Newsletter",
-    "quote": "Save the date: Summer cone crawl.",
-    "date": "2026-01-27",
+    "quote": "Save the date: Sundae science night.",
+    "date": "2025-12-30",
     "url": null
    }
   ]
  },
  {
-  "id": "e253",
-  "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Food safety refresher",
-  "date": "2026-02-10",
+  "id": "e153",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Dairy farm field day",
+  "date": "2026-01-24",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m478",
+    "id": "m277",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Dairy farm field day. Bring a friend!",
+    "date": "2026-01-15",
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
+   },
+   {
+    "id": "m278",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Dairy farm field day.",
+    "date": "2026-01-09",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e216",
+  "chapterId": "northern-vermont",
+  "title": "Northern Vermont: New member coffee",
+  "date": "2026-02-03",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m411",
     "sourceType": "Chapter message",
-    "quote": "Join us for Food safety refresher. Bring a friend!",
-    "date": "2026-02-06",
+    "quote": "Join us for New member coffee. Bring a friend!",
+    "date": "2026-01-22",
     "url": null
    },
    {
-    "id": "m477",
+    "id": "m412",
+    "sourceType": "Chapter message",
+    "quote": "Join us for New member coffee. Bring a friend!",
+    "date": "2026-01-13",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e170",
+  "chapterId": "duluth",
+  "title": "Duluth: Kickoff mixer",
+  "date": "2026-02-04",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m312",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Kickoff mixer. Bring a friend!",
+    "date": "2026-01-30",
+    "url": null
+   },
+   {
+    "id": "m313",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Kickoff mixer.",
+    "date": "2026-01-28",
+    "url": null
+   },
+   {
+    "id": "m314",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Kickoff mixer.",
+    "date": "2026-01-20",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e228",
+  "chapterId": "virginia-commonwealth",
+  "title": "Virginia Commonwealth: Holiday pint swap",
+  "date": "2026-02-05",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m435",
     "sourceType": "Chapter page",
-    "quote": "Join us for Food safety refresher. Bring a friend!",
+    "quote": "Join us for Holiday pint swap. Bring a friend!",
+    "date": "2026-01-27",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   },
+   {
+    "id": "m434",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Holiday pint swap.",
+    "date": "2026-01-24",
+    "url": null
+   },
+   {
+    "id": "m433",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Holiday pint swap. Bring a friend!",
     "date": "2026-01-21",
     "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
    }
   ]
  },
  {
-  "id": "e200",
+  "id": "e185",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Holiday pint swap",
-  "date": "2026-02-19",
+  "title": "Greater Rochester: New member coffee",
+  "date": "2026-02-06",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m371",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Holiday pint swap.",
-    "date": "2026-02-12",
-    "url": null
-   },
-   {
-    "id": "m372",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Holiday pint swap. Bring a friend!",
-    "date": "2026-02-05",
-    "url": null
-   },
-   {
-    "id": "m370",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Holiday pint swap.",
-    "date": "2026-02-03",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e186",
-  "chapterId": "duluth",
-  "title": "Duluth: Flavor pairing night",
-  "date": "2026-02-21",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m339",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Flavor pairing night. Bring a friend!",
-    "date": "2026-02-18",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e269",
-  "chapterId": "wichita",
-  "title": "Wichita: Waffle cone workshop",
-  "date": "2026-02-22",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m506",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Waffle cone workshop. Bring a friend!",
-    "date": "2026-01-31",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e218",
-  "chapterId": "newark",
-  "title": "Newark: Waffle cone workshop",
-  "date": "2026-02-26",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m408",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Waffle cone workshop. Bring a friend!",
-    "date": "2026-02-13",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e234",
-  "chapterId": "north-dakota",
-  "title": "North Dakota: Back-to-school scoop social",
-  "date": "2026-03-03",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m440",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
-    "date": "2026-02-21",
-    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
-   },
-   {
-    "id": "m441",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
-    "date": "2026-02-14",
-    "url": null
-   },
-   {
-    "id": "m439",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
-    "date": "2026-02-09",
-    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
-   }
-  ]
- },
- {
-  "id": "e239",
-  "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Summer cone crawl",
-  "date": "2026-03-03",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m449",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Summer cone crawl. Bring a friend!",
-    "date": "2026-02-26",
-    "url": null
-   },
-   {
-    "id": "m450",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Summer cone crawl.",
-    "date": "2026-02-14",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e254",
-  "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Frozen custard 101",
-  "date": "2026-03-04",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m479",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Frozen custard 101. Bring a friend!",
-    "date": "2026-02-14",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e188",
-  "chapterId": "duluth",
-  "title": "Duluth: New member coffee",
-  "date": "2026-03-06",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m342",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: New member coffee.",
-    "date": "2026-03-01",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e187",
-  "chapterId": "duluth",
-  "title": "Duluth: Spring churn social",
-  "date": "2026-03-11",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m340",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Spring churn social. Bring a friend!",
-    "date": "2026-03-02",
-    "url": null
-   },
-   {
-    "id": "m341",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Spring churn social. Bring a friend!",
-    "date": "2026-02-28",
-    "url": "https://chapterintel.vercel.app/chapters/duluth"
-   }
-  ]
- },
- {
-  "id": "e202",
-  "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Food safety refresher",
-  "date": "2026-03-12",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m376",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Food safety refresher. Bring a friend!",
-    "date": "2026-03-02",
-    "url": null
-   },
-   {
-    "id": "m375",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Food safety refresher. Bring a friend!",
-    "date": "2026-02-24",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e219",
-  "chapterId": "newark",
-  "title": "Newark: Board meet and greet",
-  "date": "2026-03-13",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m411",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Board meet and greet.",
-    "date": "2026-03-09",
-    "url": null
-   },
-   {
-    "id": "m409",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Board meet and greet. Bring a friend!",
-    "date": "2026-02-25",
-    "url": "https://chapterintel.vercel.app/chapters/newark"
-   },
-   {
-    "id": "m410",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Board meet and greet. Bring a friend!",
-    "date": "2026-02-20",
-    "url": "https://chapterintel.vercel.app/chapters/newark"
-   }
-  ]
- },
- {
-  "id": "e220",
-  "chapterId": "newark",
-  "title": "Newark: New member coffee",
-  "date": "2026-03-14",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m412",
+    "id": "m343",
     "sourceType": "Chapter message",
     "quote": "Join us for New member coffee. Bring a friend!",
-    "date": "2026-03-05",
+    "date": "2026-02-02",
     "url": null
    },
    {
-    "id": "m413",
+    "id": "m344",
     "sourceType": "Chapter page",
     "quote": "Join us for New member coffee. Bring a friend!",
-    "date": "2026-02-21",
+    "date": "2026-01-24",
+    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
+   },
+   {
+    "id": "m345",
+    "sourceType": "Chapter page",
+    "quote": "Join us for New member coffee. Bring a friend!",
+    "date": "2026-01-22",
+    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
+   }
+  ]
+ },
+ {
+  "id": "e199",
+  "chapterId": "newark",
+  "title": "Newark: Scoop shop tour",
+  "date": "2026-02-06",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m378",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Scoop shop tour. Bring a friend!",
+    "date": "2026-01-22",
     "url": "https://chapterintel.vercel.app/chapters/newark"
-   }
-  ]
- },
- {
-  "id": "e255",
-  "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Waffle cone workshop",
-  "date": "2026-03-14",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
+   },
    {
-    "id": "m480",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Waffle cone workshop. Bring a friend!",
-    "date": "2026-02-28",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e270",
-  "chapterId": "wichita",
-  "title": "Wichita: Spring churn social",
-  "date": "2026-03-20",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m507",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Spring churn social. Bring a friend!",
-    "date": "2026-03-07",
+    "id": "m377",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Scoop shop tour.",
+    "date": "2026-01-21",
     "url": null
    }
   ]
  },
  {
   "id": "e171",
-  "chapterId": "buffalo",
-  "title": "Buffalo: Food safety refresher",
-  "date": "2026-03-21",
+  "chapterId": "duluth",
+  "title": "Duluth: New member coffee",
+  "date": "2026-02-07",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m309",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Food safety refresher.",
-    "date": "2026-03-13",
+    "id": "m315",
+    "sourceType": "Chapter message",
+    "quote": "Join us for New member coffee. Bring a friend!",
+    "date": "2026-02-03",
     "url": null
    },
    {
-    "id": "m308",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Food safety refresher. Bring a friend!",
-    "date": "2026-03-08",
+    "id": "m317",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: New member coffee.",
+    "date": "2026-02-03",
+    "url": null
+   },
+   {
+    "id": "m316",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: New member coffee.",
+    "date": "2026-01-31",
     "url": null
    }
   ]
  },
  {
-  "id": "e201",
-  "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Waffle cone workshop",
-  "date": "2026-03-22",
+  "id": "e198",
+  "chapterId": "newark",
+  "title": "Newark: Back-to-school scoop social",
+  "date": "2026-02-15",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
     "id": "m374",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
+    "date": "2026-02-06",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   },
+   {
+    "id": "m376",
     "sourceType": "Chapter message",
-    "quote": "Join us for Waffle cone workshop. Bring a friend!",
-    "date": "2026-03-17",
+    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
+    "date": "2026-01-30",
     "url": null
    },
    {
-    "id": "m373",
+    "id": "m375",
     "sourceType": "Chapter message",
-    "quote": "Join us for Waffle cone workshop. Bring a friend!",
-    "date": "2026-03-01",
+    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
+    "date": "2026-01-25",
     "url": null
-   }
-  ]
- },
- {
-  "id": "e271",
-  "chapterId": "wichita",
-  "title": "Wichita: Frozen custard 101",
-  "date": "2026-03-24",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m510",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Frozen custard 101. Bring a friend!",
-    "date": "2026-03-21",
-    "url": "https://chapterintel.vercel.app/chapters/wichita"
-   },
-   {
-    "id": "m509",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Frozen custard 101.",
-    "date": "2026-03-12",
-    "url": null
-   },
-   {
-    "id": "m508",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Frozen custard 101. Bring a friend!",
-    "date": "2026-03-10",
-    "url": "https://chapterintel.vercel.app/chapters/wichita"
-   }
-  ]
- },
- {
-  "id": "e238",
-  "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Small business clinic",
-  "date": "2026-03-25",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m448",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Small business clinic. Bring a friend!",
-    "date": "2026-03-14",
-    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
-   }
-  ]
- },
- {
-  "id": "e170",
-  "chapterId": "buffalo",
-  "title": "Buffalo: Kickoff mixer",
-  "date": "2026-03-26",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m307",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Kickoff mixer. Bring a friend!",
-    "date": "2026-03-08",
-    "url": "https://chapterintel.vercel.app/chapters/buffalo"
    }
   ]
  },
  {
   "id": "e240",
-  "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Frozen custard 101",
-  "date": "2026-04-03",
+  "chapterId": "wichita",
+  "title": "Wichita: Kickoff mixer",
+  "date": "2026-02-17",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m452",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Frozen custard 101. Bring a friend!",
-    "date": "2026-03-27",
-    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
-   },
-   {
-    "id": "m453",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Frozen custard 101. Bring a friend!",
-    "date": "2026-03-24",
+    "id": "m461",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Kickoff mixer.",
+    "date": "2026-02-13",
     "url": null
    },
    {
-    "id": "m451",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Frozen custard 101. Bring a friend!",
-    "date": "2026-03-21",
-    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+    "id": "m462",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Kickoff mixer. Bring a friend!",
+    "date": "2026-02-04",
+    "url": null
+   },
+   {
+    "id": "m460",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Kickoff mixer.",
+    "date": "2026-01-26",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e154",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Flavor pairing night",
+  "date": "2026-02-23",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m279",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Flavor pairing night. Bring a friend!",
+    "date": "2026-02-20",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e241",
+  "chapterId": "wichita",
+  "title": "Wichita: Spring churn social",
+  "date": "2026-02-23",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m463",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Spring churn social. Bring a friend!",
+    "date": "2026-02-20",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e195",
+  "chapterId": "madison",
+  "title": "Madison: Kickoff mixer",
+  "date": "2026-02-25",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m368",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Kickoff mixer.",
+    "date": "2026-02-18",
+    "url": null
+   },
+   {
+    "id": "m369",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Kickoff mixer. Bring a friend!",
+    "date": "2026-02-11",
+    "url": null
+   },
+   {
+    "id": "m367",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Kickoff mixer.",
+    "date": "2026-02-09",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e187",
+  "chapterId": "greater-rochester",
+  "title": "Greater Rochester: Dairy farm field day",
+  "date": "2026-03-12",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m349",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Dairy farm field day. Bring a friend!",
+    "date": "2026-02-27",
+    "url": null
+   },
+   {
+    "id": "m351",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Dairy farm field day.",
+    "date": "2026-02-26",
+    "url": null
+   },
+   {
+    "id": "m350",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Dairy farm field day.",
+    "date": "2026-02-22",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e217",
+  "chapterId": "northern-vermont",
+  "title": "Northern Vermont: Spring churn social",
+  "date": "2026-03-12",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m414",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Spring churn social.",
+    "date": "2026-02-27",
+    "url": null
+   },
+   {
+    "id": "m413",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Spring churn social. Bring a friend!",
+    "date": "2026-02-18",
+    "url": null
    }
   ]
  },
  {
   "id": "e172",
-  "chapterId": "buffalo",
-  "title": "Buffalo: Scoop shop tour",
-  "date": "2026-04-07",
+  "chapterId": "duluth",
+  "title": "Duluth: Summer cone crawl",
+  "date": "2026-03-15",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m310",
+    "id": "m318",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Summer cone crawl. Bring a friend!",
+    "date": "2026-03-11",
+    "url": null
+   },
+   {
+    "id": "m319",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Summer cone crawl. Bring a friend!",
+    "date": "2026-03-04",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e196",
+  "chapterId": "madison",
+  "title": "Madison: Scoop shop tour",
+  "date": "2026-03-15",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m371",
     "sourceType": "Chapter message",
     "quote": "Join us for Scoop shop tour. Bring a friend!",
-    "date": "2026-03-30",
+    "date": "2026-03-10",
+    "url": null
+   },
+   {
+    "id": "m370",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Scoop shop tour. Bring a friend!",
+    "date": "2026-02-22",
     "url": null
    }
   ]
  },
  {
-  "id": "e203",
+  "id": "e186",
   "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Summer cone crawl",
-  "date": "2026-04-07",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m377",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Summer cone crawl. Bring a friend!",
-    "date": "2026-03-29",
-    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
-   },
-   {
-    "id": "m379",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Summer cone crawl. Bring a friend!",
-    "date": "2026-03-22",
-    "url": null
-   },
-   {
-    "id": "m378",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Summer cone crawl. Bring a friend!",
-    "date": "2026-03-17",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e204",
-  "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Food safety refresher",
-  "date": "2026-04-07",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m381",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Food safety refresher. Bring a friend!",
-    "date": "2026-03-23",
-    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
-   },
-   {
-    "id": "m380",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Food safety refresher.",
-    "date": "2026-03-22",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e185",
-  "chapterId": "colorado-springs",
-  "title": "Colorado Springs: Flavor pairing night",
-  "date": "2026-04-08",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m338",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Flavor pairing night. Bring a friend!",
-    "date": "2026-04-04",
-    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
-   },
-   {
-    "id": "m337",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Flavor pairing night. Bring a friend!",
-    "date": "2026-03-24",
-    "url": "https://chapterintel.vercel.app/chapters/colorado-springs"
-   },
-   {
-    "id": "m336",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Flavor pairing night. Bring a friend!",
-    "date": "2026-03-21",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e273",
-  "chapterId": "wichita",
-  "title": "Wichita: Frozen custard 101",
-  "date": "2026-04-09",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m513",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Frozen custard 101. Bring a friend!",
-    "date": "2026-04-06",
-    "url": "https://chapterintel.vercel.app/chapters/wichita"
-   },
-   {
-    "id": "m514",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Frozen custard 101.",
-    "date": "2026-04-03",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e173",
-  "chapterId": "buffalo",
-  "title": "Buffalo: Dairy farm field day",
-  "date": "2026-04-10",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m311",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Dairy farm field day.",
-    "date": "2026-03-28",
-    "url": null
-   },
-   {
-    "id": "m312",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Dairy farm field day. Bring a friend!",
-    "date": "2026-03-19",
-    "url": "https://chapterintel.vercel.app/chapters/buffalo"
-   }
-  ]
- },
- {
-  "id": "e190",
-  "chapterId": "duluth",
-  "title": "Duluth: Dairy farm field day",
-  "date": "2026-04-12",
+  "title": "Greater Rochester: Spring churn social",
+  "date": "2026-03-17",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
     "id": "m346",
     "sourceType": "Chapter message",
-    "quote": "Join us for Dairy farm field day. Bring a friend!",
-    "date": "2026-04-08",
+    "quote": "Join us for Spring churn social. Bring a friend!",
+    "date": "2026-03-10",
     "url": null
    },
    {
     "id": "m347",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Dairy farm field day. Bring a friend!",
-    "date": "2026-03-30",
-    "url": "https://chapterintel.vercel.app/chapters/duluth"
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Spring churn social.",
+    "date": "2026-03-06",
+    "url": null
    },
    {
     "id": "m348",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Dairy farm field day. Bring a friend!",
-    "date": "2026-03-28",
-    "url": "https://chapterintel.vercel.app/chapters/duluth"
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Spring churn social.",
+    "date": "2026-03-03",
+    "url": null
    }
   ]
  },
  {
-  "id": "e222",
-  "chapterId": "newark",
-  "title": "Newark: Kickoff mixer",
-  "date": "2026-04-13",
+  "id": "e155",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Small business clinic",
+  "date": "2026-03-21",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m417",
+    "id": "m281",
     "sourceType": "Newsletter",
-    "quote": "Save the date: Kickoff mixer.",
-    "date": "2026-03-31",
+    "quote": "Save the date: Small business clinic.",
+    "date": "2026-03-10",
     "url": null
    },
    {
-    "id": "m416",
+    "id": "m280",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Small business clinic. Bring a friend!",
+    "date": "2026-03-07",
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
+   }
+  ]
+ },
+ {
+  "id": "e200",
+  "chapterId": "newark",
+  "title": "Newark: Back-to-school scoop social",
+  "date": "2026-03-21",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m380",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
+    "date": "2026-03-08",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   },
+   {
+    "id": "m381",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
+    "date": "2026-03-08",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   },
+   {
+    "id": "m379",
     "sourceType": "Chapter message",
-    "quote": "Join us for Kickoff mixer. Bring a friend!",
+    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
+    "date": "2026-03-02",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e229",
+  "chapterId": "virginia-commonwealth",
+  "title": "Virginia Commonwealth: Spring churn social",
+  "date": "2026-03-21",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m437",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Spring churn social. Bring a friend!",
+    "date": "2026-03-11",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   },
+   {
+    "id": "m438",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Spring churn social. Bring a friend!",
+    "date": "2026-03-04",
+    "url": null
+   },
+   {
+    "id": "m436",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Spring churn social. Bring a friend!",
+    "date": "2026-02-27",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "e215",
+  "chapterId": "north-dakota",
+  "title": "North Dakota: Food safety refresher",
+  "date": "2026-03-24",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m409",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Food safety refresher. Bring a friend!",
+    "date": "2026-03-15",
+    "url": null
+   },
+   {
+    "id": "m410",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Food safety refresher. Bring a friend!",
+    "date": "2026-03-03",
+    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
+   }
+  ]
+ },
+ {
+  "id": "e242",
+  "chapterId": "wichita",
+  "title": "Wichita: Food safety refresher",
+  "date": "2026-03-24",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m465",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Food safety refresher.",
+    "date": "2026-03-03",
+    "url": null
+   },
+   {
+    "id": "m464",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Food safety refresher.",
+    "date": "2026-03-02",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e201",
+  "chapterId": "newark",
+  "title": "Newark: Holiday pint swap",
+  "date": "2026-03-25",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m382",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Holiday pint swap. Bring a friend!",
+    "date": "2026-03-12",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   }
+  ]
+ },
+ {
+  "id": "e173",
+  "chapterId": "duluth",
+  "title": "Duluth: Scoop shop tour",
+  "date": "2026-03-26",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m320",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Scoop shop tour. Bring a friend!",
+    "date": "2026-03-22",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   },
+   {
+    "id": "m321",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Scoop shop tour. Bring a friend!",
+    "date": "2026-03-18",
+    "url": null
+   },
+   {
+    "id": "m322",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Scoop shop tour. Bring a friend!",
+    "date": "2026-03-04",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e243",
+  "chapterId": "wichita",
+  "title": "Wichita: New member coffee",
+  "date": "2026-03-26",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m466",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: New member coffee.",
+    "date": "2026-03-16",
+    "url": null
+   },
+   {
+    "id": "m467",
+    "sourceType": "Chapter page",
+    "quote": "Join us for New member coffee. Bring a friend!",
+    "date": "2026-03-14",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "e231",
+  "chapterId": "virginia-commonwealth",
+  "title": "Virginia Commonwealth: Spring churn social",
+  "date": "2026-04-04",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m442",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Spring churn social. Bring a friend!",
+    "date": "2026-03-16",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   },
+   {
+    "id": "m441",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Spring churn social. Bring a friend!",
+    "date": "2026-03-13",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e202",
+  "chapterId": "newark",
+  "title": "Newark: New member coffee",
+  "date": "2026-04-06",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m383",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: New member coffee.",
+    "date": "2026-03-30",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e157",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Back-to-school scoop social",
+  "date": "2026-04-07",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m286",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Back-to-school scoop social.",
+    "date": "2026-04-04",
+    "url": null
+   },
+   {
+    "id": "m285",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Back-to-school scoop social.",
+    "date": "2026-03-28",
+    "url": null
+   },
+   {
+    "id": "m287",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
     "date": "2026-03-22",
     "url": null
    }
   ]
  },
  {
-  "id": "e235",
-  "chapterId": "north-dakota",
-  "title": "North Dakota: Small business clinic",
+  "id": "e203",
+  "chapterId": "newark",
+  "title": "Newark: Frozen custard 101",
+  "date": "2026-04-08",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m384",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Frozen custard 101. Bring a friend!",
+    "date": "2026-03-19",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e174",
+  "chapterId": "duluth",
+  "title": "Duluth: Frozen custard 101",
+  "date": "2026-04-11",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m323",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Frozen custard 101.",
+    "date": "2026-03-29",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e188",
+  "chapterId": "greater-rochester",
+  "title": "Greater Rochester: Frozen custard 101",
   "date": "2026-04-15",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m352",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Frozen custard 101. Bring a friend!",
+    "date": "2026-04-01",
+    "url": null
+   },
+   {
+    "id": "m353",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Frozen custard 101. Bring a friend!",
+    "date": "2026-03-28",
+    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
+   },
+   {
+    "id": "m354",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Frozen custard 101. Bring a friend!",
+    "date": "2026-03-28",
+    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
+   }
+  ]
+ },
+ {
+  "id": "e156",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Sundae science night",
+  "date": "2026-04-17",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m284",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Sundae science night.",
+    "date": "2026-04-09",
+    "url": null
+   },
+   {
+    "id": "m283",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Sundae science night. Bring a friend!",
+    "date": "2026-04-06",
+    "url": null
+   },
+   {
+    "id": "m282",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Sundae science night.",
+    "date": "2026-03-27",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e230",
+  "chapterId": "virginia-commonwealth",
+  "title": "Virginia Commonwealth: Kickoff mixer",
+  "date": "2026-04-18",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m440",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Kickoff mixer. Bring a friend!",
+    "date": "2026-04-08",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   },
+   {
+    "id": "m439",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Kickoff mixer. Bring a friend!",
+    "date": "2026-04-02",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "e218",
+  "chapterId": "northern-vermont",
+  "title": "Northern Vermont: Back-to-school scoop social",
+  "date": "2026-04-21",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m415",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
+    "date": "2026-04-11",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "e244",
+  "chapterId": "wichita",
+  "title": "Wichita: Scoop shop tour",
+  "date": "2026-04-23",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m468",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Scoop shop tour. Bring a friend!",
+    "date": "2026-04-18",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   },
+   {
+    "id": "m469",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Scoop shop tour. Bring a friend!",
+    "date": "2026-04-08",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   },
+   {
+    "id": "m470",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Scoop shop tour.",
+    "date": "2026-04-03",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e246",
+  "chapterId": "wichita",
+  "title": "Wichita: Dairy farm field day",
+  "date": "2026-05-13",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m472",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Dairy farm field day.",
+    "date": "2026-04-27",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e175",
+  "chapterId": "duluth",
+  "title": "Duluth: Back-to-school scoop social",
+  "date": "2026-05-14",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m325",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
+    "date": "2026-05-06",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   },
+   {
+    "id": "m324",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
+    "date": "2026-04-23",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e219",
+  "chapterId": "northern-vermont",
+  "title": "Northern Vermont: Small business clinic",
+  "date": "2026-05-14",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m417",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Small business clinic. Bring a friend!",
+    "date": "2026-05-06",
+    "url": null
+   },
+   {
+    "id": "m416",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Small business clinic. Bring a friend!",
+    "date": "2026-04-30",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e204",
+  "chapterId": "newark",
+  "title": "Newark: Dairy farm field day",
+  "date": "2026-05-16",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m385",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Dairy farm field day. Bring a friend!",
+    "date": "2026-05-10",
+    "url": null
+   },
+   {
+    "id": "m387",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Dairy farm field day. Bring a friend!",
+    "date": "2026-05-10",
+    "url": null
+   },
+   {
+    "id": "m386",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Dairy farm field day.",
+    "date": "2026-04-26",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e245",
+  "chapterId": "wichita",
+  "title": "Wichita: Small business clinic",
+  "date": "2026-05-17",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m471",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Small business clinic. Bring a friend!",
+    "date": "2026-05-07",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e158",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Spring churn social",
+  "date": "2026-05-25",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m288",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Spring churn social. Bring a friend!",
+    "date": "2026-05-20",
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
+   },
+   {
+    "id": "m290",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Spring churn social. Bring a friend!",
+    "date": "2026-05-16",
+    "url": null
+   },
+   {
+    "id": "m289",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Spring churn social. Bring a friend!",
+    "date": "2026-05-09",
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
+   }
+  ]
+ },
+ {
+  "id": "e232",
+  "chapterId": "virginia-commonwealth",
+  "title": "Virginia Commonwealth: Small business clinic",
+  "date": "2026-05-25",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
@@ -1036,1687 +1216,1264 @@
     "id": "m443",
     "sourceType": "Chapter page",
     "quote": "Join us for Small business clinic. Bring a friend!",
-    "date": "2026-04-05",
-    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
-   },
-   {
-    "id": "m442",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Small business clinic. Bring a friend!",
-    "date": "2026-03-30",
-    "url": "https://chapterintel.vercel.app/chapters/north-dakota"
-   }
-  ]
- },
- {
-  "id": "e241",
-  "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Board meet and greet",
-  "date": "2026-04-15",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m454",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Board meet and greet. Bring a friend!",
-    "date": "2026-03-31",
-    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
-   },
-   {
-    "id": "m455",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Board meet and greet. Bring a friend!",
-    "date": "2026-03-25",
-    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
-   }
-  ]
- },
- {
-  "id": "e221",
-  "chapterId": "newark",
-  "title": "Newark: Waffle cone workshop",
-  "date": "2026-04-16",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m414",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Waffle cone workshop. Bring a friend!",
-    "date": "2026-04-04",
-    "url": null
-   },
-   {
-    "id": "m415",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Waffle cone workshop. Bring a friend!",
-    "date": "2026-03-26",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e189",
-  "chapterId": "duluth",
-  "title": "Duluth: Spring churn social",
-  "date": "2026-04-17",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m345",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Spring churn social. Bring a friend!",
-    "date": "2026-04-14",
-    "url": "https://chapterintel.vercel.app/chapters/duluth"
-   },
-   {
-    "id": "m343",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Spring churn social. Bring a friend!",
-    "date": "2026-04-06",
-    "url": null
-   },
-   {
-    "id": "m344",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Spring churn social.",
-    "date": "2026-04-03",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e256",
-  "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Spring churn social",
-  "date": "2026-04-23",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m481",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Spring churn social.",
-    "date": "2026-04-12",
-    "url": null
-   },
-   {
-    "id": "m482",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Spring churn social.",
-    "date": "2026-04-08",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e272",
-  "chapterId": "wichita",
-  "title": "Wichita: Food safety refresher",
-  "date": "2026-04-23",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m511",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Food safety refresher.",
-    "date": "2026-04-14",
-    "url": null
-   },
-   {
-    "id": "m512",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Food safety refresher. Bring a friend!",
-    "date": "2026-04-10",
-    "url": "https://chapterintel.vercel.app/chapters/wichita"
-   }
-  ]
- },
- {
-  "id": "e242",
-  "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Summer cone crawl",
-  "date": "2026-05-04",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m456",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Summer cone crawl. Bring a friend!",
-    "date": "2026-04-28",
-    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
-   },
-   {
-    "id": "m458",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Summer cone crawl. Bring a friend!",
-    "date": "2026-04-19",
-    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
-   },
-   {
-    "id": "m457",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Summer cone crawl.",
-    "date": "2026-04-12",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e223",
-  "chapterId": "newark",
-  "title": "Newark: Flavor pairing night",
-  "date": "2026-05-06",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m418",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Flavor pairing night. Bring a friend!",
-    "date": "2026-04-26",
-    "url": "https://chapterintel.vercel.app/chapters/newark"
-   }
-  ]
- },
- {
-  "id": "e274",
-  "chapterId": "wichita",
-  "title": "Wichita: New member coffee",
-  "date": "2026-05-11",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m515",
-    "sourceType": "Chapter page",
-    "quote": "Join us for New member coffee. Bring a friend!",
     "date": "2026-05-08",
-    "url": "https://chapterintel.vercel.app/chapters/wichita"
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
    },
    {
-    "id": "m517",
-    "sourceType": "Chapter page",
-    "quote": "Join us for New member coffee. Bring a friend!",
-    "date": "2026-05-06",
-    "url": "https://chapterintel.vercel.app/chapters/wichita"
-   },
-   {
-    "id": "m516",
+    "id": "m444",
     "sourceType": "Chapter message",
-    "quote": "Join us for New member coffee. Bring a friend!",
-    "date": "2026-05-01",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e205",
-  "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Scoop shop tour",
-  "date": "2026-05-16",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m383",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Scoop shop tour. Bring a friend!",
+    "quote": "Join us for Small business clinic. Bring a friend!",
     "date": "2026-05-03",
-    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
-   },
-   {
-    "id": "m384",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Scoop shop tour. Bring a friend!",
-    "date": "2026-05-03",
-    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
-   },
-   {
-    "id": "m382",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Scoop shop tour. Bring a friend!",
-    "date": "2026-04-27",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e257",
-  "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Flavor pairing night",
-  "date": "2026-05-24",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m483",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Flavor pairing night. Bring a friend!",
-    "date": "2026-05-21",
-    "url": null
-   },
-   {
-    "id": "m484",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Flavor pairing night.",
-    "date": "2026-05-16",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e174",
-  "chapterId": "buffalo",
-  "title": "Buffalo: Kickoff mixer",
-  "date": "2026-05-25",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m314",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Kickoff mixer. Bring a friend!",
-    "date": "2026-05-12",
-    "url": null
-   },
-   {
-    "id": "m313",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Kickoff mixer.",
-    "date": "2026-05-03",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e275",
-  "chapterId": "wichita",
-  "title": "Wichita: Sundae science night",
-  "date": "2026-06-16",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m518",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Sundae science night. Bring a friend!",
-    "date": "2026-05-29",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e224",
-  "chapterId": "newark",
-  "title": "Newark: Spring churn social",
-  "date": "2026-06-18",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m420",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Spring churn social. Bring a friend!",
-    "date": "2026-06-10",
-    "url": null
-   },
-   {
-    "id": "m419",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Spring churn social. Bring a friend!",
-    "date": "2026-06-04",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e175",
-  "chapterId": "buffalo",
-  "title": "Buffalo: Back-to-school scoop social",
-  "date": "2026-06-25",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m315",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
-    "date": "2026-06-20",
-    "url": null
-   },
-   {
-    "id": "m316",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Back-to-school scoop social.",
-    "date": "2026-06-18",
-    "url": null
-   },
-   {
-    "id": "m317",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Back-to-school scoop social.",
-    "date": "2026-06-10",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e225",
-  "chapterId": "newark",
-  "title": "Newark: Food safety refresher",
-  "date": "2026-07-03",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m421",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Food safety refresher.",
-    "date": "2026-06-23",
-    "url": null
-   },
-   {
-    "id": "m422",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Food safety refresher. Bring a friend!",
-    "date": "2026-06-17",
-    "url": "https://chapterintel.vercel.app/chapters/newark"
-   }
-  ]
- },
- {
-  "id": "e176",
-  "chapterId": "buffalo",
-  "title": "Buffalo: Board meet and greet",
-  "date": "2026-07-05",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m318",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Board meet and greet. Bring a friend!",
-    "date": "2026-07-01",
-    "url": null
-   },
-   {
-    "id": "m320",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Board meet and greet.",
-    "date": "2026-07-01",
-    "url": null
-   },
-   {
-    "id": "m319",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Board meet and greet.",
-    "date": "2026-06-28",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e276",
-  "chapterId": "wichita",
-  "title": "Wichita: Flavor pairing night",
-  "date": "2026-07-18",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m519",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Flavor pairing night. Bring a friend!",
-    "date": "2026-07-15",
-    "url": "https://chapterintel.vercel.app/chapters/wichita"
-   },
-   {
-    "id": "m520",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Flavor pairing night.",
-    "date": "2026-06-26",
-    "url": null
-   },
-   {
-    "id": "m521",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Flavor pairing night. Bring a friend!",
-    "date": "2026-06-26",
-    "url": "https://chapterintel.vercel.app/chapters/wichita"
-   }
-  ]
- },
- {
-  "id": "e192",
-  "chapterId": "duluth",
-  "title": "Duluth: Kickoff mixer",
-  "date": "2026-08-03",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m352",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Kickoff mixer. Bring a friend!",
-    "date": "2026-07-21",
-    "url": null
-   },
-   {
-    "id": "m354",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Kickoff mixer.",
-    "date": "2026-07-20",
-    "url": null
-   },
-   {
-    "id": "m353",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Kickoff mixer.",
-    "date": "2026-07-16",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e177",
-  "chapterId": "buffalo",
-  "title": "Buffalo: Waffle cone workshop",
-  "date": "2026-08-05",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m321",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Waffle cone workshop. Bring a friend!",
-    "date": "2026-08-01",
-    "url": null
-   },
-   {
-    "id": "m322",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Waffle cone workshop. Bring a friend!",
-    "date": "2026-07-25",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e191",
-  "chapterId": "duluth",
-  "title": "Duluth: New member coffee",
-  "date": "2026-08-05",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m349",
-    "sourceType": "Chapter message",
-    "quote": "Join us for New member coffee. Bring a friend!",
-    "date": "2026-07-29",
-    "url": null
-   },
-   {
-    "id": "m350",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: New member coffee.",
-    "date": "2026-07-25",
-    "url": null
-   },
-   {
-    "id": "m351",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: New member coffee.",
-    "date": "2026-07-22",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e260",
-  "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Kickoff mixer",
-  "date": "2026-08-07",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m490",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Kickoff mixer. Bring a friend!",
-    "date": "2026-07-27",
-    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
-   },
-   {
-    "id": "m489",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Kickoff mixer. Bring a friend!",
-    "date": "2026-07-25",
-    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
-   },
-   {
-    "id": "m491",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Kickoff mixer.",
-    "date": "2026-07-24",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e258",
-  "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Small business clinic",
-  "date": "2026-08-09",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m485",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Small business clinic.",
-    "date": "2026-08-05",
-    "url": null
-   },
-   {
-    "id": "m487",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Small business clinic. Bring a friend!",
-    "date": "2026-07-31",
-    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
-   },
-   {
-    "id": "m486",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Small business clinic.",
-    "date": "2026-07-30",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e259",
-  "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Board meet and greet",
-  "date": "2026-08-10",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m488",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Board meet and greet. Bring a friend!",
-    "date": "2026-07-28",
-    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
-   }
-  ]
- },
- {
-  "id": "e244",
-  "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Scoop shop tour",
-  "date": "2026-08-12",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m461",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Scoop shop tour. Bring a friend!",
-    "date": "2026-07-30",
-    "url": null
-   },
-   {
-    "id": "m462",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Scoop shop tour. Bring a friend!",
-    "date": "2026-07-23",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e278",
-  "chapterId": "wichita",
-  "title": "Wichita: Small business clinic",
-  "date": "2026-08-12",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m525",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Small business clinic.",
-    "date": "2026-07-29",
-    "url": null
-   },
-   {
-    "id": "m527",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Small business clinic. Bring a friend!",
-    "date": "2026-07-26",
-    "url": "https://chapterintel.vercel.app/chapters/wichita"
-   },
-   {
-    "id": "m526",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Small business clinic.",
-    "date": "2026-07-23",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e207",
-  "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Small business clinic",
-  "date": "2026-08-14",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m386",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Small business clinic.",
-    "date": "2026-08-07",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e227",
-  "chapterId": "newark",
-  "title": "Newark: Small business clinic",
-  "date": "2026-08-14",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m424",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Small business clinic. Bring a friend!",
-    "date": "2026-08-07",
-    "url": "https://chapterintel.vercel.app/chapters/newark"
-   },
-   {
-    "id": "m425",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Small business clinic.",
-    "date": "2026-08-04",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e277",
-  "chapterId": "wichita",
-  "title": "Wichita: Sundae science night",
-  "date": "2026-08-16",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m522",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Sundae science night. Bring a friend!",
-    "date": "2026-08-12",
-    "url": null
-   },
-   {
-    "id": "m524",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Sundae science night. Bring a friend!",
-    "date": "2026-08-04",
-    "url": "https://chapterintel.vercel.app/chapters/wichita"
-   },
-   {
-    "id": "m523",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Sundae science night.",
-    "date": "2026-08-03",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e208",
-  "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Back-to-school scoop social",
-  "date": "2026-08-21",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m387",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
-    "date": "2026-08-01",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e243",
-  "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Dairy farm field day",
-  "date": "2026-08-22",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m459",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Dairy farm field day.",
-    "date": "2026-08-12",
-    "url": null
-   },
-   {
-    "id": "m460",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Dairy farm field day.",
-    "date": "2026-08-10",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e178",
-  "chapterId": "buffalo",
-  "title": "Buffalo: Frozen custard 101",
-  "date": "2026-08-24",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m323",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Frozen custard 101. Bring a friend!",
-    "date": "2026-08-20",
-    "url": "https://chapterintel.vercel.app/chapters/buffalo"
-   },
-   {
-    "id": "m324",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Frozen custard 101. Bring a friend!",
-    "date": "2026-08-16",
-    "url": null
-   },
-   {
-    "id": "m325",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Frozen custard 101. Bring a friend!",
-    "date": "2026-08-02",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e226",
-  "chapterId": "newark",
-  "title": "Newark: Waffle cone workshop",
-  "date": "2026-08-25",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m423",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Waffle cone workshop. Bring a friend!",
-    "date": "2026-08-20",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e206",
-  "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Summer cone crawl",
-  "date": "2026-08-26",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m385",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Summer cone crawl. Bring a friend!",
-    "date": "2026-08-13",
-    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
-   }
-  ]
- },
- {
-  "id": "e261",
-  "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Small business clinic",
-  "date": "2026-09-03",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m492",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Small business clinic. Bring a friend!",
-    "date": "2026-08-30",
-    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
-   },
-   {
-    "id": "m494",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Small business clinic. Bring a friend!",
-    "date": "2026-08-28",
-    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
-   },
-   {
-    "id": "m493",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Small business clinic. Bring a friend!",
-    "date": "2026-08-18",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e210",
-  "chapterId": "greater-rochester",
-  "title": "Greater Rochester: New member coffee",
-  "date": "2026-09-06",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m391",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: New member coffee.",
-    "date": "2026-08-29",
-    "url": null
-   },
-   {
-    "id": "m392",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: New member coffee.",
-    "date": "2026-08-22",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e245",
-  "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Scoop shop tour",
-  "date": "2026-09-06",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m464",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Scoop shop tour.",
-    "date": "2026-09-02",
-    "url": null
-   },
-   {
-    "id": "m465",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Scoop shop tour. Bring a friend!",
-    "date": "2026-08-24",
-    "url": null
-   },
-   {
-    "id": "m463",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Scoop shop tour.",
-    "date": "2026-08-15",
     "url": null
    }
   ]
  },
  {
   "id": "e247",
-  "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Holiday pint swap",
-  "date": "2026-09-07",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m468",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Holiday pint swap.",
-    "date": "2026-08-17",
-    "url": null
-   },
-   {
-    "id": "m467",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Holiday pint swap.",
-    "date": "2026-08-16",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e179",
-  "chapterId": "buffalo",
-  "title": "Buffalo: Summer cone crawl",
-  "date": "2026-09-09",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m326",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Summer cone crawl.",
-    "date": "2026-08-27",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e263",
-  "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Summer cone crawl",
-  "date": "2026-09-10",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m496",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Summer cone crawl.",
-    "date": "2026-08-24",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e280",
   "chapterId": "wichita",
-  "title": "Wichita: Frozen custard 101",
-  "date": "2026-09-10",
+  "title": "Wichita: Food safety refresher",
+  "date": "2026-06-11",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m531",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Frozen custard 101. Bring a friend!",
-    "date": "2026-08-27",
-    "url": "https://chapterintel.vercel.app/chapters/wichita"
-   },
-   {
-    "id": "m533",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Frozen custard 101. Bring a friend!",
-    "date": "2026-08-27",
-    "url": "https://chapterintel.vercel.app/chapters/wichita"
-   },
-   {
-    "id": "m532",
+    "id": "m473",
     "sourceType": "Chapter message",
-    "quote": "Join us for Frozen custard 101. Bring a friend!",
-    "date": "2026-08-24",
+    "quote": "Join us for Food safety refresher. Bring a friend!",
+    "date": "2026-05-31",
     "url": null
    }
   ]
  },
  {
-  "id": "e246",
-  "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Waffle cone workshop",
-  "date": "2026-09-11",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m466",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Waffle cone workshop. Bring a friend!",
-    "date": "2026-09-08",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e262",
-  "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Holiday pint swap",
-  "date": "2026-09-12",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m495",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Holiday pint swap. Bring a friend!",
-    "date": "2026-09-05",
-    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
-   }
-  ]
- },
- {
-  "id": "e194",
-  "chapterId": "duluth",
-  "title": "Duluth: Spring churn social",
-  "date": "2026-09-14",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m358",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Spring churn social. Bring a friend!",
-    "date": "2026-09-06",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e279",
-  "chapterId": "wichita",
-  "title": "Wichita: Sundae science night",
-  "date": "2026-09-14",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m529",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Sundae science night. Bring a friend!",
-    "date": "2026-09-04",
-    "url": "https://chapterintel.vercel.app/chapters/wichita"
-   },
-   {
-    "id": "m530",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Sundae science night. Bring a friend!",
-    "date": "2026-09-03",
-    "url": null
-   },
-   {
-    "id": "m528",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Sundae science night. Bring a friend!",
-    "date": "2026-08-26",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e211",
-  "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Holiday pint swap",
-  "date": "2026-09-15",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m393",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Holiday pint swap. Bring a friend!",
-    "date": "2026-09-07",
-    "url": null
-   },
-   {
-    "id": "m394",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Holiday pint swap.",
-    "date": "2026-09-01",
-    "url": null
-   },
-   {
-    "id": "m395",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Holiday pint swap.",
-    "date": "2026-08-26",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e193",
-  "chapterId": "duluth",
-  "title": "Duluth: Kickoff mixer",
-  "date": "2026-09-16",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m355",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Kickoff mixer. Bring a friend!",
-    "date": "2026-09-02",
-    "url": null
-   },
-   {
-    "id": "m356",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Kickoff mixer. Bring a friend!",
-    "date": "2026-08-29",
-    "url": "https://chapterintel.vercel.app/chapters/duluth"
-   },
-   {
-    "id": "m357",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Kickoff mixer. Bring a friend!",
-    "date": "2026-08-29",
-    "url": "https://chapterintel.vercel.app/chapters/duluth"
-   }
-  ]
- },
- {
-  "id": "e209",
-  "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Frozen custard 101",
-  "date": "2026-09-16",
+  "id": "e205",
+  "chapterId": "newark",
+  "title": "Newark: Dairy farm field day",
+  "date": "2026-06-15",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
     "id": "m388",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Frozen custard 101. Bring a friend!",
-    "date": "2026-09-10",
-    "url": null
-   },
-   {
-    "id": "m390",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Frozen custard 101. Bring a friend!",
-    "date": "2026-09-10",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Dairy farm field day.",
+    "date": "2026-06-07",
     "url": null
    },
    {
     "id": "m389",
     "sourceType": "Newsletter",
-    "quote": "Save the date: Frozen custard 101.",
-    "date": "2026-08-27",
+    "quote": "Save the date: Dairy farm field day.",
+    "date": "2026-05-31",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e159",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Back-to-school scoop social",
+  "date": "2026-06-16",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m291",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Back-to-school scoop social.",
+    "date": "2026-06-03",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e161",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Scoop shop tour",
+  "date": "2026-07-04",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m294",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Scoop shop tour. Bring a friend!",
+    "date": "2026-06-24",
+    "url": null
+   },
+   {
+    "id": "m293",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Scoop shop tour.",
+    "date": "2026-06-20",
+    "url": null
+   },
+   {
+    "id": "m295",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Scoop shop tour. Bring a friend!",
+    "date": "2026-06-18",
     "url": null
    }
   ]
  },
  {
   "id": "e248",
-  "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Kickoff mixer",
-  "date": "2026-09-17",
+  "chapterId": "wichita",
+  "title": "Wichita: Waffle cone workshop",
+  "date": "2026-07-14",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m469",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Kickoff mixer.",
-    "date": "2026-09-07",
+    "id": "m475",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Waffle cone workshop. Bring a friend!",
+    "date": "2026-07-10",
     "url": null
    },
    {
-    "id": "m470",
+    "id": "m474",
     "sourceType": "Chapter page",
-    "quote": "Join us for Kickoff mixer. Bring a friend!",
-    "date": "2026-09-05",
-    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+    "quote": "Join us for Waffle cone workshop. Bring a friend!",
+    "date": "2026-06-24",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
    }
   ]
  },
  {
-  "id": "e180",
+  "id": "e206",
+  "chapterId": "newark",
+  "title": "Newark: Sundae science night",
+  "date": "2026-07-18",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m390",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Sundae science night. Bring a friend!",
+    "date": "2026-07-10",
+    "url": null
+   },
+   {
+    "id": "m391",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Sundae science night.",
+    "date": "2026-07-04",
+    "url": null
+   },
+   {
+    "id": "m392",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Sundae science night.",
+    "date": "2026-06-28",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e160",
   "chapterId": "buffalo",
-  "title": "Buffalo: Board meet and greet",
-  "date": "2026-09-18",
+  "title": "Buffalo: Kickoff mixer",
+  "date": "2026-07-26",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m292",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Kickoff mixer. Bring a friend!",
+    "date": "2026-07-11",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e162",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Waffle cone workshop",
+  "date": "2026-08-03",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m297",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Waffle cone workshop. Bring a friend!",
+    "date": "2026-07-29",
+    "url": null
+   },
+   {
+    "id": "m296",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Waffle cone workshop.",
+    "date": "2026-07-25",
+    "url": null
+   },
+   {
+    "id": "m298",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Waffle cone workshop.",
+    "date": "2026-07-21",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e207",
+  "chapterId": "newark",
+  "title": "Newark: Frozen custard 101",
+  "date": "2026-08-03",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m393",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Frozen custard 101.",
+    "date": "2026-07-15",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e208",
+  "chapterId": "newark",
+  "title": "Newark: Sundae science night",
+  "date": "2026-08-07",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m395",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Sundae science night.",
+    "date": "2026-07-28",
+    "url": null
+   },
+   {
+    "id": "m394",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Sundae science night. Bring a friend!",
+    "date": "2026-07-25",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e177",
+  "chapterId": "duluth",
+  "title": "Duluth: Small business clinic",
+  "date": "2026-08-11",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m327",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Small business clinic. Bring a friend!",
+    "date": "2026-07-28",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   }
+  ]
+ },
+ {
+  "id": "e178",
+  "chapterId": "duluth",
+  "title": "Duluth: Back-to-school scoop social",
+  "date": "2026-08-11",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
     "id": "m328",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Board meet and greet. Bring a friend!",
-    "date": "2026-09-10",
-    "url": "https://chapterintel.vercel.app/chapters/buffalo"
-   },
-   {
-    "id": "m327",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Board meet and greet. Bring a friend!",
-    "date": "2026-08-28",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e264",
-  "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Board meet and greet",
-  "date": "2026-09-18",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m498",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Board meet and greet. Bring a friend!",
-    "date": "2026-09-10",
-    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
-   },
-   {
-    "id": "m497",
     "sourceType": "Newsletter",
-    "quote": "Save the date: Board meet and greet.",
-    "date": "2026-09-08",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e195",
-  "chapterId": "duluth",
-  "title": "Duluth: Summer cone crawl",
-  "date": "2026-09-20",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m359",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Summer cone crawl.",
-    "date": "2026-09-11",
+    "quote": "Save the date: Back-to-school scoop social.",
+    "date": "2026-08-04",
     "url": null
    },
    {
-    "id": "m360",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Summer cone crawl.",
-    "date": "2026-09-05",
-    "url": null
-   },
-   {
-    "id": "m361",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Summer cone crawl.",
-    "date": "2026-08-29",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e196",
-  "chapterId": "duluth",
-  "title": "Duluth: Back-to-school scoop social",
-  "date": "2026-09-23",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m363",
+    "id": "m330",
     "sourceType": "Chapter message",
     "quote": "Join us for Back-to-school scoop social. Bring a friend!",
-    "date": "2026-09-09",
+    "date": "2026-07-25",
     "url": null
    },
-   {
-    "id": "m362",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
-    "date": "2026-09-04",
-    "url": "https://chapterintel.vercel.app/chapters/duluth"
-   }
-  ]
- },
- {
-  "id": "e229",
-  "chapterId": "newark",
-  "title": "Newark: Scoop shop tour",
-  "date": "2026-09-24",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m429",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Scoop shop tour. Bring a friend!",
-    "date": "2026-09-17",
-    "url": null
-   },
-   {
-    "id": "m428",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Scoop shop tour. Bring a friend!",
-    "date": "2026-09-14",
-    "url": null
-   },
-   {
-    "id": "m430",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Scoop shop tour. Bring a friend!",
-    "date": "2026-09-02",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e228",
-  "chapterId": "newark",
-  "title": "Newark: Frozen custard 101",
-  "date": "2026-09-26",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m426",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Frozen custard 101. Bring a friend!",
-    "date": "2026-09-20",
-    "url": null
-   },
-   {
-    "id": "m427",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Frozen custard 101.",
-    "date": "2026-09-11",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e249",
-  "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Holiday pint swap",
-  "date": "2026-10-03",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m471",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Holiday pint swap. Bring a friend!",
-    "date": "2026-09-28",
-    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
-   },
-   {
-    "id": "m472",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Holiday pint swap. Bring a friend!",
-    "date": "2026-09-18",
-    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
-   },
-   {
-    "id": "m473",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Holiday pint swap.",
-    "date": "2026-09-13",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e265",
-  "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: New member coffee",
-  "date": "2026-10-03",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m499",
-    "sourceType": "Chapter page",
-    "quote": "Join us for New member coffee. Bring a friend!",
-    "date": "2026-09-16",
-    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
-   },
-   {
-    "id": "m500",
-    "sourceType": "Chapter message",
-    "quote": "Join us for New member coffee. Bring a friend!",
-    "date": "2026-09-13",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e197",
-  "chapterId": "duluth",
-  "title": "Duluth: New member coffee",
-  "date": "2026-10-05",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m364",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: New member coffee.",
-    "date": "2026-09-17",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e212",
-  "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Small business clinic",
-  "date": "2026-10-05",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m396",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Small business clinic.",
-    "date": "2026-09-16",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e231",
-  "chapterId": "newark",
-  "title": "Newark: Kickoff mixer",
-  "date": "2026-10-06",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m433",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Kickoff mixer. Bring a friend!",
-    "date": "2026-09-29",
-    "url": "https://chapterintel.vercel.app/chapters/newark"
-   }
-  ]
- },
- {
-  "id": "e181",
-  "chapterId": "buffalo",
-  "title": "Buffalo: Back-to-school scoop social",
-  "date": "2026-10-07",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
    {
     "id": "m329",
     "sourceType": "Newsletter",
     "quote": "Save the date: Back-to-school scoop social.",
-    "date": "2026-09-19",
+    "date": "2026-07-21",
     "url": null
    }
   ]
  },
  {
-  "id": "e213",
-  "chapterId": "greater-rochester",
-  "title": "Greater Rochester: Summer cone crawl",
-  "date": "2026-10-09",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m398",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Summer cone crawl.",
-    "date": "2026-09-29",
-    "url": null
-   },
-   {
-    "id": "m397",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Summer cone crawl. Bring a friend!",
-    "date": "2026-09-26",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e182",
+  "id": "e163",
   "chapterId": "buffalo",
-  "title": "Buffalo: Kickoff mixer",
-  "date": "2026-10-12",
+  "title": "Buffalo: Scoop shop tour",
+  "date": "2026-08-14",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m330",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Kickoff mixer. Bring a friend!",
-    "date": "2026-09-28",
-    "url": "https://chapterintel.vercel.app/chapters/buffalo"
-   }
-  ]
- },
- {
-  "id": "e281",
-  "chapterId": "wichita",
-  "title": "Wichita: Small business clinic",
-  "date": "2026-10-12",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m535",
+    "id": "m299",
     "sourceType": "Chapter message",
-    "quote": "Join us for Small business clinic. Bring a friend!",
-    "date": "2026-09-28",
-    "url": null
-   },
-   {
-    "id": "m534",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Small business clinic.",
-    "date": "2026-09-20",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e230",
-  "chapterId": "newark",
-  "title": "Newark: Waffle cone workshop",
-  "date": "2026-10-13",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m431",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Waffle cone workshop. Bring a friend!",
-    "date": "2026-10-10",
-    "url": null
-   },
-   {
-    "id": "m432",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Waffle cone workshop. Bring a friend!",
-    "date": "2026-10-05",
-    "url": "https://chapterintel.vercel.app/chapters/newark"
-   }
-  ]
- },
- {
-  "id": "e266",
-  "chapterId": "virginia-commonwealth",
-  "title": "Virginia Commonwealth: Holiday pint swap",
-  "date": "2026-10-14",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m501",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Holiday pint swap.",
-    "date": "2026-10-02",
-    "url": null
-   }
-  ]
- },
- {
-  "id": "e198",
-  "chapterId": "duluth",
-  "title": "Duluth: Small business clinic",
-  "date": "2026-10-20",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m366",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Small business clinic. Bring a friend!",
-    "date": "2026-10-17",
-    "url": "https://chapterintel.vercel.app/chapters/duluth"
-   },
-   {
-    "id": "m365",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Small business clinic. Bring a friend!",
-    "date": "2026-10-06",
+    "quote": "Join us for Scoop shop tour. Bring a friend!",
+    "date": "2026-07-24",
     "url": null
    }
   ]
  },
  {
   "id": "e250",
-  "chapterId": "northern-vermont",
-  "title": "Northern Vermont: Food safety refresher",
-  "date": "2026-10-24",
+  "chapterId": "wichita",
+  "title": "Wichita: Sundae science night",
+  "date": "2026-08-15",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m474",
+    "id": "m477",
     "sourceType": "Chapter message",
-    "quote": "Join us for Food safety refresher. Bring a friend!",
-    "date": "2026-10-14",
+    "quote": "Join us for Sundae science night. Bring a friend!",
+    "date": "2026-08-01",
     "url": null
    }
   ]
  },
  {
-  "id": "e232",
-  "chapterId": "newark",
-  "title": "Newark: Board meet and greet",
-  "date": "2026-11-04",
+  "id": "e233",
+  "chapterId": "virginia-commonwealth",
+  "title": "Virginia Commonwealth: Small business clinic",
+  "date": "2026-08-19",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m435",
+    "id": "m445",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Small business clinic. Bring a friend!",
+    "date": "2026-08-08",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "e189",
+  "chapterId": "greater-rochester",
+  "title": "Greater Rochester: Holiday pint swap",
+  "date": "2026-08-21",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m355",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Holiday pint swap. Bring a friend!",
+    "date": "2026-08-13",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e221",
+  "chapterId": "northern-vermont",
+  "title": "Northern Vermont: Summer cone crawl",
+  "date": "2026-08-22",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m420",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Summer cone crawl. Bring a friend!",
+    "date": "2026-08-17",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e234",
+  "chapterId": "virginia-commonwealth",
+  "title": "Virginia Commonwealth: Sundae science night",
+  "date": "2026-08-23",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m446",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Sundae science night. Bring a friend!",
+    "date": "2026-08-18",
+    "url": null
+   },
+   {
+    "id": "m447",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Sundae science night.",
+    "date": "2026-08-06",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e249",
+  "chapterId": "wichita",
+  "title": "Wichita: Spring churn social",
+  "date": "2026-08-23",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m476",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Spring churn social. Bring a friend!",
+    "date": "2026-08-05",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e220",
+  "chapterId": "northern-vermont",
+  "title": "Northern Vermont: Scoop shop tour",
+  "date": "2026-08-24",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m418",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Scoop shop tour.",
+    "date": "2026-08-14",
+    "url": null
+   },
+   {
+    "id": "m419",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Scoop shop tour. Bring a friend!",
+    "date": "2026-08-08",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "e176",
+  "chapterId": "duluth",
+  "title": "Duluth: Kickoff mixer",
+  "date": "2026-08-26",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m326",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Kickoff mixer.",
+    "date": "2026-08-08",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e222",
+  "chapterId": "northern-vermont",
+  "title": "Northern Vermont: Spring churn social",
+  "date": "2026-09-03",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m421",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Spring churn social. Bring a friend!",
+    "date": "2026-08-27",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   },
+   {
+    "id": "m422",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Spring churn social.",
+    "date": "2026-08-24",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e209",
+  "chapterId": "newark",
+  "title": "Newark: Board meet and greet",
+  "date": "2026-09-04",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m396",
     "sourceType": "Chapter page",
     "quote": "Join us for Board meet and greet. Bring a friend!",
-    "date": "2026-10-31",
+    "date": "2026-09-01",
     "url": "https://chapterintel.vercel.app/chapters/newark"
    },
    {
-    "id": "m434",
+    "id": "m397",
     "sourceType": "Chapter message",
     "quote": "Join us for Board meet and greet. Bring a friend!",
-    "date": "2026-10-24",
+    "date": "2026-09-01",
+    "url": null
+   },
+   {
+    "id": "m398",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Board meet and greet. Bring a friend!",
+    "date": "2026-08-17",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   }
+  ]
+ },
+ {
+  "id": "e164",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Flavor pairing night",
+  "date": "2026-09-05",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m301",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Flavor pairing night. Bring a friend!",
+    "date": "2026-08-30",
+    "url": null
+   },
+   {
+    "id": "m302",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Flavor pairing night. Bring a friend!",
+    "date": "2026-08-28",
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
+   },
+   {
+    "id": "m300",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Flavor pairing night. Bring a friend!",
+    "date": "2026-08-17",
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
+   }
+  ]
+ },
+ {
+  "id": "e235",
+  "chapterId": "virginia-commonwealth",
+  "title": "Virginia Commonwealth: Frozen custard 101",
+  "date": "2026-09-07",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m449",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Frozen custard 101. Bring a friend!",
+    "date": "2026-08-31",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   },
+   {
+    "id": "m450",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Frozen custard 101. Bring a friend!",
+    "date": "2026-08-28",
+    "url": null
+   },
+   {
+    "id": "m448",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Frozen custard 101. Bring a friend!",
+    "date": "2026-08-25",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "e236",
+  "chapterId": "virginia-commonwealth",
+  "title": "Virginia Commonwealth: Dairy farm field day",
+  "date": "2026-09-07",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m451",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Dairy farm field day. Bring a friend!",
+    "date": "2026-08-23",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   },
+   {
+    "id": "m452",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Dairy farm field day. Bring a friend!",
+    "date": "2026-08-17",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   }
+  ]
+ },
+ {
+  "id": "e190",
+  "chapterId": "greater-rochester",
+  "title": "Greater Rochester: Spring churn social",
+  "date": "2026-09-14",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m356",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Spring churn social.",
+    "date": "2026-09-05",
+    "url": null
+   },
+   {
+    "id": "m357",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Spring churn social.",
+    "date": "2026-08-30",
+    "url": null
+   },
+   {
+    "id": "m358",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Spring churn social.",
+    "date": "2026-08-23",
     "url": null
    }
   ]
  },
  {
-  "id": "e293",
+  "id": "e210",
+  "chapterId": "newark",
+  "title": "Newark: Sundae science night",
+  "date": "2026-09-15",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m399",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Sundae science night. Bring a friend!",
+    "date": "2026-08-31",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   }
+  ]
+ },
+ {
+  "id": "e180",
+  "chapterId": "duluth",
+  "title": "Duluth: Flavor pairing night",
+  "date": "2026-09-19",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m335",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Flavor pairing night. Bring a friend!",
+    "date": "2026-09-15",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   },
+   {
+    "id": "m334",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Flavor pairing night. Bring a friend!",
+    "date": "2026-09-04",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   },
+   {
+    "id": "m333",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Flavor pairing night. Bring a friend!",
+    "date": "2026-09-01",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e191",
+  "chapterId": "greater-rochester",
+  "title": "Greater Rochester: Summer cone crawl",
+  "date": "2026-09-20",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m360",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Summer cone crawl. Bring a friend!",
+    "date": "2026-09-06",
+    "url": null
+   },
+   {
+    "id": "m359",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Summer cone crawl. Bring a friend!",
+    "date": "2026-09-01",
+    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
+   }
+  ]
+ },
+ {
+  "id": "e179",
+  "chapterId": "duluth",
+  "title": "Duluth: Spring churn social",
+  "date": "2026-09-21",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m331",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Spring churn social. Bring a friend!",
+    "date": "2026-09-17",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   },
+   {
+    "id": "m332",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Spring churn social. Bring a friend!",
+    "date": "2026-09-17",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   }
+  ]
+ },
+ {
+  "id": "e181",
+  "chapterId": "duluth",
+  "title": "Duluth: Scoop shop tour",
+  "date": "2026-09-22",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m336",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Scoop shop tour. Bring a friend!",
+    "date": "2026-09-19",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e223",
+  "chapterId": "northern-vermont",
+  "title": "Northern Vermont: New member coffee",
+  "date": "2026-09-22",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m423",
+    "sourceType": "Chapter message",
+    "quote": "Join us for New member coffee. Bring a friend!",
+    "date": "2026-09-16",
+    "url": null
+   },
+   {
+    "id": "m424",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: New member coffee.",
+    "date": "2026-09-07",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e252",
+  "chapterId": "wichita",
+  "title": "Wichita: Dairy farm field day",
+  "date": "2026-09-22",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m480",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Dairy farm field day. Bring a friend!",
+    "date": "2026-09-19",
+    "url": null
+   },
+   {
+    "id": "m481",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Dairy farm field day.",
+    "date": "2026-09-14",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e165",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Food safety refresher",
+  "date": "2026-09-23",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m304",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Food safety refresher. Bring a friend!",
+    "date": "2026-09-05",
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
+   },
+   {
+    "id": "m303",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Food safety refresher. Bring a friend!",
+    "date": "2026-09-02",
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
+   }
+  ]
+ },
+ {
+  "id": "e192",
+  "chapterId": "greater-rochester",
+  "title": "Greater Rochester: Back-to-school scoop social",
+  "date": "2026-09-23",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m361",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Back-to-school scoop social.",
+    "date": "2026-09-05",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e251",
+  "chapterId": "wichita",
+  "title": "Wichita: Scoop shop tour",
+  "date": "2026-09-23",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m478",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Scoop shop tour.",
+    "date": "2026-09-12",
+    "url": null
+   },
+   {
+    "id": "m479",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Scoop shop tour.",
+    "date": "2026-09-08",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e224",
+  "chapterId": "northern-vermont",
+  "title": "Northern Vermont: Holiday pint swap",
+  "date": "2026-09-25",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m426",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Holiday pint swap. Bring a friend!",
+    "date": "2026-09-18",
+    "url": null
+   },
+   {
+    "id": "m425",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Holiday pint swap. Bring a friend!",
+    "date": "2026-09-15",
+    "url": null
+   },
+   {
+    "id": "m427",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Holiday pint swap. Bring a friend!",
+    "date": "2026-09-03",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e183",
+  "chapterId": "duluth",
+  "title": "Duluth: Spring churn social",
+  "date": "2026-10-04",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m339",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Spring churn social.",
+    "date": "2026-09-29",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e193",
+  "chapterId": "greater-rochester",
+  "title": "Greater Rochester: New member coffee",
+  "date": "2026-10-05",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m363",
+    "sourceType": "Chapter page",
+    "quote": "Join us for New member coffee. Bring a friend!",
+    "date": "2026-10-02",
+    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
+   },
+   {
+    "id": "m362",
+    "sourceType": "Chapter message",
+    "quote": "Join us for New member coffee. Bring a friend!",
+    "date": "2026-09-21",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e211",
+  "chapterId": "newark",
+  "title": "Newark: Back-to-school scoop social",
+  "date": "2026-10-05",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m401",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
+    "date": "2026-09-25",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   },
+   {
+    "id": "m400",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
+    "date": "2026-09-14",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   }
+  ]
+ },
+ {
+  "id": "e254",
+  "chapterId": "wichita",
+  "title": "Wichita: Kickoff mixer",
+  "date": "2026-10-07",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m485",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Kickoff mixer. Bring a friend!",
+    "date": "2026-09-24",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   }
+  ]
+ },
+ {
+  "id": "e237",
+  "chapterId": "virginia-commonwealth",
+  "title": "Virginia Commonwealth: Flavor pairing night",
+  "date": "2026-10-09",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m453",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Flavor pairing night. Bring a friend!",
+    "date": "2026-10-03",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   },
+   {
+    "id": "m455",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Flavor pairing night. Bring a friend!",
+    "date": "2026-09-24",
+    "url": "https://chapterintel.vercel.app/chapters/virginia-commonwealth"
+   },
+   {
+    "id": "m454",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Flavor pairing night.",
+    "date": "2026-09-17",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e253",
+  "chapterId": "wichita",
+  "title": "Wichita: Board meet and greet",
+  "date": "2026-10-10",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m482",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Board meet and greet.",
+    "date": "2026-10-06",
+    "url": null
+   },
+   {
+    "id": "m484",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Board meet and greet. Bring a friend!",
+    "date": "2026-10-01",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   },
+   {
+    "id": "m483",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Board meet and greet.",
+    "date": "2026-09-30",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e238",
+  "chapterId": "virginia-commonwealth",
+  "title": "Virginia Commonwealth: Waffle cone workshop",
+  "date": "2026-10-13",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m456",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Waffle cone workshop.",
+    "date": "2026-10-03",
+    "url": null
+   },
+   {
+    "id": "m457",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Waffle cone workshop.",
+    "date": "2026-10-01",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e166",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Summer cone crawl",
+  "date": "2026-10-15",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m306",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Summer cone crawl.",
+    "date": "2026-10-07",
+    "url": null
+   },
+   {
+    "id": "m305",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Summer cone crawl. Bring a friend!",
+    "date": "2026-10-02",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e225",
+  "chapterId": "northern-vermont",
+  "title": "Northern Vermont: Spring churn social",
+  "date": "2026-10-16",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m428",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Spring churn social. Bring a friend!",
+    "date": "2026-10-13",
+    "url": null
+   },
+   {
+    "id": "m429",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Spring churn social. Bring a friend!",
+    "date": "2026-10-08",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "e182",
+  "chapterId": "duluth",
+  "title": "Duluth: Frozen custard 101",
+  "date": "2026-10-20",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m337",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Frozen custard 101. Bring a friend!",
+    "date": "2026-10-11",
+    "url": null
+   },
+   {
+    "id": "m338",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Frozen custard 101. Bring a friend!",
+    "date": "2026-10-09",
+    "url": "https://chapterintel.vercel.app/chapters/duluth"
+   }
+  ]
+ },
+ {
+  "id": "e194",
+  "chapterId": "greater-rochester",
+  "title": "Greater Rochester: Small business clinic",
+  "date": "2026-10-20",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m365",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Small business clinic. Bring a friend!",
+    "date": "2026-10-12",
+    "url": "https://chapterintel.vercel.app/chapters/greater-rochester"
+   },
+   {
+    "id": "m364",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Small business clinic.",
+    "date": "2026-09-30",
+    "url": null
+   },
+   {
+    "id": "m366",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Small business clinic. Bring a friend!",
+    "date": "2026-09-29",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e212",
+  "chapterId": "newark",
+  "title": "Newark: Kickoff mixer",
+  "date": "2026-10-22",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m404",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Kickoff mixer. Bring a friend!",
+    "date": "2026-10-19",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   },
+   {
+    "id": "m402",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Kickoff mixer. Bring a friend!",
+    "date": "2026-10-14",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   },
+   {
+    "id": "m403",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Kickoff mixer. Bring a friend!",
+    "date": "2026-10-08",
+    "url": "https://chapterintel.vercel.app/chapters/newark"
+   }
+  ]
+ },
+ {
+  "id": "e226",
+  "chapterId": "northern-vermont",
+  "title": "Northern Vermont: Waffle cone workshop",
+  "date": "2026-10-26",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m430",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Waffle cone workshop. Bring a friend!",
+    "date": "2026-10-19",
+    "url": "https://chapterintel.vercel.app/chapters/northern-vermont"
+   }
+  ]
+ },
+ {
+  "id": "e213",
+  "chapterId": "newark",
+  "title": "Newark: Frozen custard 101",
+  "date": "2026-11-03",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m405",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Frozen custard 101. Bring a friend!",
+    "date": "2026-10-21",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e255",
+  "chapterId": "wichita",
+  "title": "Wichita: Small business clinic",
+  "date": "2026-11-03",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m487",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Small business clinic. Bring a friend!",
+    "date": "2026-10-23",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   },
+   {
+    "id": "m486",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Small business clinic. Bring a friend!",
+    "date": "2026-10-21",
+    "url": "https://chapterintel.vercel.app/chapters/wichita"
+   },
+   {
+    "id": "m488",
+    "sourceType": "Newsletter",
+    "quote": "Save the date: Small business clinic.",
+    "date": "2026-10-20",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e267",
   "chapterId": "wichita",
   "title": "Wichita: Welcoming every guest",
   "date": "2026-11-13",
@@ -2725,31 +2482,7 @@
   "mentions": []
  },
  {
-  "id": "e184",
-  "chapterId": "buffalo",
-  "title": "Buffalo: Back-to-school scoop social",
-  "date": "2026-11-14",
-  "status": "scheduled",
-  "lowPromotion": false,
-  "mentions": [
-   {
-    "id": "m334",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
-    "date": "2026-11-10",
-    "url": "https://chapterintel.vercel.app/chapters/buffalo"
-   },
-   {
-    "id": "m335",
-    "sourceType": "Chapter page",
-    "quote": "Join us for Back-to-school scoop social. Bring a friend!",
-    "date": "2026-11-10",
-    "url": "https://chapterintel.vercel.app/chapters/buffalo"
-   }
-  ]
- },
- {
-  "id": "e282",
+  "id": "e256",
   "chapterId": "newark",
   "title": "Newark: Seasonal flavor lab",
   "date": "2026-11-14",
@@ -2758,7 +2491,7 @@
   "mentions": []
  },
  {
-  "id": "e290",
+  "id": "e264",
   "chapterId": "virginia-commonwealth",
   "title": "Virginia Commonwealth: Better market days",
   "date": "2026-11-15",
@@ -2767,7 +2500,7 @@
   "mentions": []
  },
  {
-  "id": "e283",
+  "id": "e257",
   "chapterId": "newark",
   "title": "Newark: The scoop on mentoring",
   "date": "2026-11-18",
@@ -2776,7 +2509,7 @@
   "mentions": []
  },
  {
-  "id": "e288",
+  "id": "e262",
   "chapterId": "duluth",
   "title": "Duluth: A thoughtful year ahead",
   "date": "2026-11-18",
@@ -2785,38 +2518,31 @@
   "mentions": []
  },
  {
-  "id": "e183",
+  "id": "e168",
   "chapterId": "buffalo",
-  "title": "Buffalo: Board meet and greet",
-  "date": "2026-11-19",
+  "title": "Buffalo: Food safety refresher",
+  "date": "2026-11-21",
   "status": "scheduled",
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m331",
+    "id": "m308",
     "sourceType": "Newsletter",
-    "quote": "Save the date: Board meet and greet.",
-    "date": "2026-11-12",
+    "quote": "Save the date: Food safety refresher.",
+    "date": "2026-11-08",
     "url": null
    },
    {
-    "id": "m333",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Board meet and greet. Bring a friend!",
-    "date": "2026-11-02",
-    "url": null
-   },
-   {
-    "id": "m332",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Board meet and greet.",
-    "date": "2026-10-29",
-    "url": null
+    "id": "m309",
+    "sourceType": "Chapter page",
+    "quote": "Join us for Food safety refresher. Bring a friend!",
+    "date": "2026-10-30",
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
    }
   ]
  },
  {
-  "id": "e301",
+  "id": "e275",
   "chapterId": "greater-rochester",
   "title": "Greater Rochester: Mentoring office hours",
   "date": "2026-11-24",
@@ -2825,7 +2551,24 @@
   "mentions": []
  },
  {
-  "id": "e300",
+  "id": "e167",
+  "chapterId": "buffalo",
+  "title": "Buffalo: Kickoff mixer",
+  "date": "2026-11-26",
+  "status": "scheduled",
+  "lowPromotion": false,
+  "mentions": [
+   {
+    "id": "m307",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Kickoff mixer. Bring a friend!",
+    "date": "2026-11-18",
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "e274",
   "chapterId": "northern-vermont",
   "title": "Northern Vermont: Pricing the small batch",
   "date": "2026-11-26",
@@ -2834,7 +2577,7 @@
   "mentions": []
  },
  {
-  "id": "e284",
+  "id": "e258",
   "chapterId": "newark",
   "title": "Newark: Community freezer pantry",
   "date": "2026-11-28",
@@ -2843,7 +2586,7 @@
   "mentions": []
  },
  {
-  "id": "e285",
+  "id": "e259",
   "chapterId": "newark",
   "title": "Newark: Better market days",
   "date": "2026-12-03",
@@ -2852,7 +2595,7 @@
   "mentions": []
  },
  {
-  "id": "e286",
+  "id": "e260",
   "chapterId": "newark",
   "title": "Newark: A thoughtful year ahead",
   "date": "2026-12-05",
@@ -2861,7 +2604,7 @@
   "mentions": []
  },
  {
-  "id": "e291",
+  "id": "e265",
   "chapterId": "virginia-commonwealth",
   "title": "Virginia Commonwealth: A thoughtful year ahead",
   "date": "2026-12-05",
@@ -2870,7 +2613,7 @@
   "mentions": []
  },
  {
-  "id": "e294",
+  "id": "e268",
   "chapterId": "wichita",
   "title": "Wichita: Winter shop roundtable",
   "date": "2026-12-05",
@@ -2879,7 +2622,7 @@
   "mentions": []
  },
  {
-  "id": "e302",
+  "id": "e276",
   "chapterId": "greater-rochester",
   "title": "Greater Rochester: The scoop on mentoring",
   "date": "2026-12-09",
@@ -2888,7 +2631,7 @@
   "mentions": []
  },
  {
-  "id": "e295",
+  "id": "e269",
   "chapterId": "wichita",
   "title": "Wichita: Packaging with purpose",
   "date": "2026-12-10",
@@ -2897,7 +2640,7 @@
   "mentions": []
  },
  {
-  "id": "e289",
+  "id": "e263",
   "chapterId": "duluth",
   "title": "Duluth: Opening-day readiness",
   "date": "2026-12-12",
@@ -2905,23 +2648,16 @@
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m539",
-    "sourceType": "Chapter message",
-    "quote": "Join us for Opening-day readiness. Bring a friend!",
-    "date": "2026-12-05",
-    "url": null
-   },
-   {
-    "id": "m540",
+    "id": "m492",
     "sourceType": "Chapter page",
     "quote": "Join us for Opening-day readiness. Bring a friend!",
-    "date": "2026-11-21",
+    "date": "2026-12-05",
     "url": "https://chapterintel.vercel.app/chapters/duluth"
    }
   ]
  },
  {
-  "id": "e299",
+  "id": "e273",
   "chapterId": "buffalo",
   "title": "Buffalo: Winter scoop social",
   "date": "2026-12-14",
@@ -2929,30 +2665,23 @@
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m545",
+    "id": "m496",
     "sourceType": "Chapter page",
     "quote": "Join us for Winter scoop social. Bring a friend!",
-    "date": "2026-12-06",
+    "date": "2026-11-27",
     "url": "https://chapterintel.vercel.app/chapters/buffalo"
    },
    {
-    "id": "m547",
+    "id": "m497",
     "sourceType": "Chapter message",
     "quote": "Join us for Winter scoop social. Bring a friend!",
-    "date": "2026-11-30",
-    "url": null
-   },
-   {
-    "id": "m546",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Winter scoop social.",
     "date": "2026-11-24",
     "url": null
    }
   ]
  },
  {
-  "id": "e292",
+  "id": "e266",
   "chapterId": "virginia-commonwealth",
   "title": "Virginia Commonwealth: Holiday pint swap",
   "date": "2026-12-15",
@@ -2960,16 +2689,16 @@
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m541",
+    "id": "m493",
     "sourceType": "Newsletter",
     "quote": "Save the date: Holiday pint swap.",
-    "date": "2026-12-05",
+    "date": "2026-11-28",
     "url": null
    }
   ]
  },
  {
-  "id": "e296",
+  "id": "e270",
   "chapterId": "wichita",
   "title": "Wichita: Year-end gathering",
   "date": "2026-12-16",
@@ -2978,7 +2707,7 @@
   "mentions": []
  },
  {
-  "id": "e287",
+  "id": "e261",
   "chapterId": "newark",
   "title": "Newark: Holiday pint swap",
   "date": "2026-12-19",
@@ -2986,30 +2715,30 @@
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m536",
+    "id": "m489",
     "sourceType": "Chapter page",
     "quote": "Join us for Holiday pint swap. Bring a friend!",
     "date": "2026-12-05",
     "url": "https://chapterintel.vercel.app/chapters/newark"
    },
    {
-    "id": "m537",
-    "sourceType": "Chapter message",
+    "id": "m491",
+    "sourceType": "Chapter page",
     "quote": "Join us for Holiday pint swap. Bring a friend!",
     "date": "2026-12-05",
-    "url": null
+    "url": "https://chapterintel.vercel.app/chapters/newark"
    },
    {
-    "id": "m538",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Holiday pint swap.",
-    "date": "2026-11-29",
+    "id": "m490",
+    "sourceType": "Chapter message",
+    "quote": "Join us for Holiday pint swap. Bring a friend!",
+    "date": "2026-12-03",
     "url": null
    }
   ]
  },
  {
-  "id": "e298",
+  "id": "e272",
   "chapterId": "buffalo",
   "title": "Buffalo: Welcoming every guest (rescheduled)",
   "date": "2027-01-12",
@@ -3017,30 +2746,23 @@
   "lowPromotion": false,
   "mentions": [
    {
-    "id": "m542",
+    "id": "m494",
     "sourceType": "Newsletter",
     "quote": "Save the date: Welcoming every guest (rescheduled).",
     "date": "2026-12-05",
     "url": null
    },
    {
-    "id": "m543",
-    "sourceType": "Newsletter",
-    "quote": "Save the date: Welcoming every guest (rescheduled).",
-    "date": "2026-12-05",
-    "url": null
-   },
-   {
-    "id": "m544",
-    "sourceType": "Chapter message",
+    "id": "m495",
+    "sourceType": "Chapter page",
     "quote": "Join us for Welcoming every guest (rescheduled). Bring a friend!",
     "date": "2026-12-05",
-    "url": null
+    "url": "https://chapterintel.vercel.app/chapters/buffalo"
    }
   ]
  },
  {
-  "id": "e297",
+  "id": "e271",
   "chapterId": "buffalo",
   "title": "Buffalo: Welcoming every guest",
   "date": null,

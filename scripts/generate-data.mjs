@@ -104,6 +104,9 @@ function seasonFactor(style, month) {
 function inWindows(date, windows) {
   return windows.some(([a, b]) => date >= a && date <= b);
 }
+// Seasonal chapters take a real summer break: nothing from mid-June until their August kickoff.
+const SUMMER_BREAK = ["2026-06-12", "2026-08-09"];
+const onBreak = (style, date) => style === "seasonal" && date >= SUMMER_BREAK[0] && date <= SUMMER_BREAK[1];
 
 // ---------- communications (newsletters and chapter messages) ----------
 let seq = 0;
@@ -118,7 +121,7 @@ for (const ch of CHAPTERS) {
     for (let i = 0; i < n; i++) {
       const day = 1 + Math.floor(rng() * 28);
       const date = `2026-${String(m).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
-      if (!inWindows(date, windows)) continue;
+      if (!inWindows(date, windows) || onBreak(ch.style, date)) continue;
       const isNews = chance(0.35);
       comms.push({
         id: nid("c"),
@@ -158,7 +161,7 @@ for (const ch of CHAPTERS) {
     for (let i = 0; i < n; i++) {
       const day = 3 + Math.floor(rng() * 24);
       const date = `2026-${String(m).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
-      if (!inWindows(date, windows)) continue;
+      if (!inWindows(date, windows) || onBreak(ch.style, date)) continue;
       let t = pick(EVENT_TITLES);
       if (used.has(t + m)) continue;
       used.add(t + m);
@@ -462,7 +465,7 @@ for (const week of mondays) {
   if (isReplay) {
     items = flags.filter((f) => f.week === week).map((f) => ({ id: f.id, chapterId: f.chapterId, type: f.type, summary: f.summary }));
   } else {
-    const n = Math.max(2, Math.round((4.5 + rng() * 3.5) * MULT[monthOf(week)]));
+    const n = Math.max(2, Math.round((6 + rng() * 4) * MULT[monthOf(week)] ** 1.3));
     items = [];
     for (let i = 0; i < n; i++) {
       // Staff attention leans toward chapters that have gone quiet.
@@ -478,7 +481,11 @@ for (const week of mondays) {
   const prevWeek = addDays(week, -7);
   for (const it of items) {
     it.outcome = pickOutcome(recent);
-    if (it.type === "NO_RECENT_COMMS" && !isReplay) it.outcome = chance(0.75) ? "sent" : "contact_logged";
+    if (it.type === "NO_RECENT_COMMS" && !isReplay) {
+      // Over the summer many chapters are on break, so staff mostly let quiet-chapter flags wait until August.
+      const summer = [5, 6, 7].includes(monthOf(week));
+      it.outcome = summer ? (chance(0.25) ? "sent" : chance(0.5) ? "snoozed" : "dismissed") : chance(0.75) ? "sent" : "contact_logged";
+    }
     // A flag that repeats from last week usually got handled already, so it is rarely re-sent.
     if (isReplay && flags.some((f) => f.week === prevWeek && f.chapterId === it.chapterId && f.type === it.type)) {
       const r = rng();
@@ -491,6 +498,8 @@ for (const week of mondays) {
     it.outcomeDate = addDays(week, it.outcome === "snoozed" ? 7 : Math.floor(rng() * 3));
     it.inaccurate = it.outcome === "dismissed" && chance(isReplay ? 0.1 : items.length >= 8 ? 0.12 : 0);
   }
+  // The simulated year stays above the 90% pause line, as the real replay weeks did.
+  while (items.length && items.filter((i) => i.inaccurate).length / items.length > 0.1) items.find((i) => i.inaccurate).inaccurate = false;
   briefings.push({ date: week, source: isReplay ? "replay" : "simulated", live: false, items });
 }
 
