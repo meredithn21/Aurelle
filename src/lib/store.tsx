@@ -96,6 +96,8 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       const raw = window.localStorage.getItem(KEY);
       if (raw) {
         const parsed = JSON.parse(raw);
+        // Loading saved demo state once on mount; it can't be read during the server render.
+        // eslint-disable-next-line react-hooks/set-state-in-effect
         if (parsed && parsed.v === 2) setState(parsed);
       }
     } catch {

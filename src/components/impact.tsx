@@ -39,8 +39,9 @@ export function Tiles({ data }: { data: ReturnType<typeof useImpact> }) {
 }
 
 /** Check-ins per month (solid bars) with re-engaged chapters per month (striped bars). Values are printed on the bars. */
-export function MonthlyChart({ monthly }: { monthly: { month: number; checkins: number; reengaged: number }[] }) {
-  const W = 960;
+export function MonthlyChart({ monthly, width = 960 }: { monthly: { month: number; checkins: number; reengaged: number }[]; width?: number }) {
+  // Keep width at or below the rendered pixel width so 16px labels never shrink.
+  const W = width;
   const H = 340;
   const pad = { l: 48, r: 16, t: 28, b: 44 };
   const max = Math.max(5, ...monthly.map((m) => m.checkins));

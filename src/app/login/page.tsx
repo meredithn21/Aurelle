@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { useStore } from "@/lib/store";
@@ -61,6 +62,14 @@ export default function LoginPage() {
           <span className="font-display text-xl font-semibold" style={{ color: "#fff3c2" }}>
             Aurelle
           </span>
+          <nav aria-label="Footer" className="flex gap-6">
+            <Link href="/about" className="text-cream underline-offset-4 hover:underline">
+              About
+            </Link>
+            <Link href="/settings" className="text-cream underline-offset-4 hover:underline">
+              Settings
+            </Link>
+          </nav>
           <span>© 2026</span>
         </div>
       </footer>

@@ -18,10 +18,11 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
   const router = useRouter();
   const { ready, state, toasts, signOut } = useStore();
   const bare = pathname === "/login" || pathname.startsWith("/impact/report");
+  const isPublic = pathname === "/login" || pathname === "/about";
 
   useEffect(() => {
-    if (ready && !state.signedIn && pathname !== "/login") router.replace("/login");
-  }, [ready, state.signedIn, pathname, router]);
+    if (ready && !state.signedIn && !isPublic) router.replace("/login");
+  }, [ready, state.signedIn, isPublic, router]);
 
   const toastRegion = (
     <div aria-live="polite" className="no-print pointer-events-none fixed bottom-24 left-1/2 z-[60] flex -translate-x-1/2 flex-col gap-2">
@@ -88,7 +89,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       </header>
       <main id="main" className="mx-auto w-full max-w-7xl flex-1 px-6 py-8">
-        {ready && state.signedIn ? children : <p className="text-muted">Loading your week…</p>}
+        {ready && (state.signedIn || isPublic) ? children : <p className="text-muted">Loading your week…</p>}
       </main>
       <footer className="no-print bg-plum text-cream">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6 py-5">

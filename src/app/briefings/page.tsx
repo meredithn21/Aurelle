@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { addDays, briefings, chapterById, chapters, events, exceptions, fmtDate, label, type Briefing, type Outcome } from "@/lib/data";
 import { useStore, type ItemState } from "@/lib/store";
 import { LogContactDialog } from "@/components/dialogs";
@@ -29,10 +29,8 @@ function liveOutcome(s: ItemState | undefined): Outcome {
 }
 
 export default function BriefingsPage() {
-  const [tab, setTab] = useState<Tab>("briefings");
-  useEffect(() => {
-    if (new URLSearchParams(window.location.search).get("tab") === "log") setTab("log");
-  }, []);
+  // Pages render only in the browser (after the demo state loads), so reading the URL here is safe.
+  const [tab, setTab] = useState<Tab>(() => (typeof window !== "undefined" && new URLSearchParams(window.location.search).get("tab") === "log" ? "log" : "briefings"));
   return (
     <div className="space-y-6">
       <h1 className="text-5xl font-semibold">Past Briefings</h1>
@@ -177,7 +175,7 @@ function BriefingsTab() {
 }
 
 function Sparkline({ values, dates }: { values: number[]; dates: string[] }) {
-  const W = 560;
+  const W = 500;
   const H = 160;
   const lo = 80;
   const x = (i: number) => 40 + (i * (W - 56)) / Math.max(1, values.length - 1);

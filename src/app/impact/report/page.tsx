@@ -31,7 +31,7 @@ export default function ReportPage() {
         <Tiles data={data} />
         <section>
           <h2 className="mb-3 text-2xl font-semibold">Check-ins and re-engagement by month</h2>
-          <MonthlyChart monthly={data.monthly} />
+          <MonthlyChart monthly={data.monthly} width={760} />
           <div className="mt-6 max-w-lg">
             <MonthlyTable monthly={data.monthly} />
           </div>

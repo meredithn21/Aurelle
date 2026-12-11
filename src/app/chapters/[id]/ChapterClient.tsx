@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { briefings, chapterById, events, fmtDate, label, latestFlags, TODAY, type Evidence, type Mention } from "@/lib/data";
 import { useStore } from "@/lib/store";
 import { LogContactDialog, SourceViewer } from "@/components/dialogs";
@@ -24,11 +24,11 @@ const OUTCOME_WORDS: Record<string, string> = {
 
 export default function ChapterClient({ id }: { id: string }) {
   const chapter = chapterById[id];
-  const [tab, setTab] = useState<Tab>("history");
-  useEffect(() => {
-    const t = new URLSearchParams(window.location.search).get("tab") as Tab | null;
-    if (t && TABS.some((x) => x.id === t)) setTab(t);
-  }, []);
+  // Pages render only in the browser (after the demo state loads), so reading the URL here is safe.
+  const [tab, setTab] = useState<Tab>(() => {
+    const t = typeof window !== "undefined" ? (new URLSearchParams(window.location.search).get("tab") as Tab | null) : null;
+    return t && TABS.some((x) => x.id === t) ? t : "history";
+  });
   if (!chapter) return <Empty>We couldn&apos;t find that chapter.</Empty>;
 
   return (
