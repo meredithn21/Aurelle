@@ -54,7 +54,6 @@ export default function LoginPage() {
           <button type="submit" className={`${btn.primary} mt-6 w-full py-3 text-lg`}>
             Sign in
           </button>
-          <p className="mt-4 text-muted">Demo account, already filled in. Nothing to remember!</p>
         </form>
       </main>
       <footer className="bg-plum text-cream">
