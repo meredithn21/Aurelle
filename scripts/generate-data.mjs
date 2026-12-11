@@ -538,22 +538,52 @@ for (const week of mondays) {
   console.log({ closedOut: n, complete, snoozed: snoozedN, dismissed: dismissedN });
 }
 
+// ---------- this week's carried-over items ----------
+// Items in the Dec 7 briefing that were first flagged in an earlier week start out mostly handled:
+// 90% completed (check-in sent), 10% snoozed or dismissed, with more snoozed than dismissed.
+// Membership flags rest on proposed rules, so those wait (snoozed); the newsletter-date note is dismissed.
+{
+  const live = briefings.find((b) => b.live);
+  const flagOf = Object.fromEntries(flags.map((f) => [f.id, f]));
+  const carried = live.items.filter((it) => flagOf[it.id].firstFlagged < TODAY);
+  const rest = Math.max(1, Math.round(carried.length * 0.1));
+  const dismissedN = Math.floor((rest - 1) / 2);
+  const snoozedN = rest - dismissedN;
+  const rank = (t) => (t.startsWith("MEMBERSHIP") ? 0 : t === "DATE_FORMAT" ? 1 : 2);
+  const order = [...carried].sort((x, y) => rank(x.type) - rank(y.type) || x.id.localeCompare(y.id));
+  const dismissPick = order.filter((it) => it.type === "DATE_FORMAT").slice(0, dismissedN);
+  const snoozePick = order.filter((it) => !dismissPick.includes(it)).slice(0, snoozedN);
+  for (const it of carried) {
+    if (dismissPick.includes(it)) it.initial = { status: "dismissed", date: TODAY };
+    else if (snoozePick.includes(it)) it.initial = { status: "snoozed", snoozeUntil: addDays(TODAY, 7), date: TODAY };
+    else it.initial = { status: "sent", date: TODAY };
+  }
+  console.log({ carriedOver: carried.length, sent: carried.length - rest, snoozed: snoozedN, dismissed: dismissedN });
+}
+
 // ---------- contact log ----------
 const contacts = [];
 for (const b of briefings) {
   for (const it of b.items || []) {
     if (it.outcome === "sent") {
-      contacts.push({ id: nid("k"), date: it.outcomeDate, chapterId: it.chapterId, channel: "Aurelle email (demo)", staff: pick(STAFF), note: `Check-in sent: ${(LABELS[it.type] || it.type).toLowerCase()}.`, itemId: it.id });
+      contacts.push({ id: nid("k"), date: it.outcomeDate, chapterId: it.chapterId, channel: "Aurelle email", staff: pick(STAFF), note: `Check-in sent: ${(LABELS[it.type] || it.type).toLowerCase()}.`, itemId: it.id });
     } else if (it.outcome === "contact_logged") {
       const channel = pick(["Phone", "Email sent outside Aurelle", "In person or video"]);
       contacts.push({ id: nid("k"), date: it.outcomeDate, chapterId: it.chapterId, channel, staff: pick(STAFF), note: pick(["Quick call, all good.", "Talked through upcoming plans.", "Shared a promotion idea.", "Left a friendly voicemail.", "Caught up at the regional meeting."]), itemId: it.id });
     }
   }
 }
+for (const it of briefings.find((b) => b.live).items) {
+  if (it.initial?.status === "sent") {
+    contacts.push({ id: nid("k"), date: TODAY, chapterId: it.chapterId, channel: "Aurelle email", staff: pick(STAFF), note: `Check-in sent: ${(LABELS[it.type] || it.type).toLowerCase()}.`, itemId: it.id });
+  }
+}
 contacts.sort((a, b) => b.date.localeCompare(a.date));
 
 // ---------- impact ----------
-const checkins = contacts.filter((c) => c.channel === "Aurelle email (demo)");
+// This week's sends are counted live in the app (it reads them from the demo state), so they are left out here.
+const liveIds = new Set(briefings.find((b) => b.live).items.map((i) => i.id));
+const checkins = contacts.filter((c) => c.channel === "Aurelle email" && !liveIds.has(c.itemId));
 const reengaged = [];
 for (const ci of [...checkins].sort((a, b) => a.date.localeCompare(b.date))) {
   const last = lastActivityBefore(ci.chapterId, ci.date);

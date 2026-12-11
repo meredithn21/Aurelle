@@ -19,7 +19,7 @@ export type ActionKind = "Sent" | "Dismissed" | "Snoozed" | "Contact logged" | "
 export type Action = { id: string; date: string; kind: ActionKind; chapterId: string; text: string; itemId?: string };
 
 type State = {
-  v: 2;
+  v: 3;
   signedIn: boolean;
   items: Record<string, ItemState>;
   contacts: Contact[];
@@ -31,26 +31,30 @@ type State = {
 
 const KEY = "aurelle-demo-state";
 
-// The last few things staff did before the demo week, from the Nov 30 briefing.
+const liveBriefing = briefings.find((b) => b.live);
+
+// This week's carried-over items arrive already handled (set in scripts/generate-data.mjs).
+function seedItems(): Record<string, ItemState> {
+  const out: Record<string, ItemState> = {};
+  for (const i of liveBriefing?.items ?? []) if (i.initial) out[i.id] = { ...i.initial };
+  return out;
+}
+
+// The last things staff did: this week's handled items, then the Nov 30 briefing.
 function seedActions(): Action[] {
-  const nov30 = briefings.find((b) => b.date === "2026-11-30");
   const kindFor: Record<string, ActionKind> = { sent: "Sent", dismissed: "Dismissed", snoozed: "Snoozed", contact_logged: "Contact logged" };
-  return (nov30?.items ?? [])
+  const thisWeek = (liveBriefing?.items ?? [])
+    .filter((i) => i.initial)
+    .map((i) => ({ date: TODAY, kind: kindFor[i.initial!.status], chapterId: i.chapterId, text: label(i.type), itemId: i.id }));
+  const nov30 = (briefings.find((b) => b.date === "2026-11-30")?.items ?? [])
     .filter((i) => i.outcome && kindFor[i.outcome])
-    .slice(0, 8)
-    .map((i, n) => ({
-      id: `seed-${n}`,
-      date: i.outcomeDate ?? "2026-11-30",
-      kind: kindFor[i.outcome!],
-      chapterId: i.chapterId,
-      text: label(i.type),
-      itemId: i.id,
-    }))
+    .map((i) => ({ date: i.outcomeDate ?? "2026-11-30", kind: kindFor[i.outcome!], chapterId: i.chapterId, text: label(i.type), itemId: i.id }))
     .sort((a, b) => b.date.localeCompare(a.date));
+  return [...thisWeek, ...nov30].slice(0, 50).map((a, n) => ({ ...a, id: `seed-${n}` }));
 }
 
 function initialState(): State {
-  return { v: 2, signedIn: false, items: {}, contacts: [], addedNotes: [], noteEdits: {}, mentions: {}, actions: seedActions() };
+  return { v: 3, signedIn: false, items: seedItems(), contacts: [], addedNotes: [], noteEdits: {}, mentions: {}, actions: seedActions() };
 }
 
 type Toast = { id: number; text: string };
@@ -98,7 +102,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         const parsed = JSON.parse(raw);
         // Loading saved demo state once on mount; it can't be read during the server render.
         // eslint-disable-next-line react-hooks/set-state-in-effect
-        if (parsed && parsed.v === 2) setState(parsed);
+        if (parsed && parsed.v === 3) setState(parsed);
       }
     } catch {
       // Storage unavailable or corrupt: start fresh.
@@ -186,7 +190,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       setState((s) => ({
         ...s,
         items: { ...s.items, [id]: { ...(s.items[id] ?? {}), ...f, status: "sent", date: TODAY } },
-        contacts: [{ id: uid("k"), date: TODAY, chapterId: flag.chapterId, channel: "Aurelle email (demo)", staff: "Demo staff", note: `Sent: ${f.subject}`, itemId: id }, ...s.contacts],
+        contacts: [{ id: uid("k"), date: TODAY, chapterId: flag.chapterId, channel: "Aurelle email", staff: "Demo staff", note: `Sent: ${f.subject}`, itemId: id }, ...s.contacts],
         actions: addAction(s, { kind: "Sent", chapterId: flag.chapterId, text: flag.label, itemId: id }),
       }));
       toast("Nice work! Marked as sent.");

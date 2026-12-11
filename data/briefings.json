@@ -3968,163 +3968,273 @@
     "id": "2026-12-07-wichita-2",
     "chapterId": "wichita",
     "type": "EVENT_CANCELLED_POSTPONED",
-    "summary": "The event \"Wichita: Packaging with purpose — Cancelled\" is labelled cancelled or postponed on the chapter page."
+    "summary": "The event \"Wichita: Packaging with purpose — Cancelled\" is labelled cancelled or postponed on the chapter page.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-wichita-3",
     "chapterId": "wichita",
     "type": "ACHIEVEMENT",
-    "summary": "A recent chapter message mentions an award or milestone."
+    "summary": "A recent chapter message mentions an award or milestone.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-wichita-4",
     "chapterId": "wichita",
     "type": "ASSISTANCE_REQUEST",
-    "summary": "A recent chapter message asks readers for help."
+    "summary": "A recent chapter message asks readers for help.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-colorado-springs-1",
     "chapterId": "colorado-springs",
     "type": "NO_UPCOMING_EVENT",
-    "summary": "No upcoming event is listed on the chapter page."
+    "summary": "No upcoming event is listed on the chapter page.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-colorado-springs-2",
     "chapterId": "colorado-springs",
     "type": "NO_RECENT_COMMS",
-    "summary": "No dated communication within the last 45 days is recorded on the chapter page."
+    "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-colorado-springs-3",
     "chapterId": "colorado-springs",
     "type": "LEADERSHIP",
-    "summary": "The leadership listing needs a look: No named leaders on the roster."
+    "summary": "The leadership listing needs a look: No named leaders on the roster.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-colorado-springs-4",
     "chapterId": "colorado-springs",
     "type": "ONLINE_PRESENCE",
-    "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link."
+    "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-colorado-springs-5",
     "chapterId": "colorado-springs",
     "type": "MEMBERSHIP_SUPPORT",
-    "summary": "Total membership is down and no new members joined in the last 30 days."
+    "summary": "Total membership is down and no new members joined in the last 30 days.",
+    "initial": {
+     "status": "snoozed",
+     "snoozeUntil": "2026-12-14",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-madison-1",
     "chapterId": "madison",
     "type": "NO_UPCOMING_EVENT",
-    "summary": "No upcoming event is listed on the chapter page."
+    "summary": "No upcoming event is listed on the chapter page.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-madison-2",
     "chapterId": "madison",
     "type": "DATE_FORMAT",
-    "summary": "Newsletter dates are fiscal-quarter labels that cannot be read as calendar dates; no date was assumed."
+    "summary": "Newsletter dates are fiscal-quarter labels that cannot be read as calendar dates; no date was assumed.",
+    "initial": {
+     "status": "dismissed",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-madison-3",
     "chapterId": "madison",
     "type": "LEADERSHIP",
-    "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30."
+    "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-madison-4",
     "chapterId": "madison",
     "type": "ONLINE_PRESENCE",
-    "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link."
+    "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-north-dakota-1",
     "chapterId": "north-dakota",
     "type": "NO_UPCOMING_EVENT",
-    "summary": "No upcoming event is listed on the chapter page."
+    "summary": "No upcoming event is listed on the chapter page.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-north-dakota-2",
     "chapterId": "north-dakota",
     "type": "NO_RECENT_COMMS",
-    "summary": "No dated communication within the last 45 days is recorded on the chapter page."
+    "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-north-dakota-3",
     "chapterId": "north-dakota",
     "type": "LEADERSHIP",
-    "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30."
+    "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-north-dakota-4",
     "chapterId": "north-dakota",
     "type": "ONLINE_PRESENCE",
-    "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link."
+    "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-north-dakota-5",
     "chapterId": "north-dakota",
     "type": "MEMBERSHIP_RECOGNITION",
-    "summary": "New members in the last 30 days are a large share of total membership."
+    "summary": "New members in the last 30 days are a large share of total membership.",
+    "initial": {
+     "status": "snoozed",
+     "snoozeUntil": "2026-12-14",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-northern-vermont-1",
     "chapterId": "northern-vermont",
     "type": "NO_UPCOMING_EVENT",
-    "summary": "No upcoming event is listed on the chapter page."
+    "summary": "No upcoming event is listed on the chapter page.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-northern-vermont-2",
     "chapterId": "northern-vermont",
     "type": "LEADERSHIP",
-    "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30."
+    "summary": "The leadership listing needs a look: All visible leader terms ended by 2024-06-30.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-northern-vermont-3",
     "chapterId": "northern-vermont",
     "type": "ONLINE_PRESENCE",
-    "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link."
+    "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-greater-rochester-1",
     "chapterId": "greater-rochester",
     "type": "NO_RECENT_COMMS",
-    "summary": "No dated communication within the last 45 days is recorded on the chapter page."
+    "summary": "No dated communication within the last 45 days is recorded on the chapter page.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-buffalo-1",
     "chapterId": "buffalo",
     "type": "LEADERSHIP",
-    "summary": "The leadership listing needs a look: Open roles listed: Treasurer."
+    "summary": "The leadership listing needs a look: Open roles listed: Treasurer.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-duluth-1",
     "chapterId": "duluth",
     "type": "LEADERSHIP",
-    "summary": "The leadership listing needs a look: Open roles listed: Education Co-chair, Outreach Coordinator."
+    "summary": "The leadership listing needs a look: Open roles listed: Education Co-chair, Outreach Coordinator.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-duluth-2",
     "chapterId": "duluth",
     "type": "ASSISTANCE_REQUEST",
-    "summary": "A recent chapter message asks readers for help."
+    "summary": "A recent chapter message asks readers for help.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-virginia-commonwealth-1",
     "chapterId": "virginia-commonwealth",
     "type": "LEADERSHIP",
-    "summary": "The leadership listing needs a look: No named leaders on the roster."
+    "summary": "The leadership listing needs a look: No named leaders on the roster.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-virginia-commonwealth-2",
     "chapterId": "virginia-commonwealth",
     "type": "ONLINE_PRESENCE",
-    "summary": "The chapter page does not show a working way to reach the chapter online: A listed link does not load."
+    "summary": "The chapter page does not show a working way to reach the chapter online: A listed link does not load.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    },
    {
     "id": "2026-12-07-newark-1",
     "chapterId": "newark",
     "type": "ONLINE_PRESENCE",
-    "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link."
+    "summary": "The chapter page does not show a working way to reach the chapter online: No contact email and no working social link.",
+    "initial": {
+     "status": "sent",
+     "date": "2026-12-07"
+    }
    }
   ]
  }

@@ -45,7 +45,17 @@ export type Mention = { id: string; sourceType: string; quote: string; date: str
 export type ChapterEvent = { id: string; chapterId: string; title: string; date: string | null; status: "scheduled" | "cancelled" | "postponed"; lowPromotion: boolean; mentions: Mention[] };
 export type Comm = { id: string; chapterId: string; kind: string; title: string; date: string; quote: string };
 export type Outcome = "sent" | "contact_logged" | "dismissed" | "snoozed" | "open";
-export type BriefingItem = { id: string; chapterId: string; type: string; summary: string; outcome?: Outcome; outcomeDate?: string; inaccurate?: boolean };
+export type BriefingItem = {
+  id: string;
+  chapterId: string;
+  type: string;
+  summary: string;
+  outcome?: Outcome;
+  outcomeDate?: string;
+  inaccurate?: boolean;
+  /** Starting state for this week's items that were already handled before the demo opens. */
+  initial?: { status: "sent" | "dismissed" | "snoozed"; date: string; snoozeUntil?: string };
+};
 export type Briefing = { date: string; source: "replay" | "simulated"; live: boolean; items: BriefingItem[] };
 export type Contact = { id: string; date: string; chapterId: string; channel: string; staff: string; note: string; itemId?: string };
 export type Reengaged = { chapterId: string; checkinDate: string; activityDate: string; quietSince: string };

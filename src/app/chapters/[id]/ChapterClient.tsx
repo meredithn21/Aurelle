@@ -61,7 +61,7 @@ function History({ id }: { id: string }) {
       if (it.chapterId !== id) continue;
       if (b.live) {
         const s = item(it.id);
-        const status = s.status === "open" ? "Open in this week's briefing" : s.status === "sent" ? "Check-in sent (demo)" : s.status === "snoozed" ? `Snoozed until ${fmtDate(s.snoozeUntil)}` : "Dismissed";
+        const status = s.status === "open" ? "Open in this week's briefing" : s.status === "sent" ? "Check-in sent" : s.status === "snoozed" ? `Snoozed until ${fmtDate(s.snoozeUntil)}` : "Dismissed";
         entries.push({ key: it.id, date: b.date, title: label(it.type), detail: status, tone: s.status === "sent" ? "teal" : "plain" });
       } else {
         entries.push({ key: it.id, date: it.outcomeDate ?? b.date, title: label(it.type), detail: OUTCOME_WORDS[it.outcome ?? "open"], tone: it.outcome === "sent" ? "teal" : "plain" });

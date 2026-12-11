@@ -19,7 +19,9 @@ export default function HomePage() {
         <h1 className="text-5xl font-semibold">Good morning! Here&apos;s your week.</h1>
         <p className="mt-2 max-w-3xl text-lg text-muted">
           {openItems.length
-            ? `${openItems.length} things from this Monday's briefing could use a look. They're in the order they were first flagged, oldest first, so start at the top.`
+            ? openItems.length === 1
+              ? "1 thing from this Monday's briefing could use a look. Everything carried over from earlier weeks is handled. Nice work!"
+              : `${openItems.length} things from this Monday's briefing could use a look. They're in the order they were first flagged, oldest first, so start at the top.`
             : "Everything from this Monday's briefing is handled."}
         </p>
       </div>
