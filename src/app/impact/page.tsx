@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { Card, btn } from "@/components/ui";
-import { ChaptersChart, CheckinsChart, ReengagedList, Tiles, useImpact } from "@/components/impact";
+import { CHAPTER_SERIES, CHECKIN_SERIES, ChaptersChart, CheckinsChart, Legend, ReengagedList, Tiles, useImpact } from "@/components/impact";
 
 export default function ImpactPage() {
   const data = useImpact();
@@ -17,11 +17,11 @@ export default function ImpactPage() {
         </Link>
       </div>
       <Tiles data={data} />
-      <Card title="Check-Ins Sent by Month">
-        <CheckinsChart monthly={data.monthly} />
+      <Card title="Check-Ins Sent by Month" action={<Legend series={CHECKIN_SERIES} />}>
+        <CheckinsChart monthly={data.monthly} legend={false} />
       </Card>
-      <Card title="Chapters with a Check-In">
-        <ChaptersChart monthly={data.monthly} />
+      <Card title="Chapters with a Check-In" action={<Legend series={CHAPTER_SERIES} />}>
+        <ChaptersChart monthly={data.monthly} legend={false} />
       </Card>
       <Card title="Re-Engaged Chapters">
         <p className="-mt-2 mb-3 text-muted">After a check-in, these chapters had new activity within the following 30 days.</p>

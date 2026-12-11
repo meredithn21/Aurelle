@@ -79,6 +79,7 @@ function BarChart({
   max: fixedMax,
   width = 960,
   showValues = false,
+  legend = true,
 }: {
   id: string;
   title: string;
@@ -89,6 +90,7 @@ function BarChart({
   max?: number;
   width?: number;
   showValues?: boolean;
+  legend?: boolean;
 }) {
   const W = width;
   const H = 320;
@@ -123,8 +125,12 @@ function BarChart({
             const x = left + (slot - bw) / 2;
             let base = 0;
             const total = series.reduce((t, s) => t + val(m, s), 0);
+            const clip = `${id}-clip-${m.month}`;
             return (
               <g key={m.month}>
+                <clipPath id={clip}>
+                  <rect x={x} y={y(total)} width={bw} height={Math.max(0, h(total))} rx="3" />
+                </clipPath>
                 <g className="group outline-none" tabIndex={0} aria-label={`${MONTHS[i]}: ${series.map((s) => `${s.label} ${val(m, s)}`).join(", ")}`}>
                   <rect x={x} y={pad.t} width={bw} height={ch} fill="transparent" />
                   {series.map((s) => {
@@ -132,7 +138,7 @@ function BarChart({
                     const top = y(base + v);
                     const seg = (
                       <g key={s.key}>
-                        <rect x={x} y={top} width={bw} height={Math.max(0, h(v))} fill={s.color} />
+                        <rect x={x} y={top} width={bw} height={Math.max(0, h(v))} fill={s.color} clipPath={`url(#${clip})`} />
                         {h(v) >= 22 && (
                           <text x={x + bw / 2} y={top + h(v) / 2 + 6} textAnchor="middle" fontSize="16" fontWeight="600" fill={s.ink} className={`pointer-events-none ${reveal}`}>
                             {v}
@@ -177,20 +183,40 @@ function BarChart({
           );
         })}
       </svg>
-      <figcaption className="mt-2 flex flex-wrap gap-6">
-        {series.map((s) => (
-          <span key={s.key} className="flex items-center gap-2">
-            <span className="inline-block h-4 w-6 rounded" style={{ background: s.color }} aria-hidden /> {s.label}
-          </span>
-        ))}
-      </figcaption>
+      {legend && (
+        <figcaption className="mt-2">
+          <Legend series={series} />
+        </figcaption>
+      )}
     </figure>
   );
 }
 
 const PLUM = { color: "#561840", ink: "#ffffff" };
+const CORAL = { color: "#ff8470", ink: "#2a1626" };
+export const CHECKIN_SERIES: Series[] = [
+  { key: "checkins", label: "Sent in Aurelle", ...PLUM },
+  { key: "staffLogged", label: "Logged by staff", ...CORAL },
+];
+export const CHAPTER_SERIES: Series[] = [
+  { key: "checkedIn", label: "Chapters with a check-in", ...PLUM },
+  { key: "reengaged", label: "Chapters re-engaged within 30 days", ...CORAL },
+];
 
-export function CheckinsChart({ monthly, width, showValues }: { monthly: Month[]; width?: number; showValues?: boolean }) {
+/** Color key for a chart. */
+export function Legend({ series }: { series: Series[] }) {
+  return (
+    <div className="flex flex-wrap gap-x-6 gap-y-1">
+      {series.map((s) => (
+        <span key={s.key} className="flex items-center gap-2 text-ink">
+          <span className="inline-block h-4 w-6 rounded" style={{ background: s.color }} aria-hidden /> {s.label}
+        </span>
+      ))}
+    </div>
+  );
+}
+
+export function CheckinsChart({ monthly, width, showValues, legend }: { monthly: Month[]; width?: number; showValues?: boolean; legend?: boolean }) {
   return (
     <BarChart
       id="checkins"
@@ -198,30 +224,26 @@ export function CheckinsChart({ monthly, width, showValues }: { monthly: Month[]
       desc="Stacked bars. Check-ins dip from May through July and rise in August and September."
       monthly={monthly}
       stacked
-      series={[
-        { key: "checkins", label: "Sent in Aurelle", ...PLUM },
-        { key: "staffLogged", label: "Logged by staff", color: "#ffd500", ink: "#2a1626" },
-      ]}
+      series={CHECKIN_SERIES}
       width={width}
       showValues={showValues}
+      legend={legend}
     />
   );
 }
 
-export function ChaptersChart({ monthly, width, showValues }: { monthly: Month[]; width?: number; showValues?: boolean }) {
+export function ChaptersChart({ monthly, width, showValues, legend }: { monthly: Month[]; width?: number; showValues?: boolean; legend?: boolean }) {
   return (
     <BarChart
       id="chapters"
       title="Chapters with a Check-In, and Chapters Re-Engaged, by Month, 2026"
       desc="Out of 10 chapters. Re-engaged chapters are counted in the month of their check-in."
       monthly={monthly}
-      series={[
-        { key: "checkedIn", label: "Chapters with a check-in", ...PLUM },
-        { key: "reengaged", label: "Chapters re-engaged within 30 days", color: "#ff8470", ink: "#2a1626" },
-      ]}
+      series={CHAPTER_SERIES}
       max={10}
       width={width}
       showValues={showValues}
+      legend={legend}
     />
   );
 }

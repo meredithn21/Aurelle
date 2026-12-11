@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useStore } from "@/lib/store";
 import { Logo, btn } from "@/components/ui";
-import { ChapterCheckins, ChaptersChart, CheckinsChart, Tiles, useImpact } from "@/components/impact";
+import { CHAPTER_SERIES, CHECKIN_SERIES, ChapterCheckins, ChaptersChart, CheckinsChart, Legend, Tiles, useImpact } from "@/components/impact";
 
 export default function ReportPage() {
   const { ready, state } = useStore();
@@ -30,12 +30,18 @@ export default function ReportPage() {
         </header>
         <Tiles data={data} />
         <section className="break-inside-avoid">
-          <h2 className="mb-3 text-2xl font-semibold">Check-Ins Sent by Month</h2>
-          <CheckinsChart monthly={data.monthly} width={760} showValues />
+          <div className="mb-3 flex flex-wrap items-baseline justify-between gap-3">
+            <h2 className="text-2xl font-semibold">Check-Ins Sent by Month</h2>
+            <Legend series={CHECKIN_SERIES} />
+          </div>
+          <CheckinsChart monthly={data.monthly} width={760} showValues legend={false} />
         </section>
         <section className="break-inside-avoid">
-          <h2 className="mb-3 text-2xl font-semibold">Chapters with a Check-In</h2>
-          <ChaptersChart monthly={data.monthly} width={760} showValues />
+          <div className="mb-3 flex flex-wrap items-baseline justify-between gap-3">
+            <h2 className="text-2xl font-semibold">Chapters with a Check-In</h2>
+            <Legend series={CHAPTER_SERIES} />
+          </div>
+          <ChaptersChart monthly={data.monthly} width={760} showValues legend={false} />
         </section>
         <section className="break-inside-avoid">
           <h2 className="mb-3 text-2xl font-semibold">Check-Ins by Chapter</h2>
