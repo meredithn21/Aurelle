@@ -67,19 +67,21 @@ export default function ReviewClient({ id }: { id: string }) {
           {sent ? (
             <p className="mb-5 rounded-lg bg-[#e6f2ef] px-4 py-3 font-semibold text-teal">Sent (demo) on {fmtDate(st.date, { year: true })}. Nothing actually left the building.</p>
           ) : (
-            <p className="mb-5 rounded-lg border-2 border-coral bg-cream px-4 py-3 font-bold tracking-wide text-coral-dark">DRAFT FOR ICAA STAFF REVIEW - NOT SENT</p>
+            <p className="mb-5 font-bold tracking-wide text-coral-dark">DRAFT FOR ICAA STAFF REVIEW - NOT SENT</p>
           )}
           <div className="space-y-4">
-            <Field label="To">
+            <label className="grid grid-cols-[5.5rem_1fr] items-center gap-3">
+              <span className="font-semibold text-ink">To</span>
               <input className={inputCls} value={to} disabled={sent} onChange={(e) => setTo(e.target.value)} onBlur={() => persist({ to })} />
-            </Field>
-            <div>
-              <p className="mb-1 font-semibold">From</p>
-              <p className="py-1 text-ink">chapters@icaa.org</p>
+            </label>
+            <div className="grid grid-cols-[5.5rem_1fr] items-center gap-3">
+              <span className="font-semibold text-ink">From</span>
+              <span className="px-3 text-ink">chapters@icaa.org</span>
             </div>
-            <Field label="Subject">
+            <label className="grid grid-cols-[5.5rem_1fr] items-center gap-3">
+              <span className="font-semibold text-ink">Subject</span>
               <input className={inputCls} value={subject} disabled={sent} onChange={(e) => setSubject(e.target.value)} onBlur={() => persist({ subject })} />
-            </Field>
+            </label>
             <Field label="Message">
               <textarea className={`${inputCls} leading-relaxed`} rows={12} value={body} disabled={sent} onChange={(e) => setBody(e.target.value)} onBlur={() => persist({ body })} />
             </Field>
@@ -112,6 +114,9 @@ export default function ReviewClient({ id }: { id: string }) {
         </Card>
 
         <div className="space-y-6">
+          <Card title="Why this was flagged">
+            <p>{WHY[flag.type] ?? flag.summary}</p>
+          </Card>
           <Card title="Evidence">
             <ul className="space-y-3">
               {flag.evidence.map((ev, i) => (
@@ -134,9 +139,6 @@ export default function ReviewClient({ id }: { id: string }) {
               <p className="mt-2 text-muted">Not part of the email.</p>
             </section>
           )}
-          <Card title="Why this was flagged">
-            <p>{WHY[flag.type] ?? flag.summary}</p>
-          </Card>
         </div>
       </div>
 

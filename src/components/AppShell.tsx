@@ -83,7 +83,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
                   key={n.href}
                   href={n.href}
                   aria-current={active ? "page" : undefined}
-                  className={`rounded-lg px-4 py-2 font-display text-xl font-semibold ${active ? "bg-yellow text-plum" : "text-cream hover:bg-white/10"}`}
+                  className={`rounded-lg px-4 py-2 text-[19px] font-semibold ${active ? "bg-yellow text-plum" : "text-cream hover:bg-white/10"}`}
                 >
                   {n.label}
                 </Link>
