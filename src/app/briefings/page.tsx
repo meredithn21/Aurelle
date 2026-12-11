@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { Suspense, useMemo, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { addDays, briefings, chapterById, chapters, events, exceptions, fmtDate, label, type Briefing, type Outcome } from "@/lib/data";
 import { useStore, type ItemState } from "@/lib/store";
 import { LogContactDialog } from "@/components/dialogs";
@@ -29,8 +30,19 @@ function liveOutcome(s: ItemState | undefined): Outcome {
 }
 
 export default function BriefingsPage() {
-  // Pages render only in the browser (after the demo state loads), so reading the URL here is safe.
-  const [tab, setTab] = useState<Tab>(() => (typeof window !== "undefined" && new URLSearchParams(window.location.search).get("tab") === "log" ? "log" : "briefings"));
+  return (
+    <Suspense>
+      <BriefingsPageInner />
+    </Suspense>
+  );
+}
+
+function BriefingsPageInner() {
+  // The tab comes from the address (?tab=log opens the Contact Log) until staff pick one.
+  const params = useSearchParams();
+  const [picked, setPicked] = useState<Tab | null>(null);
+  const tab: Tab = picked ?? (params.get("tab") === "log" ? "log" : "briefings");
+  const setTab = setPicked;
   return (
     <div className="space-y-6">
       <h1 className="text-5xl font-semibold">Past Briefings</h1>

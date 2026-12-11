@@ -1,19 +1,19 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { Suspense, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { briefings, chapterById, events, flagById, fmtDate, label, latestFlags, TODAY, type Evidence, type Mention } from "@/lib/data";
 import { useStore } from "@/lib/store";
 import { LogContactDialog, SourceViewer } from "@/components/dialogs";
 import { Card, Empty, Field, PRIVACY_HELP, Tabs, Tag, btn, inputCls } from "@/components/ui";
 import { ItemRow } from "@/components/ItemRow";
 
-type Tab = "history" | "leaders" | "events" | "notes";
+type Tab = "snapshot" | "leaders" | "events";
 const TABS: { id: Tab; label: string }[] = [
-  { id: "history", label: "History" },
+  { id: "snapshot", label: "Snapshot" },
   { id: "leaders", label: "Leaders" },
   { id: "events", label: "Events" },
-  { id: "notes", label: "Notes" },
 ];
 const OUTCOME_WORDS: Record<string, string> = {
   sent: "Check-in sent",
@@ -24,13 +24,22 @@ const OUTCOME_WORDS: Record<string, string> = {
 };
 
 export default function ChapterClient({ id }: { id: string }) {
+  return (
+    <Suspense>
+      <ChapterPage id={id} />
+    </Suspense>
+  );
+}
+
+function ChapterPage({ id }: { id: string }) {
   const chapter = chapterById[id];
-  // Pages render only in the browser (after the demo state loads), so reading the URL here is safe.
-  const [tab, setTab] = useState<Tab>(() => {
-    const t = typeof window !== "undefined" ? (new URLSearchParams(window.location.search).get("tab") as Tab | null) : null;
-    return t && TABS.some((x) => x.id === t) ? t : "history";
-  });
+  const params = useSearchParams();
+  const fromUrl = params.get("tab") as Tab | null;
+  const [picked, setPicked] = useState<Tab | null>(null);
+  const tab: Tab = picked ?? (fromUrl && TABS.some((x) => x.id === fromUrl) ? fromUrl : "snapshot");
   if (!chapter) return <Empty>We couldn&apos;t find that chapter.</Empty>;
+  // Demo-only web address, shown as text (not a link).
+  const website = `icaa.org/${chapter.name.replace(/\s+/g, "")}`;
 
   return (
     <div className="space-y-6">
@@ -38,24 +47,35 @@ export default function ChapterClient({ id }: { id: string }) {
         <Link href="/chapters" className="text-plum underline-offset-4 hover:underline">
           ← All chapters
         </Link>
-        <h1 className="mt-2 text-5xl font-semibold">{chapter.name}</h1>
-        <p className="text-lg text-muted">{chapter.email}</p>
+        <div className="mt-2 flex flex-wrap items-center justify-between gap-4">
+          <h1 className="text-5xl font-semibold">{chapter.name}</h1>
+          <div className="text-right text-lg">
+            <p className="text-ink">{website}</p>
+            <p className="text-muted">{chapter.email}</p>
+          </div>
+        </div>
       </div>
-      <div className="grid items-start gap-6 lg:grid-cols-[minmax(320px,1fr)_2fr]">
+      <Tabs tabs={TABS} active={tab} onChange={setPicked} label="Chapter sections" />
+      <div role="tabpanel" id={`panel-${tab}`} aria-labelledby={`tab-${tab}`}>
+        {tab === "snapshot" && <Snapshot id={id} />}
+        {tab === "leaders" && <Leaders id={id} />}
+        {tab === "events" && <Events id={id} />}
+      </div>
+    </div>
+  );
+}
+
+function Snapshot({ id }: { id: string }) {
+  return (
+    <div className="space-y-6">
+      <div className="grid items-start gap-6 lg:grid-cols-2">
         <div className="space-y-6">
           <OpenItems id={id} />
           <SnoozedItems id={id} />
         </div>
-        <div>
-          <Tabs tabs={TABS} active={tab} onChange={setTab} label="Chapter sections" />
-          <div role="tabpanel" id={`panel-${tab}`} aria-labelledby={`tab-${tab}`}>
-            {tab === "history" && <History id={id} />}
-            {tab === "leaders" && <Leaders id={id} />}
-            {tab === "events" && <Events id={id} />}
-            {tab === "notes" && <Notes id={id} />}
-          </div>
-        </div>
+        <Notes id={id} />
       </div>
+      <History id={id} />
     </div>
   );
 }
@@ -164,7 +184,6 @@ function History({ id }: { id: string }) {
         </button>
       }
     >
-      <p className="-mt-2 mb-4 text-muted">Aurelle flags, check-ins and contacts staff logged themselves, newest first.</p>
       {entries.length === 0 ? (
         <Empty>Nothing here yet. A quick hello counts!</Empty>
       ) : (
@@ -228,7 +247,7 @@ function Leaders({ id }: { id: string }) {
           })}
         </tbody>
       </table>
-      <p className="mt-4 text-muted">From the public chapter page. Missing details are usually a page that needs updating, nothing more.</p>
+      <p className="mt-4 text-muted">From the public chapter page.</p>
     </Card>
   );
 }
@@ -244,7 +263,7 @@ function Events({ id }: { id: string }) {
   const flaggedLow = new Set(latestFlags.filter((f) => f.type === "EVENT_LOW_PROMOTION").map((f) => f.eventTitle));
 
   return (
-    <div className="grid gap-6 2xl:grid-cols-[1.4fr_1fr]">
+    <div className="space-y-6">
       <Card title="Upcoming Events">
         {upcoming.length === 0 ? (
           <Empty>No upcoming events are listed right now. A good excuse to ask what&apos;s next!</Empty>
@@ -357,7 +376,28 @@ function Notes({ id }: { id: string }) {
   const [draft, setDraft] = useState("");
 
   return (
-    <div className="grid gap-6 2xl:grid-cols-[1.4fr_1fr]">
+    <div className="space-y-6">
+      <Card title="Add a Note">
+        <form
+          className="space-y-3"
+          onSubmit={(e) => {
+            e.preventDefault();
+            if (!text.trim()) return;
+            addNote(id, author.trim() || "Demo staff", text.trim());
+            setText("");
+          }}
+        >
+          <Field label="Your first name or role">
+            <input className={inputCls} value={author} onChange={(e) => setAuthor(e.target.value)} placeholder="Demo staff" />
+          </Field>
+          <Field label="Note" help={PRIVACY_HELP}>
+            <textarea className={inputCls} rows={4} value={text} onChange={(e) => setText(e.target.value)} />
+          </Field>
+          <button type="submit" className={btn.primary}>
+            Save note
+          </button>
+        </form>
+      </Card>
       <Card title="Staff Notes">
         {notes.length === 0 ? (
           <Empty>No notes yet. Jot down anything future-you will thank you for.</Empty>
@@ -409,27 +449,6 @@ function Notes({ id }: { id: string }) {
             ))}
           </ul>
         )}
-      </Card>
-      <Card title="Add a Note">
-        <form
-          className="space-y-3"
-          onSubmit={(e) => {
-            e.preventDefault();
-            if (!text.trim()) return;
-            addNote(id, author.trim() || "Demo staff", text.trim());
-            setText("");
-          }}
-        >
-          <Field label="Your first name or role">
-            <input className={inputCls} value={author} onChange={(e) => setAuthor(e.target.value)} placeholder="Demo staff" />
-          </Field>
-          <Field label="Note" help={PRIVACY_HELP}>
-            <textarea className={inputCls} rows={4} value={text} onChange={(e) => setText(e.target.value)} />
-          </Field>
-          <button type="submit" className={btn.primary}>
-            Save note
-          </button>
-        </form>
       </Card>
     </div>
   );
