@@ -21,15 +21,16 @@ export default function AboutPage() {
             look, and drafts a friendly check-in. A person always decides what gets sent.
           </p>
           <p>
-            Meredith Newman built Aurelle for MKTG 6258, AI Applications in Marketing Strategy (Fall 2026), as her independent AI venture project.{" "}
-            <a href="https://www.linkedin.com/in/mnewman21/" target="_blank" rel="noopener noreferrer" className="font-semibold text-plum underline underline-offset-4">
-              Say hello to Meredith on LinkedIn ↗
+            Everything here is simulated: the{" "}
+            <a href="https://chapterintel.vercel.app" target="_blank" rel="noopener noreferrer" className="font-semibold text-plum underline underline-offset-4">
+              Ice Cream Association of America
             </a>
+            , its chapters, people and data are made up, and nothing is ever sent.
           </p>
-          <p>Everything here is simulated: the Ice Cream Association of America, its chapters, people and data are made up, and nothing is ever sent.</p>
         </div>
       </Card>
       <Card title="What's Next for Aurelle">
+        <h3 className="mb-3 text-sm font-semibold uppercase tracking-wide text-plum">Opportunities for Future Enhancement</h3>
         <ul className="grid gap-x-8 gap-y-3 md:grid-cols-2">
           {NEXT.map((n) => (
             <li key={n.name}>
@@ -37,6 +38,14 @@ export default function AboutPage() {
             </li>
           ))}
         </ul>
+      </Card>
+      <Card>
+        <p className="text-lg">
+          Meredith Newman built Aurelle for MKTG 6258, AI Applications in Marketing Strategy (Fall 2026), as her independent AI venture project.{" "}
+          <a href="https://www.linkedin.com/in/mnewman21/" target="_blank" rel="noopener noreferrer" className="font-semibold text-plum underline underline-offset-4">
+            Say hello to Meredith on LinkedIn ↗
+          </a>
+        </p>
       </Card>
     </div>
   );
