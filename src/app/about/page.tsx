@@ -17,8 +17,13 @@ export default function AboutPage() {
       <Card>
         <div className="space-y-4 text-lg">
           <p>
-            Aurelle helps association staff see where every chapter stands each Monday, and where their help matters most. It reads public chapter pages, flags things worth a
-            look, and drafts a friendly check-in. A person always decides what gets sent.
+            Aurelle helps component relations staff in professional associations see where every chapter stands each Monday, and where their help matters most. It reads
+            public chapter webpages and social media, flags things worth a look, and drafts a friendly check-in.
+          </p>
+          <p>
+            This helps the association take a proactive posture towards supporting volunteer-led chapters, rather than reacting only when a chapter has reached out for
+            support. Relationships between volunteers and staff are invaluable, so nothing is automatically sent - staff always reviews the draft to determine whether to
+            approve, revise, or reject.
           </p>
           <p>
             Everything here is simulated: the{" "}
@@ -30,10 +35,11 @@ export default function AboutPage() {
         </div>
       </Card>
       <Card title="What's Next for Aurelle">
-        <h3 className="mb-3 text-sm font-semibold uppercase tracking-wide text-plum">Opportunities for Future Enhancement</h3>
-        <ul className="grid gap-x-8 gap-y-3 md:grid-cols-2">
+        <h3 className="-mt-3 text-sm font-semibold uppercase tracking-wide text-plum">Opportunities for Future Enhancement</h3>
+        <hr className="mt-2 mb-4 border-line" />
+        <ul className="gap-x-8 md:columns-2">
           {NEXT.map((n) => (
-            <li key={n.name}>
+            <li key={n.name} className="mb-3 break-inside-avoid last:mb-0">
               <span className="font-semibold text-plum">{n.name}:</span> {n.text}
             </li>
           ))}
